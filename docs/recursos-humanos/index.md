@@ -26,7 +26,18 @@ El menú **Nómina** está disponible si tu plan incluye el módulo de recursos 
 | | **Provisiones** | Provisiones de prestaciones sociales. |
 | | **Liquidaciones** | Liquidación de empleados que se retiran. |
 | | **Nómina Electrónica** | Envío de la nómina a la DIAN. |
+| Disciplinario | **Procesos disciplinarios** | Descargos: apertura, citación, diligencia, decisión e impugnación. |
+| | **Llamados de atención** | Llamados verbales o escritos por faltas leves, sin proceso disciplinario. |
+| | **Faltas del reglamento** | Faltas del reglamento interno de trabajo. |
+| Reportes | **Provisiones por empleado** | Aportes y prestaciones provisionados a cada empleado, mes a mes. |
 | Configuración | **Configuración Nómina**, **Cuentas Contables de Nómina** | Parámetros y cuentas contables. |
+
+## Guías disponibles
+
+- [¿Cómo registro las faltas del reglamento interno?](faltas-del-reglamento.md)
+- [¿Cómo registro un llamado de atención?](llamados-de-atencion.md)
+- [¿Cómo abro un proceso disciplinario?](procesos-disciplinarios.md)
+- [¿Cómo consulto las provisiones de cada empleado?](provisiones-por-empleado.md)
 
 ## Guías planificadas
 

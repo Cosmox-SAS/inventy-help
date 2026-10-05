@@ -1,0 +1,21 @@
+guia: productos-inventario/tipos-de-envase.md
+# Requiere "Envases retornables" activo en Configuración › Módulos › Inventario.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Tipos de envase
+      - esperar: 'h1:has-text("Tipos de envase")'
+    resaltar: 'button:has-text("Nuevo tipo")'
+  - paso: 2
+    acciones:
+      - abrir: 'button:has-text("Nuevo tipo")'
+      - esperar: 'VENTANA >> #container_type_name'
+      - llenar: { '#container_type_name': 'Canastilla plástica grande' }
+    resaltar: '#container_type_name'
+    recortar: 'VENTANA'
+  - paso: 3
+    resaltar: 'VENTANA >> #container_type_notes'
+    recortar: 'VENTANA'
+  - paso: 4
+    resaltar: 'VENTANA >> button:has-text("Crear tipo")'
+    recortar: 'VENTANA'

@@ -1,0 +1,19 @@
+guia: recursos-humanos/llamados-de-atencion.md
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Llamados de atención
+      - esperar: 'h1:has-text("Llamados de atención")'
+    resaltar: 'button:has-text("Nuevo llamado")'
+  - paso: 2
+    acciones:
+      - abrir: 'button:has-text("Nuevo llamado")'
+      - esperar: 'VENTANA >> text=Nuevo llamado de atención'
+    resaltar: 'VENTANA >> #warning_date'
+    recortar: 'VENTANA'
+  - paso: 3
+    resaltar: 'VENTANA >> #facts'
+    recortar: 'VENTANA'
+  - paso: 4
+    resaltar: 'VENTANA >> button:has-text("Registrar")'
+    recortar: 'VENTANA'

@@ -1,0 +1,27 @@
+guia: recursos-humanos/procesos-disciplinarios.md
+# Pasos 6-9 usan procesos que ya existan en la demo (Abierto, Citado, con descargos y decidido).
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Procesos disciplinarios
+      - esperar: 'h1:has-text("Procesos disciplinarios")'
+    resaltar: 'a:has-text("Abrir proceso"), button:has-text("Abrir proceso")'
+  - paso: 2
+    acciones:
+      - abrir: 'a:has-text("Abrir proceso"), button:has-text("Abrir proceso")'
+      - esperar: 'text=Descripción de los hechos'
+    resaltar: '#facts'
+  - paso: 3
+    resaltar: 'text=Faltas que se imputan >> xpath=ancestor::section[1]'
+  - paso: 4
+    resaltar: '#evidence_description'
+  - paso: 5
+    resaltar: 'button[type="submit"]:has-text("Abrir proceso")'
+  - paso: 6
+    manual: Abrir un proceso en estado Abierto, hacer clic en "Citar a descargos" y capturar la ventana.
+  - paso: 7
+    manual: Abrir un proceso citado, hacer clic en "Registrar descargos" y capturar la ventana.
+  - paso: 8
+    manual: Abrir un proceso con descargos, hacer clic en "Decidir" y capturar la ventana "Decisión motivada".
+  - paso: 9
+    manual: Abrir un proceso decidido y resaltar el botón "Dejar en firme".

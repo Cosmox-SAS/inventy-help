@@ -1,0 +1,11 @@
+guia: productos-inventario/saldos-de-envases.md
+# Requiere "Envases retornables" activo y movimientos registrados en la demo.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Saldos de envases
+      - esperar: 'h1:has-text("Saldos de envases")'
+    resaltar: 'h1:has-text("Saldos de envases")'
+  - paso: 2
+    resaltar: 'table'
+    detener_si_falla: false

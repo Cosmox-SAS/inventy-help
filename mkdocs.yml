@@ -115,10 +115,14 @@ nav:
       - ¿Cómo hago un ajuste de inventario?: productos-inventario/ajuste-inventario.md
       - ¿Cómo hago un traslado entre sedes?: productos-inventario/traslados.md
       - ¿Cómo manejo las presentaciones de compra y de venta?: productos-inventario/presentaciones.md
+      - ¿Cómo creo un tipo de envase retornable?: productos-inventario/tipos-de-envase.md
+      - ¿Cómo registro un movimiento de envases?: productos-inventario/movimientos-de-envases.md
+      - ¿Cuántos envases tengo y quién los tiene?: productos-inventario/saldos-de-envases.md
   - Compras:
       - compras/index.md
       - ¿Cómo creo un proveedor?: compras/crear-proveedor.md
       - ¿Cómo registro una factura de compra?: compras/registrar-factura-compra.md
+      - ¿Cómo registro una remisión de compra?: compras/remisiones-de-compra.md
   - Ventas:
       - ventas/index.md
       - ¿Cómo creo un tipo de cliente?: ventas/tipos-de-cliente.md
@@ -127,6 +131,7 @@ nav:
       - ¿Cómo manejo las listas de precios?: ventas/listas-de-precios.md
       - ¿Cómo hago una factura de venta?: ventas/crear-factura-venta.md
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
+      - ¿Cómo creo una oferta de proveedor?: ventas/ofertas-de-proveedor.md
   - Punto de venta:
       - pos/index.md
       - ¿Cómo creo una caja?: pos/crear-caja.md
@@ -158,7 +163,12 @@ nav:
           - ¿Cómo se implementan las cuentas auxiliares?: contabilidad/cuentas-auxiliares.md
           - ¿Cómo hago la configuración contable inicial?: contabilidad/configuracion-contable.md
       - Distribución: distribucion/index.md
-      - Nómina y recursos humanos: recursos-humanos/index.md
+      - Nómina y recursos humanos:
+          - recursos-humanos/index.md
+          - ¿Cómo registro las faltas del reglamento interno?: recursos-humanos/faltas-del-reglamento.md
+          - ¿Cómo registro un llamado de atención?: recursos-humanos/llamados-de-atencion.md
+          - ¿Cómo abro un proceso disciplinario?: recursos-humanos/procesos-disciplinarios.md
+          - ¿Cómo consulto las provisiones de cada empleado?: recursos-humanos/provisiones-por-empleado.md
       - Restaurante:
           - restaurante/index.md
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
