@@ -1,0 +1,35 @@
+guia: ventas/aliados-de-recaudo.md
+# Requiere "Aliados de recaudo" activo en la empresa demo.
+# Solo fotos: NO guarda el aliado ni el medio de pago.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/payment-allies
+      - esperar: 'main table'
+    resaltar: 'main table'
+  - paso: 2
+    resaltar: 'main button:has-text("Nuevo aliado")'
+  - paso: 3
+    acciones:
+      - abrir: 'tbody tr >> nth=0 >> button:has-text("Editar")'
+      - esperar: 'VENTANA'
+      - pausa: 500
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+  - paso: 4
+    resaltar: 'VENTANA >> button[type="submit"]'
+    recortar: 'VENTANA'
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/payment-methods
+      - esperar: 'main button:has-text("Nuevo medio de pago")'
+    resaltar: 'main button:has-text("Nuevo medio de pago")'
+  - paso: 6
+    acciones:
+      - abrir: 'main button:has-text("Nuevo medio de pago")'
+      - esperar: 'VENTANA'
+      - llenar: { '#payment_method_name': 'Addi' }
+      - elegir: { '#payment_method_type': 'Aliado de recaudo' }
+      - pausa: 500
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'

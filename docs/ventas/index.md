@@ -22,6 +22,8 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Para qué sirve el rol de cliente y cuál elijo?](rol-de-cliente.md)
 - [¿Cómo manejo las listas de precios?](listas-de-precios.md)
 - [¿Cómo hago una factura de venta?](crear-factura-venta.md)
+- [¿Cómo hago una cotización y la convierto en factura?](cotizaciones.md)
+- [¿Cómo configuro un aliado de recaudo?](aliados-de-recaudo.md)
 - [¿Cómo registro una devolución de venta?](devolucion-venta.md)
 
 ## Estados de una factura de venta

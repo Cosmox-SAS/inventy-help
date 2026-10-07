@@ -1,0 +1,23 @@
+guia: productos-inventario/costos-anomalos.md
+# Solo fotos: NO confirma ningún ajuste de costo.
+# Si la sede demo no tiene costos anómalos, la tabla muestra "No hay costos anómalos".
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/inventory/reports/cost-anomalies
+      - esperar: 'text=Costos anómalos'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'label:has-text("Umbral de desviación")'
+  - paso: 3
+    resaltar: 'main button:has-text("Promedio en $0") >> xpath=..'
+  - paso: 4
+    acciones:
+      - abrir: 'tbody tr >> nth=0 >> input[type="checkbox"]'
+      - pausa: 400
+    resaltar: 'main a:has-text("Corregir seleccionados"), main button:has-text("Corregir seleccionados") >> nth=0'
+  - paso: 5
+    acciones:
+      - abrir: 'main a:has-text("Corregir seleccionados"), main button:has-text("Corregir seleccionados") >> nth=0'
+      - esperar: 'text=Productos a corregir'
+    resaltar: 'section:has(:is(h2,h3):has-text("Productos a corregir"))'

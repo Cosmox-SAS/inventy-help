@@ -107,12 +107,15 @@ nav:
       - ¿Cómo agrego usuarios a mi empresa?: primeros-pasos/crear-usuarios.md
       - ¿Cómo funcionan los roles y permisos?: primeros-pasos/roles-y-permisos.md
       - ¿Qué es un centro de costo y cómo lo uso?: primeros-pasos/centros-de-costo.md
+      - ¿Cómo creo una moneda y registro su TRM?: primeros-pasos/monedas.md
       - Recomendaciones para comenzar: primeros-pasos/recomendaciones.md
   - Productos e inventario:
       - productos-inventario/index.md
       - ¿Cómo creo un producto?: productos-inventario/crear-producto.md
       - ¿Cuánto inventario tengo?: productos-inventario/consultar-existencias.md
       - ¿Cómo hago un ajuste de inventario?: productos-inventario/ajuste-inventario.md
+      - ¿Cómo reviso los productos con costo anómalo?: productos-inventario/costos-anomalos.md
+      - ¿Cómo corrijo el costo promedio de un producto?: productos-inventario/ajustes-de-costo.md
       - ¿Cómo hago un traslado entre sedes?: productos-inventario/traslados.md
       - ¿Cómo manejo las presentaciones de compra y de venta?: productos-inventario/presentaciones.md
   - Compras:
@@ -126,6 +129,8 @@ nav:
       - ¿Para qué sirve el rol de cliente y cuál elijo?: ventas/rol-de-cliente.md
       - ¿Cómo manejo las listas de precios?: ventas/listas-de-precios.md
       - ¿Cómo hago una factura de venta?: ventas/crear-factura-venta.md
+      - ¿Cómo hago una cotización y la convierto en factura?: ventas/cotizaciones.md
+      - ¿Cómo configuro un aliado de recaudo?: ventas/aliados-de-recaudo.md
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
   - Punto de venta:
       - pos/index.md

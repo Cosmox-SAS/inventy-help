@@ -14,6 +14,8 @@ revisado: 2026-09-29
 - [¿Cómo creo un producto?](crear-producto.md)
 - [¿Cuánto inventario tengo?](consultar-existencias.md)
 - [¿Cómo hago un ajuste de inventario?](ajuste-inventario.md)
+- [¿Cómo reviso los productos con costo anómalo?](costos-anomalos.md)
+- [¿Cómo corrijo el costo promedio de un producto?](ajustes-de-costo.md)
 - [¿Cómo hago un traslado entre sedes?](traslados.md)
 - [¿Cómo manejo las presentaciones de compra y de venta?](presentaciones.md)
 - [Soluciones rápidas: productos e inventario](../soluciones-rapidas/productos-inventario.md)
@@ -27,8 +29,10 @@ revisado: 2026-09-29
 | **Stock** | Cuántas unidades tienes de cada producto en cada sede y cuánto valen. |
 | **Niveles de stock** / **Alertas de stock** | Define mínimos y máximos y consulta qué productos están por agotarse. |
 | **Movimientos** / **Kardex** | Historial de entradas y salidas de cada producto. |
+| **Costos anómalos** | Productos cuyo costo promedio parece incorrecto. Ver [guía](costos-anomalos.md). |
 | **Ajuste de inventario** | Corrige existencias por pérdidas, daños, sobrantes o saldo inicial. |
 | **Conteo físico** | Cuenta tu inventario real y compáralo con el sistema. |
+| **Ajustes de costo** | Corrige el costo promedio de los productos sin mover cantidades. Ver [guía](ajustes-de-costo.md). |
 | **Traslados** | Mueve mercancía de una sede a otra. Ver [guía](traslados.md). |
 | **Etiquetas de productos** | Imprime etiquetas con código de barras. |
 | Lotes, Seriales, Presentaciones | Solo si tu empresa los activó. |

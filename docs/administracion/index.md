@@ -18,6 +18,7 @@ Las opciones de administración están en el menú **Configuración**.
 | **Usuarios** | [¿Cómo agrego usuarios a mi empresa?](../primeros-pasos/crear-usuarios.md) |
 | **Roles y Permisos** | [¿Cómo funcionan los roles y permisos?](../primeros-pasos/roles-y-permisos.md) |
 | **Suscripción** | Ver abajo. |
+| **Monedas** | [¿Cómo creo una moneda y registro su TRM?](../primeros-pasos/monedas.md) |
 | **Sedes**, **Centros de Costo**, **Contactos** | Por redactar. |
 
 ## Suscripción
