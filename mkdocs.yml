@@ -161,6 +161,7 @@ nav:
           - ¿Cómo funciona la contabilidad en Inventy?: contabilidad/como-funciona.md
           - ¿Cómo se implementan las cuentas auxiliares?: contabilidad/cuentas-auxiliares.md
           - ¿Cómo hago la configuración contable inicial?: contabilidad/configuracion-contable.md
+          - ¿Cómo cierro un período contable?: contabilidad/cierres-contables.md
       - Distribución: distribucion/index.md
       - Nómina y recursos humanos:
           - recursos-humanos/index.md
@@ -175,6 +176,9 @@ nav:
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
           - ¿Cómo activo varias cuentas en una misma mesa?: restaurante/varias-cuentas-mesa.md
           - ¿Cómo creo los meseros?: restaurante/crear-meseros.md
+      - Taller:
+          - taller/index.md
+          - ¿Cómo recibo un vehículo y creo una orden de servicio?: taller/orden-de-servicio.md
       - Administración: administracion/index.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md

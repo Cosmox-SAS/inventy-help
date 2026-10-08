@@ -59,6 +59,9 @@ Paquete de impuestos que se asigna a un producto: qué se cobra al venderlo y qu
 ### Centro de costo { #centro-de-costo }
 Etiqueta para saber a qué área o negocio pertenece cada venta, compra o gasto (ej. *Tienda centro*, *Mayorista*). Lo piden facturas, ingresos, egresos y cajas. · <span class="ruta">Configuración › Centros de Costo</span> Ver [¿Qué es un centro de costo y cómo lo uso?](primeros-pasos/centros-de-costo.md).
 
+### Cierre contable { #cierre-contable }
+Bloquear la contabilidad hasta una fecha: los asientos con fecha igual o anterior ya no se pueden crear, eliminar ni modificar. · <span class="ruta">Contabilidad › Configuración › Cierres contables</span> · [Guía](contabilidad/cierres-contables.md)
+
 ### Clonar { #clonar }
 Crear un documento nuevo en borrador copiando otro (facturas, traslados, productos). Ahorra digitar de nuevo.
 
@@ -172,6 +175,9 @@ Producto que se entrega gratis en una venta. Requiere permiso **Autorizar obsequ
 
 ### Orden de compra { #orden-de-compra }
 Pedido al proveedor antes de recibir la mercancía. Luego se convierte en factura de compra. · <span class="ruta">Compras › Órdenes de Compra</span>
+
+### Orden de servicio { #orden-de-servicio }
+Registro de un vehículo que entra al taller: cliente, vehículo, trabajo, repuestos y estado (Recibida → Entregada). · <span class="ruta">Taller › Órdenes de servicio</span> · [Guía](taller/orden-de-servicio.md)
 
 ## P
 

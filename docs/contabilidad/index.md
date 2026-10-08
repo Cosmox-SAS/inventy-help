@@ -21,6 +21,7 @@ Inventy genera la contabilidad **automáticamente** ([cómo funciona](como-funci
 | Movimientos | **Asientos Contables** | Consultar asientos automáticos y registrar asientos manuales. Se pueden importar. |
 | Reportes | **Reporte de Asientos**, **Balance de Prueba**, **Libro Auxiliar**, **Estado de Resultados**, **Balance General**, **Reporte de Impuestos** | Informes contables. |
 | Configuración | **Configuración** | Cuentas por defecto que usa Inventy al contabilizar. |
+| | **Cierres contables** | Cerrar la contabilidad hasta una fecha y cerrar el ejercicio. Ver [guía](cierres-contables.md). |
 
 !!! info "¿Por qué me sale “El asiento contable no está balanceado”?"
     Algún producto, impuesto, medio de pago o tercero no tiene su **cuenta contable** configurada. Tu contador debe revisar <span class="ruta">Contabilidad › Configuración</span> y el **Catálogo de Impuestos**.
@@ -35,3 +36,4 @@ Inventy genera la contabilidad **automáticamente** ([cómo funciona](como-funci
 | Cómo funciona la contabilidad (relación con ventas, compras y pagos) | [Guía](como-funciona.md) |
 | Informes: balance de prueba, libro auxiliar, estado de resultados y balance general | Por redactar |
 | Errores frecuentes de contabilización | Por redactar |
+| Cerrar un período contable | [Guía](cierres-contables.md) |

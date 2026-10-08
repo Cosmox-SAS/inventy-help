@@ -1,3 +1,7 @@
+assets/capturas/contabilidad/cierres-contables/paso-1.png
+assets/capturas/contabilidad/cierres-contables/paso-2.png
+assets/capturas/contabilidad/cierres-contables/paso-3.png
+assets/capturas/contabilidad/cierres-contables/paso-4.png
 assets/capturas/contabilidad/como-funciona/paso-asientos-contables.png
 assets/capturas/contabilidad/como-funciona/paso-medio-de-pago.png
 assets/capturas/contabilidad/como-funciona/paso-plan-de-cuentas.png
@@ -42,3 +46,11 @@ assets/capturas/restaurante/domicilios/paso-6.png
 assets/capturas/restaurante/domicilios/paso-7.png
 assets/capturas/restaurante/varias-cuentas-mesa/paso-4.png
 assets/capturas/restaurante/varias-cuentas-mesa/paso-5.png
+assets/capturas/taller/orden-de-servicio/paso-1.png
+assets/capturas/taller/orden-de-servicio/paso-2.png
+assets/capturas/taller/orden-de-servicio/paso-3.png
+assets/capturas/taller/orden-de-servicio/paso-4.png
+assets/capturas/taller/orden-de-servicio/paso-5.png
+assets/capturas/taller/orden-de-servicio/paso-6.png
+assets/capturas/taller/orden-de-servicio/paso-7.png
+assets/capturas/taller/orden-de-servicio/paso-8.png
