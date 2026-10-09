@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Pendiente de validación:** 76
+**Borrador:** 7 · **Pendiente de validación:** 79
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | productos-inventario | [Productos e inventario](../docs/productos-inventario/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | productos-inventario | [Soluciones rápidas: productos e inventario](../docs/soluciones-rapidas/productos-inventario.md) | solucion | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | productos-inventario | [¿Cuánto inventario tengo?](../docs/productos-inventario/consultar-existencias.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| productos-inventario | [¿Cómo creo productos con variantes (talla, color, medida)?](../docs/productos-inventario/variantes.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-07 |
 | productos-inventario | [¿Cómo creo un producto?](../docs/productos-inventario/crear-producto.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | productos-inventario | [¿Cómo hago un ajuste de inventario?](../docs/productos-inventario/ajuste-inventario.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | productos-inventario | [¿Cómo hago un traslado entre sedes?](../docs/productos-inventario/traslados.md) | rapida | Pendiente de validación | 4 | 0 | 2026-10-01 |
@@ -68,15 +69,24 @@
 | recursos-humanos | [¿Cómo registro una novedad de nómina?](../docs/recursos-humanos/registrar-novedad.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-05 |
 | restaurante | [Restaurante](../docs/restaurante/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | restaurante | [¿Cómo activo varias cuentas en una misma mesa?](../docs/restaurante/varias-cuentas-mesa.md) | rapida | Pendiente de validación | 2 | 1 | 2026-09-30 |
+| restaurante | [¿Cómo creo los meseros?](../docs/restaurante/crear-meseros.md) | rapida | Pendiente de validación | 3 | 0 | 2026-10-07 |
 | restaurante | [¿Cómo manejo los domicilios y le pago a los domiciliarios?](../docs/restaurante/domicilios.md) | rapida | Pendiente de validación | 7 | 0 | 2026-09-30 |
 | soporte | [Contactar a soporte](../docs/soporte.md) | referencia | Pendiente de validación | 0 | 1 | 2026-09-29 |
 | soporte | [Glosario: ¿qué es…?](../docs/glosario.md) | referencia | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | soporte | [Preguntas frecuentes](../docs/preguntas-frecuentes.md) | faq | Pendiente de validación | 0 | 1 | 2026-09-29 |
 | soporte | [Soluciones rápidas: acceso al sistema](../docs/soluciones-rapidas/acceso.md) | solucion | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | soporte | [Soluciones rápidas](../docs/soluciones-rapidas/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
+| taller | [Taller](../docs/taller/index.md) | indice | Borrador | 0 | 0 | 2026-10-09 |
+| taller | [¿Cómo agendo una cita en el taller?](../docs/taller/citas.md) | rapida | Borrador | 5 | 0 | 2026-10-09 |
+| taller | [¿Cómo creo los puestos de trabajo del taller?](../docs/taller/puestos-de-trabajo.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
+| taller | [¿Cómo hago seguimiento a las alertas de mantenimiento?](../docs/taller/alertas-mantenimiento.md) | rapida | Borrador | 5 | 0 | 2026-10-09 |
+| taller | [¿Cómo registro una orden rápida en el taller?](../docs/taller/orden-rapida.md) | rapida | Borrador | 5 | 0 | 2026-10-09 |
+| taller | [¿Cómo veo las calificaciones de los clientes del taller?](../docs/taller/calificaciones.md) | rapida | Borrador | 3 | 0 | 2026-10-09 |
+| taller | [¿Cómo veo los tiempos de los técnicos?](../docs/taller/tiempos-tecnicos.md) | rapida | Borrador | 3 | 0 | 2026-10-09 |
 | ventas | [Soluciones rápidas: ventas](../docs/soluciones-rapidas/ventas.md) | solucion | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | ventas | [Ventas](../docs/ventas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | ventas | [¿Cómo creo un cliente?](../docs/ventas/crear-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
+| ventas | [¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?](../docs/ventas/medios-de-pago.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-07 |
 | ventas | [¿Cómo creo un tipo de cliente?](../docs/ventas/tipos-de-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | ventas | [¿Cómo hago una factura de venta?](../docs/ventas/crear-factura-venta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | ventas | [¿Cómo manejo las listas de precios?](../docs/ventas/listas-de-precios.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |

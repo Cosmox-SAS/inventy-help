@@ -69,6 +69,8 @@ Escribe tu duda en el **buscador** de la parte superior (por ejemplo: *cerrar ca
 
 [**:material-silverware-fork-knife: Restaurante**<span>Mesas, pedidos, domicilios y propinas.</span>](restaurante/index.md)
 
+[**:material-wrench: Taller**<span>Órdenes de servicio, citas y vehículos.</span>](taller/index.md)
+
 [**:material-cog: Administración**<span>Usuarios, roles, empresa y suscripción.</span>](administracion/index.md)
 
 </div>

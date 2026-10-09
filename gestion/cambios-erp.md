@@ -2,6 +2,126 @@
 
 > Generado por `scripts/sync_erp.py` después de cada `git pull` en inventy-erp. Lo más reciente, arriba.
 
+## 2026-10-09 17:57 · inventy-erp `c104f45f..7d2e7812`
+
+Último commit: feat(inventory): mostrar el concepto de ajuste en los movimientos (#1638)
+
+**61** archivos de interfaz cambiaron · **2** textos quitados · **0** guías afectadas.
+
+### Cambios en el menú
+
+- ➕ Alertas de mantenimiento
+- ➕ Calificaciones
+- ➕ Citas
+- ➕ Orden rápida
+- ➕ Puestos de trabajo
+- ➕ Tiempos de técnicos
+
+### Pantallas nuevas (revisar si necesitan guía)
+
+- `resources/js/pages/workshop/alerts/index.tsx`
+- `resources/js/pages/workshop/appointments/components/appointment-form-modal.tsx`
+- `resources/js/pages/workshop/appointments/components/cancel-appointment-modal.tsx`
+- `resources/js/pages/workshop/appointments/components/reschedule-appointment-modal.tsx`
+- `resources/js/pages/workshop/appointments/index.tsx`
+- `resources/js/pages/workshop/appointments/settings.tsx`
+- `resources/js/pages/workshop/bays/components/generate-workshop-bays-modal.tsx`
+- `resources/js/pages/workshop/bays/components/workshop-bay-form-modal.tsx`
+- `resources/js/pages/workshop/bays/index.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-alert-modal.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-bay-modal.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-parking-card.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-pause-modal.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-photo-qr-modal.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-portal-card.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-rating-card.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-signature-modal.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-signatures-section.tsx`
+- `resources/js/pages/workshop/orders/components/service-order-timer-card.tsx`
+- `resources/js/pages/workshop/orders/quick-create.tsx`
+- `resources/js/pages/workshop/public/booking-invalid.tsx`
+- `resources/js/pages/workshop/public/booking.tsx`
+- `resources/js/pages/workshop/public/photo-upload-invalid.tsx`
+- `resources/js/pages/workshop/public/photo-upload.tsx`
+- `resources/js/pages/workshop/public/portal-invalid.tsx`
+- `resources/js/pages/workshop/public/portal.tsx`
+- `resources/js/pages/workshop/public/rating-invalid.tsx`
+- `resources/js/pages/workshop/public/rating.tsx`
+- `resources/js/pages/workshop/public/yard-invalid.tsx`
+- `resources/js/pages/workshop/public/yard.tsx`
+- `resources/js/pages/workshop/reports/ratings/index.tsx`
+- `resources/js/pages/workshop/reports/technicians/index.tsx`
+- `resources/js/pages/workshop/vehicles/components/dismiss-maintenance-alert-modal.tsx`
+- `resources/js/pages/workshop/vehicles/components/maintenance-alert-list.tsx`
+- `resources/js/pages/workshop/vehicles/components/maintenance-alert-modal.tsx`
+- `resources/js/pages/workshop/vehicles/show.tsx`
+
+<details><summary>Archivos con cambios de texto</summary>
+
+- `resources/js/components/navigation/navigation-registry.ts` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/workshop/appointments.ts` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/workshop/signature-pad.ts` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/inventory/movements/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/workshop/alerts/index.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/workshop/appointments/components/appointment-form-modal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/workshop/appointments/components/cancel-appointment-modal.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/workshop/appointments/components/reschedule-appointment-modal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/workshop/appointments/index.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/pages/workshop/appointments/settings.tsx` (nuevo): 0 texto(s) quitados, 33 agregados
+- `resources/js/pages/workshop/bays/components/generate-workshop-bays-modal.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/workshop/bays/components/workshop-bay-form-modal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/workshop/bays/index.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/workshop/dashboard/components/workshop-capacity-modal.tsx` (modificado): 1 texto(s) quitados, 22 agregados
+- `resources/js/pages/workshop/dashboard/index.tsx` (modificado): 1 texto(s) quitados, 3 agregados
+- `resources/js/pages/workshop/orders/components/order-form.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/workshop/orders/components/service-order-bay-modal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/workshop/orders/components/service-order-invoice-modal.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/workshop/orders/components/service-order-parking-card.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/workshop/orders/components/service-order-pause-modal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/workshop/orders/components/service-order-photo-qr-modal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/workshop/orders/components/service-order-photos-section.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/workshop/orders/components/service-order-portal-card.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/workshop/orders/components/service-order-rating-card.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/workshop/orders/components/service-order-signature-modal.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/workshop/orders/components/service-order-signatures-section.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/workshop/orders/components/service-order-timer-card.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/workshop/orders/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/workshop/orders/quick-create.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/workshop/orders/show.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/workshop/public/booking-invalid.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/workshop/public/booking.tsx` (nuevo): 0 texto(s) quitados, 21 agregados
+- `resources/js/pages/workshop/public/photo-upload-invalid.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/workshop/public/photo-upload.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/workshop/public/portal-invalid.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/workshop/public/portal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/workshop/public/rating-invalid.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/workshop/public/rating.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/workshop/public/yard-invalid.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/workshop/public/yard.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/workshop/reports/ratings/index.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/workshop/reports/technicians/index.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/pages/workshop/vehicles/components/dismiss-maintenance-alert-modal.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/workshop/vehicles/components/maintenance-alert-modal.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/workshop/vehicles/show.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+
+</details>
+
+### Qué actualizó Claude
+
+- Guías existentes: ninguna afectada por este cambio (0 textos quitados con guía).
+- Nueva sección **Taller** (`docs/taller/index.md`), agregada al `nav` (Más módulos › Taller) y a la portada.
+- Glosario: nuevos términos **Orden rápida** y **Puesto de trabajo**.
+- 25 capturas provisionales creadas; pendientes de `npm run capturas` con el módulo Taller activo en la demo.
+
+Guías nuevas (`estado: borrador`, textos verificados en el código de `7d2e7812`, falta prueba funcional):
+
+- `taller/orden-rapida.md` — Taller › Orden rápida (5 pasos).
+- `taller/citas.md` — Taller › Citas: configuración, agendar y convertir en orden (5 pasos).
+- `taller/alertas-mantenimiento.md` — Taller › Alertas de mantenimiento (5 pasos).
+- `taller/puestos-de-trabajo.md` — Taller › Puestos de trabajo (4 pasos).
+- `taller/calificaciones.md` — Taller › Calificaciones (3 pasos).
+- `taller/tiempos-tecnicos.md` — Taller › Tiempos de técnicos (3 pasos).
+
 ## 2026-10-01 19:06 · inventy-erp `d6fb7d41..a90cbe5b`
 
 Último commit: fix(pos): permitir vender sin stock cuando "Vender con stock en negativo" está activo (#1542)

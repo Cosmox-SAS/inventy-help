@@ -173,6 +173,9 @@ Producto que se entrega gratis en una venta. Requiere permiso **Autorizar obsequ
 ### Orden de compra { #orden-de-compra }
 Pedido al proveedor antes de recibir la mercancía. Luego se convierte en factura de compra. · <span class="ruta">Compras › Órdenes de Compra</span>
 
+### Orden rápida { #orden-rapida }
+Orden de servicio del taller para un trabajo hecho mientras el cliente espera; queda finalizada al guardar. · <span class="ruta">Taller › Orden rápida</span> · [Guía](taller/orden-rapida.md)
+
 ## P
 
 ### Permiso / Rol { #permiso-rol }
@@ -195,6 +198,9 @@ Opción para emitir las ventas como proforma, con consecutivo propio y sin datos
 
 ### Promoción { #promocion }
 Descuento o beneficio automático sobre ciertos productos. · <span class="ruta">Ventas › Ajustes › Promociones</span>
+
+### Puesto de trabajo { #puesto-de-trabajo }
+Lugar del taller donde se trabaja un vehículo (elevador, bahía) en cada sede. Se asigna en la orden de servicio. · <span class="ruta">Taller › Puestos de trabajo</span> · [Guía](taller/puestos-de-trabajo.md)
 
 ## R
 

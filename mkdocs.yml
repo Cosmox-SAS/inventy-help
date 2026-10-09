@@ -175,6 +175,14 @@ nav:
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
           - ¿Cómo activo varias cuentas en una misma mesa?: restaurante/varias-cuentas-mesa.md
           - ¿Cómo creo los meseros?: restaurante/crear-meseros.md
+      - Taller:
+          - taller/index.md
+          - ¿Cómo registro una orden rápida en el taller?: taller/orden-rapida.md
+          - ¿Cómo agendo una cita en el taller?: taller/citas.md
+          - ¿Cómo hago seguimiento a las alertas de mantenimiento?: taller/alertas-mantenimiento.md
+          - ¿Cómo creo los puestos de trabajo del taller?: taller/puestos-de-trabajo.md
+          - ¿Cómo veo las calificaciones de los clientes del taller?: taller/calificaciones.md
+          - ¿Cómo veo los tiempos de los técnicos?: taller/tiempos-tecnicos.md
       - Administración: administracion/index.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md

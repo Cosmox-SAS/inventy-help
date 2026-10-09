@@ -1,0 +1,12 @@
+guia: taller/calificaciones.md
+# Requiere el módulo Taller activo en la empresa demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/reports/ratings
+      - esperar: 'h1:has-text("Calificaciones del servicio")'
+    resaltar: 'h1:has-text("Calificaciones del servicio")'
+  - paso: 2
+    resaltar: '[data-testid="date-range-filter"] >> xpath=..'
+  - paso: 3
+    resaltar: '[data-testid="ratings-by-technician"]'
