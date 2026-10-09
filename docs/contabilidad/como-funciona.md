@@ -53,7 +53,8 @@ Ninguna cuenta está fija: cada asiento usa las cuentas que la empresa configur�
 | Cuentas por cobrar (ventas a crédito) | El **tipo de cliente** |
 | Cuentas por pagar (compras) | Se elige en cada factura de compra, de la lista de <span class="ruta">Contabilidad › Configuración</span> |
 | Retefuente, ReteIVA y ReteICA del tercero | Ficha del **cliente** o **proveedor** (sección **Retenciones**) |
-| Anticipos, ajuste al peso | <span class="ruta">Contabilidad › Configuración</span> |
+| Anticipos | <span class="ruta">Contabilidad › Configuración</span> |
+| Ajuste al peso y descuentos por pronto pago | <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> |
 | Domicilios, propinas, GMF (4x1000) | <span class="ruta">Configuración › Módulos</span> (Restaurante, Bancos) |
 
 !!! tip "Cuenta propia por producto"
@@ -65,7 +66,7 @@ Ninguna cuenta está fija: cada asiento usa las cuentas que la empresa configur�
 
 ![Medio de pago con cuentas bancarias por sede](../assets/capturas/contabilidad/como-funciona/paso-medio-de-pago.webp)
 
-![Configuración contable: cuentas a pagar, anticipos y ajuste al peso](../assets/capturas/contabilidad/como-funciona/paso-configuracion-contable.webp)
+![Configuración contable: cuentas a pagar y anticipos](../assets/capturas/contabilidad/como-funciona/paso-configuracion-contable.webp)
 
 ## 3. Cómo nace un asiento: ejemplo de una venta
 

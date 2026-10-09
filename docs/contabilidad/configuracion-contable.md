@@ -1,13 +1,13 @@
 ---
 title: "¿Cómo hago la configuración contable inicial?"
-description: "Pasos para configurar las cuentas que Inventy usa en compras, anticipos, notas crédito y ajuste al peso."
+description: "Pasos para configurar las cuentas que Inventy usa en compras, anticipos y notas crédito."
 estado: pendiente-validacion
 tipo: rapida
 modulo: contabilidad
 menu: "Contabilidad › Configuración"
 permisos:
   - Ver configuración contable
-revisado: 2026-09-30
+revisado: 2026-10-09
 tags:
   - Contabilidad
   - Configuración
@@ -41,11 +41,10 @@ tags:
 
 ![Paso 5: bloque Anticipo a Proveedores](../assets/capturas/contabilidad/configuracion-contable/paso-5.webp)
 
-**Paso 6.** En **Ajuste al Peso**, elige la cuenta y el **Tope del ajuste al peso** para cerrar en cero saldos de centavos al pagar o cobrar.
-
-![Paso 6: bloque Ajuste al Peso](../assets/capturas/contabilidad/configuracion-contable/paso-6.webp)
-
 ✅ **Listo:** los cambios se guardan solos (verás *Configuración actualizada.*). Ya puedes registrar compras, anticipos y devoluciones con contabilidad.
+
+!!! info "¿Y el ajuste al peso?"
+    Ya no está en esta pantalla. Su cuenta y su tope ahora se configuran en los conceptos **Ajuste al peso (descuento)** y **Ajuste al peso (cargo)** de <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span>. Ver [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md).
 
 ## Si algo falla
 
@@ -54,6 +53,7 @@ tags:
 | Al registrar una compra: *No hay cuentas configuradas. Configura las cuentas en Contabilidad → Configuración.* | Agrega al menos una cuenta en **Cuentas a Pagar (Compras)** (paso 2). |
 | No aparecen cuentas para elegir | Carga las [cuentas auxiliares por defecto](cuentas-auxiliares.md) o crea la que necesites. |
 | No veo el menú Configuración en Contabilidad | Tu rol necesita el permiso de configuración contable. |
+| No encuentro **Ajuste al Peso** | Ahora está en <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span>. |
 
 ## Relacionados
 

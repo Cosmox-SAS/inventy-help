@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Pendiente de validación:** 76
+**Borrador:** 6 · **Pendiente de validación:** 79
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | compras | [¿Cómo registro una factura de compra?](../docs/compras/registrar-factura-compra.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | contabilidad | [Contabilidad](../docs/contabilidad/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 4 | 0 | 2026-10-01 |
-| contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-09 |
 | contabilidad | [¿Cómo se implementan las cuentas auxiliares?](../docs/contabilidad/cuentas-auxiliares.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | distribucion | [Distribución](../docs/distribucion/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
 | facturacion-electronica | [Facturación electrónica](../docs/facturacion-electronica/index.md) | indice | Pendiente de validación | 0 | 2 | 2026-09-29 |
@@ -24,6 +24,7 @@
 | facturacion-electronica | [¿Qué hago si un documento electrónico es rechazado?](../docs/facturacion-electronica/documento-rechazado.md) | rapida | Pendiente de validación | 3 | 0 | 2026-09-30 |
 | facturacion-electronica | [¿Qué significa cada estado de un documento electrónico?](../docs/facturacion-electronica/estados-documento.md) | concepto | Pendiente de validación | 1 | 0 | 2026-09-29 |
 | finanzas | [Finanzas](../docs/finanzas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
+| finanzas | [¿Cómo creo un concepto de ajuste de pagos?](../docs/finanzas/conceptos-ajuste-pagos.md) | rapida | Borrador | 6 | 0 | 2026-10-09 |
 | finanzas | [¿Cómo hago una compensación de cuentas?](../docs/finanzas/compensacion-cuentas.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-02 |
 | finanzas | [¿Cómo registro un pago a un proveedor?](../docs/finanzas/registrar-egreso.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | finanzas | [¿Cómo registro un pago de un cliente?](../docs/finanzas/registrar-ingreso.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
@@ -43,7 +44,7 @@
 | primeros-pasos | [Conociendo la pantalla principal](../docs/primeros-pasos/pantalla-principal.md) | concepto | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | primeros-pasos | [Primeros pasos](../docs/primeros-pasos/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | primeros-pasos | [Recomendaciones para comenzar](../docs/primeros-pasos/recomendaciones.md) | concepto | Pendiente de validación | 0 | 0 | 2026-09-29 |
-| primeros-pasos | [Todas las opciones de Configuración › Módulos (y por qué no me aparece una)](../docs/primeros-pasos/opciones-modulos.md) | referencia | Pendiente de validación | 0 | 0 | 2026-09-29 |
+| primeros-pasos | [Todas las opciones de Configuración › Módulos (y por qué no me aparece una)](../docs/primeros-pasos/opciones-modulos.md) | referencia | Pendiente de validación | 0 | 0 | 2026-10-09 |
 | primeros-pasos | [¿Cómo activo o desactivo módulos?](../docs/primeros-pasos/activar-modulos.md) | rapida | Pendiente de validación | 1 | 0 | 2026-09-30 |
 | primeros-pasos | [¿Cómo agrego usuarios a mi empresa?](../docs/primeros-pasos/crear-usuarios.md) | rapida | Pendiente de validación | 1 | 0 | 2026-09-30 |
 | primeros-pasos | [¿Cómo configuro los datos de mi empresa?](../docs/primeros-pasos/configurar-empresa.md) | rapida | Pendiente de validación | 6 | 0 | 2026-09-30 |
@@ -54,6 +55,7 @@
 | productos-inventario | [Productos e inventario](../docs/productos-inventario/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | productos-inventario | [Soluciones rápidas: productos e inventario](../docs/soluciones-rapidas/productos-inventario.md) | solucion | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | productos-inventario | [¿Cuánto inventario tengo?](../docs/productos-inventario/consultar-existencias.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| productos-inventario | [¿Cómo creo productos con variantes (talla, color, medida)?](../docs/productos-inventario/variantes.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-07 |
 | productos-inventario | [¿Cómo creo un producto?](../docs/productos-inventario/crear-producto.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | productos-inventario | [¿Cómo hago un ajuste de inventario?](../docs/productos-inventario/ajuste-inventario.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | productos-inventario | [¿Cómo hago un traslado entre sedes?](../docs/productos-inventario/traslados.md) | rapida | Pendiente de validación | 4 | 0 | 2026-10-01 |
@@ -68,15 +70,22 @@
 | recursos-humanos | [¿Cómo registro una novedad de nómina?](../docs/recursos-humanos/registrar-novedad.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-05 |
 | restaurante | [Restaurante](../docs/restaurante/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | restaurante | [¿Cómo activo varias cuentas en una misma mesa?](../docs/restaurante/varias-cuentas-mesa.md) | rapida | Pendiente de validación | 2 | 1 | 2026-09-30 |
+| restaurante | [¿Cómo creo los meseros?](../docs/restaurante/crear-meseros.md) | rapida | Pendiente de validación | 3 | 0 | 2026-10-07 |
 | restaurante | [¿Cómo manejo los domicilios y le pago a los domiciliarios?](../docs/restaurante/domicilios.md) | rapida | Pendiente de validación | 7 | 0 | 2026-09-30 |
 | soporte | [Contactar a soporte](../docs/soporte.md) | referencia | Pendiente de validación | 0 | 1 | 2026-09-29 |
 | soporte | [Glosario: ¿qué es…?](../docs/glosario.md) | referencia | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | soporte | [Preguntas frecuentes](../docs/preguntas-frecuentes.md) | faq | Pendiente de validación | 0 | 1 | 2026-09-29 |
 | soporte | [Soluciones rápidas: acceso al sistema](../docs/soluciones-rapidas/acceso.md) | solucion | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | soporte | [Soluciones rápidas](../docs/soluciones-rapidas/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
+| taller | [Taller](../docs/taller/index.md) | indice | Borrador | 0 | 0 | 2026-10-09 |
+| taller | [¿Cómo creo un técnico?](../docs/taller/crear-tecnicos.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
+| taller | [¿Cómo liquido la mano de obra de los técnicos?](../docs/taller/liquidacion-mano-de-obra.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
+| taller | [¿Cómo uso el tablero del taller?](../docs/taller/tablero.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
+| taller | [¿Cómo veo la rentabilidad de las órdenes?](../docs/taller/rentabilidad.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
 | ventas | [Soluciones rápidas: ventas](../docs/soluciones-rapidas/ventas.md) | solucion | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | ventas | [Ventas](../docs/ventas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | ventas | [¿Cómo creo un cliente?](../docs/ventas/crear-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
+| ventas | [¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?](../docs/ventas/medios-de-pago.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-07 |
 | ventas | [¿Cómo creo un tipo de cliente?](../docs/ventas/tipos-de-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | ventas | [¿Cómo hago una factura de venta?](../docs/ventas/crear-factura-venta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | ventas | [¿Cómo manejo las listas de precios?](../docs/ventas/listas-de-precios.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |

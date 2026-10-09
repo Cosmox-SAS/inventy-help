@@ -6,7 +6,7 @@ tipo: referencia
 modulo: primeros-pasos
 menu: Configuración › Módulos
 permisos: []
-revisado: 2026-09-29
+revisado: 2026-10-09
 search:
   boost: 2
 tags:
@@ -94,12 +94,7 @@ tags:
 
 ## Cartera
 
-| Opción | Qué hace | Solo aparece si… |
-|---|---|---|
-| **Descuento máximo a clientes** | Descuento máximo permitido a clientes. | — |
-| **Cuenta contable de descuentos a clientes** | Cuenta de esos descuentos. | Módulo de Contabilidad |
-| **Descuento máximo a proveedores** | Descuento máximo permitido con proveedores. | — |
-| **Cuenta contable de descuentos a proveedores** | Cuenta de esos descuentos. | Módulo de Contabilidad |
+Este módulo ya no aparece en <span class="ruta">Configuración › Módulos</span>. Los descuentos máximos y sus cuentas contables ahora se configuran en los conceptos **Descuento pronto pago clientes** y **Descuento pronto pago proveedores** de <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span>. Ver [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md).
 
 ## Tienda web
 

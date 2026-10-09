@@ -155,6 +155,7 @@ nav:
       - ¿Cómo registro un pago de un cliente?: finanzas/registrar-ingreso.md
       - ¿Cómo registro un pago a un proveedor?: finanzas/registrar-egreso.md
       - ¿Cómo hago una compensación de cuentas?: finanzas/compensacion-cuentas.md
+      - ¿Cómo creo un concepto de ajuste de pagos?: finanzas/conceptos-ajuste-pagos.md
   - Más módulos:
       - Contabilidad:
           - contabilidad/index.md
@@ -175,6 +176,12 @@ nav:
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
           - ¿Cómo activo varias cuentas en una misma mesa?: restaurante/varias-cuentas-mesa.md
           - ¿Cómo creo los meseros?: restaurante/crear-meseros.md
+      - Taller:
+          - taller/index.md
+          - ¿Cómo creo un técnico?: taller/crear-tecnicos.md
+          - ¿Cómo uso el tablero del taller?: taller/tablero.md
+          - ¿Cómo veo la rentabilidad de las órdenes?: taller/rentabilidad.md
+          - ¿Cómo liquido la mano de obra de los técnicos?: taller/liquidacion-mano-de-obra.md
       - Administración: administracion/index.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md

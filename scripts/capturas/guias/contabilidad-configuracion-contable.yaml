@@ -19,5 +19,3 @@ pasos:
     resaltar: 'div.rounded-xl:has(h3:has-text("Notas Crédito de Clientes"))'
   - paso: 5
     resaltar: 'div.rounded-xl:has(h3:has-text("Anticipo a Proveedores"))'
-  - paso: 6
-    resaltar: 'div.rounded-xl:has(h3:has-text("Ajuste al Peso"))'
