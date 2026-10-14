@@ -1,0 +1,27 @@
+guia: compras/movimientos-de-proveedores.md
+# Solo fotos (no guarda nada): reporte de movimientos de la DISTRIBUIDORA demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/purchases/report/supplier-movements
+      - esperar: 'main button:has-text("Buscar proveedor...")'
+    resaltar: 'main'
+  - paso: 2
+    acciones:
+      - elegir: { 'main button:has-text("Buscar proveedor...")': 'DISTRIBUIDORA' }
+      - esperar: 'main table'
+    resaltar: 'main label:text-is("Proveedor") >> xpath=..'
+  - paso: 3
+    resaltar: 'main label:text-is("Periodo") >> xpath=..'
+  - paso: 4
+    acciones:
+      - abrir: 'main button:has-text("Filtros")'
+      - esperar: 'VENTANA'
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button:text-is("Cancelar")'
+  - paso: 5
+    resaltar: 'main table'
+  - paso: 6
+    resaltar: 'main a:has-text("Exportar Excel")'

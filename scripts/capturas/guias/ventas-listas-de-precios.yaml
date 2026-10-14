@@ -86,17 +86,18 @@ pasos:
       - ir: /{tenant}/cash/registers
       - abrir: 'tbody tr:has-text("Caja Mostrador"):has-text("Abierta") >> button[aria-label="Acciones"]'
       - abrir: '[role=menu] >> text=Editar'
-      - esperar: 'VENTANA'
-      - elegir: { 'VENTANA >> button:has-text("Buscar lista de precios...")': 'Mayorista' }
-      - abrir: 'VENTANA >> label:has-text("Permitir cambiar la lista de precios")'
+      # Editar ya no abre ventana: es una página completa (Editar <caja>).
+      - esperar: 'section:has(h2:text-is("Información general"))'
+      - elegir: { 'section:has(h2:text-is("Información general")) >> button:has-text("Buscar lista de precios...")': 'Mayorista' }
+      - abrir: 'section:has(h2:text-is("Información general")) >> label:has-text("Permitir cambiar la lista de precios")'
       - pausa: 600
     guarda_datos: true
-    resaltar: 'VENTANA >> label:has-text("Lista de precios") >> xpath=..'
-    recortar: 'VENTANA'
+    resaltar: 'section:has(h2:text-is("Información general")) >> label:has-text("Lista de precios") >> xpath=..'
+    recortar: 'section:has(h2:text-is("Información general"))'
     despues:
-      - abrir: 'VENTANA >> label:has-text("Lista de precios") >> xpath=.. >> [aria-label="Limpiar selección"]'
+      - abrir: 'section:has(h2:text-is("Información general")) >> label:has-text("Lista de precios") >> xpath=.. >> [aria-label="Limpiar selección"]'
       - pausa: 500
-      - clic: 'VENTANA >> button:has-text("Guardar cambios")'
+      - clic: 'form >> button[type=submit]:has-text("Guardar cambios")'
       - pausa: 2500
   - paso: 8
     acciones:

@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Pendiente de validación:** 82
+**Borrador:** 3 · **Pendiente de validación:** 82
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -11,8 +11,9 @@
 | compras | [Compras](../docs/compras/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | compras | [¿Cómo creo un proveedor?](../docs/compras/crear-proveedor.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | compras | [¿Cómo registro una factura de compra?](../docs/compras/registrar-factura-compra.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| compras | [¿Cómo veo todos los movimientos de un proveedor?](../docs/compras/movimientos-de-proveedores.md) | rapida | Borrador | 6 | 0 | 2026-10-14 |
 | contabilidad | [Contabilidad](../docs/contabilidad/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
-| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 4 | 0 | 2026-10-01 |
+| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 3 | 0 | 2026-10-01 |
 | contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | contabilidad | [¿Cómo se implementan las cuentas auxiliares?](../docs/contabilidad/cuentas-auxiliares.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | distribucion | [Distribución](../docs/distribucion/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
@@ -40,7 +41,7 @@
 | pos | [¿Cómo creo una caja?](../docs/pos/crear-caja.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | pos | [¿Cómo vendo en el POS?](../docs/pos/vender-en-pos.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | primeros-pasos | [Bienvenido a Inventy](../docs/primeros-pasos/bienvenida.md) | concepto | Pendiente de validación | 0 | 0 | 2026-09-29 |
-| primeros-pasos | [Conociendo la pantalla principal](../docs/primeros-pasos/pantalla-principal.md) | concepto | Pendiente de validación | 0 | 0 | 2026-10-01 |
+| primeros-pasos | [Conociendo la pantalla principal](../docs/primeros-pasos/pantalla-principal.md) | concepto | Pendiente de validación | 0 | 0 | 2026-10-14 |
 | primeros-pasos | [Primeros pasos](../docs/primeros-pasos/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | primeros-pasos | [Recomendaciones para comenzar](../docs/primeros-pasos/recomendaciones.md) | concepto | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | primeros-pasos | [Todas las opciones de Configuración › Módulos (y por qué no me aparece una)](../docs/primeros-pasos/opciones-modulos.md) | referencia | Pendiente de validación | 0 | 0 | 2026-09-29 |
@@ -50,6 +51,7 @@
 | primeros-pasos | [¿Cómo creo un rol y le doy permisos?](../docs/primeros-pasos/roles-y-permisos.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | primeros-pasos | [¿Cómo ingreso a Inventy?](../docs/primeros-pasos/ingresar.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | primeros-pasos | [¿Cómo recupero mi contraseña?](../docs/primeros-pasos/recuperar-contrasena.md) | rapida | Pendiente de validación | 2 | 0 | 2026-09-30 |
+| primeros-pasos | [¿Cómo veo qué hizo cada usuario en Inventy?](../docs/primeros-pasos/registro-de-actividad.md) | rapida | Borrador | 5 | 0 | 2026-10-14 |
 | primeros-pasos | [¿Qué es un centro de costo y cómo lo uso?](../docs/primeros-pasos/centros-de-costo.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-02 |
 | produccion | [Producción](../docs/produccion/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-10-09 |
 | produccion | [¿Cómo creo una receta de producción?](../docs/produccion/crear-receta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-09 |
@@ -85,7 +87,8 @@
 | ventas | [¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?](../docs/ventas/medios-de-pago.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-07 |
 | ventas | [¿Cómo creo un tipo de cliente?](../docs/ventas/tipos-de-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | ventas | [¿Cómo hago una factura de venta?](../docs/ventas/crear-factura-venta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
-| ventas | [¿Cómo manejo las listas de precios?](../docs/ventas/listas-de-precios.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
+| ventas | [¿Cómo manejo las listas de precios?](../docs/ventas/listas-de-precios.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-14 |
 | ventas | [¿Cómo registro una devolución de venta?](../docs/ventas/devolucion-venta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| ventas | [¿Cómo veo todos los movimientos de un cliente?](../docs/ventas/movimientos-de-clientes.md) | rapida | Borrador | 6 | 0 | 2026-10-14 |
 | ventas | [¿Para qué sirve el rol de cliente y cuál elijo?](../docs/ventas/rol-de-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-02 |
 

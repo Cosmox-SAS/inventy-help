@@ -151,6 +151,9 @@ Pago al repartidor de la suma de los costos de domicilio de sus pedidos en un ra
 ### Medio de pago { #medio-de-pago }
 Forma en que se paga: efectivo, transferencia, tarjeta, crédito o anticipo de cliente. · <span class="ruta">Ventas › Ajustes › Medios de Pago</span> Ver [¿Cómo creo un medio de pago?](ventas/medios-de-pago.md).
 
+### Movimientos de clientes / proveedores { #movimientos-de-clientes-proveedores }
+Reporte con todos los documentos de un cliente o proveedor en un periodo. · <span class="ruta">Ventas › Reportes › Movimientos de clientes</span> · <span class="ruta">Compras › Reportes › Movimientos de proveedores</span> · [Guía](ventas/movimientos-de-clientes.md)
+
 ### Módulo { #modulo }
 Parte de Inventy que se activa según el plan (Restaurante, Contabilidad, Nómina…). · <span class="ruta">Configuración › Módulos</span> · [Guía](primeros-pasos/activar-modulos.md)
 
@@ -200,6 +203,9 @@ Descuento o beneficio automático sobre ciertos productos. · <span class="ruta"
 
 ### Recaudo { #recaudo }
 Cobro de facturas a crédito. Se registra como **Ingreso** tipo *Recaudo de cartera*. · [Guía](finanzas/registrar-ingreso.md)
+
+### Registro de actividad { #registro-de-actividad }
+Historial de lo que hizo cada usuario: fecha, módulo, acción y datos que cambiaron. · <span class="ruta">Configuración › Accesos › Registro de actividad</span> · [Guía](primeros-pasos/registro-de-actividad.md)
 
 ### Remisión { #remision }
 Documento para entregar mercancía **antes** de facturarla. Luego se factura en una o varias facturas. Se activa en Módulos › Ventas.

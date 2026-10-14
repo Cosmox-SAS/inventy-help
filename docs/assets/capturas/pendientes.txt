@@ -1,3 +1,9 @@
+assets/capturas/compras/movimientos-de-proveedores/paso-1.png
+assets/capturas/compras/movimientos-de-proveedores/paso-2.png
+assets/capturas/compras/movimientos-de-proveedores/paso-3.png
+assets/capturas/compras/movimientos-de-proveedores/paso-4.png
+assets/capturas/compras/movimientos-de-proveedores/paso-5.png
+assets/capturas/compras/movimientos-de-proveedores/paso-6.png
 assets/capturas/contabilidad/como-funciona/paso-asientos-contables.png
 assets/capturas/contabilidad/como-funciona/paso-medio-de-pago.png
 assets/capturas/contabilidad/como-funciona/paso-ver-asientos.png
@@ -17,6 +23,11 @@ assets/capturas/primeros-pasos/configurar-empresa/paso-6.png
 assets/capturas/primeros-pasos/crear-usuarios/paso-5.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-3.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-4.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-1.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-2.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-3.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-4.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-5.png
 assets/capturas/productos-inventario/presentaciones/paso-8.png
 assets/capturas/productos-inventario/registrar-imei/paso-1.png
 assets/capturas/productos-inventario/registrar-imei/paso-2.png
@@ -41,3 +52,9 @@ assets/capturas/restaurante/domicilios/paso-6.png
 assets/capturas/restaurante/domicilios/paso-7.png
 assets/capturas/restaurante/varias-cuentas-mesa/paso-4.png
 assets/capturas/restaurante/varias-cuentas-mesa/paso-5.png
+assets/capturas/ventas/movimientos-de-clientes/paso-1.png
+assets/capturas/ventas/movimientos-de-clientes/paso-2.png
+assets/capturas/ventas/movimientos-de-clientes/paso-3.png
+assets/capturas/ventas/movimientos-de-clientes/paso-4.png
+assets/capturas/ventas/movimientos-de-clientes/paso-5.png
+assets/capturas/ventas/movimientos-de-clientes/paso-6.png

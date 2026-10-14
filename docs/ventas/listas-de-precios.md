@@ -8,7 +8,7 @@ menu: "Ventas › Ajustes › Listas de precios"
 permisos:
   - Ver listas de precios
   - Editar productos
-revisado: 2026-10-01
+revisado: 2026-10-14
 search:
   boost: 2
 tags:
@@ -49,7 +49,7 @@ tags:
 
 ![Paso 6: precio de la lista en el POS](../assets/capturas/ventas/listas-de-precios/paso-6.webp)
 
-**Paso 7.** (Opcional) Configura la caja: en <span class="ruta">Tesorería › Caja › Cajas</span> › **Acciones › Editar**:
+**Paso 7.** (Opcional) Configura la caja: en <span class="ruta">Tesorería › Caja › Cajas</span> › **Acciones › Editar**. Se abre la página **Editar** con el nombre de la caja; en la sección **Información general**:
 
 - **Lista de precios**: la usa el POS de esa caja cuando el cliente no tiene lista con precio para el producto.
 - **Permitir cambiar la lista de precios desde la venta POS**: deja que el cajero elija la lista en cada venta.

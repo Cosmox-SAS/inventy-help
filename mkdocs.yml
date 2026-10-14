@@ -106,6 +106,7 @@ nav:
       - Todas las opciones de Módulos: primeros-pasos/opciones-modulos.md
       - ¿Cómo agrego usuarios a mi empresa?: primeros-pasos/crear-usuarios.md
       - ¿Cómo funcionan los roles y permisos?: primeros-pasos/roles-y-permisos.md
+      - ¿Cómo veo qué hizo cada usuario en Inventy?: primeros-pasos/registro-de-actividad.md
       - ¿Qué es un centro de costo y cómo lo uso?: primeros-pasos/centros-de-costo.md
       - Recomendaciones para comenzar: primeros-pasos/recomendaciones.md
   - Productos e inventario:
@@ -121,6 +122,7 @@ nav:
       - compras/index.md
       - ¿Cómo creo un proveedor?: compras/crear-proveedor.md
       - ¿Cómo registro una factura de compra?: compras/registrar-factura-compra.md
+      - ¿Cómo veo todos los movimientos de un proveedor?: compras/movimientos-de-proveedores.md
   - Ventas:
       - ventas/index.md
       - ¿Cómo creo un tipo de cliente?: ventas/tipos-de-cliente.md
@@ -130,6 +132,7 @@ nav:
       - ¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?: ventas/medios-de-pago.md
       - ¿Cómo hago una factura de venta?: ventas/crear-factura-venta.md
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
+      - ¿Cómo veo todos los movimientos de un cliente?: ventas/movimientos-de-clientes.md
   - Punto de venta:
       - pos/index.md
       - ¿Cómo creo una caja?: pos/crear-caja.md

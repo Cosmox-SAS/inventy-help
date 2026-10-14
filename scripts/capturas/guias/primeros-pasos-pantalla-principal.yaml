@@ -9,7 +9,7 @@ pasos:
   - paso: 2
     acciones:
       - tecla: Control+k
-      - esperar: 'input[placeholder="Buscar en el menú…"]'
-      - escribir: { 'input[placeholder="Buscar en el menú…"]': 'tipos de clientes' }
+      - esperar: 'input[placeholder="Buscar en el menú, clientes, proveedores o empleados…"]'
+      - escribir: { 'input[placeholder="Buscar en el menú, clientes, proveedores o empleados…"]': 'tipos de clientes' }
       - pausa: 800
-    resaltar: 'input[placeholder="Buscar en el menú…"] >> xpath=ancestor::*[@role="dialog"][1]'
+    resaltar: 'input[placeholder="Buscar en el menú, clientes, proveedores o empleados…"] >> xpath=ancestor::*[@role="dialog"][1]'
