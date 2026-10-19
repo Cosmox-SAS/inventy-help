@@ -130,6 +130,8 @@ nav:
       - ¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?: ventas/medios-de-pago.md
       - ¿Cómo hago una factura de venta?: ventas/crear-factura-venta.md
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
+      - ¿Cómo hago una nota débito a un cliente?: ventas/nota-debito.md
+      - ¿Cómo veo cuánto vendió cada vendedor?: ventas/ventas-por-vendedor.md
   - Punto de venta:
       - pos/index.md
       - ¿Cómo creo una caja?: pos/crear-caja.md
@@ -165,7 +167,15 @@ nav:
           - produccion/index.md
           - ¿Cómo creo una receta de producción?: produccion/crear-receta.md
           - ¿Cómo registro una producción?: produccion/registrar-produccion.md
-      - Distribución: distribucion/index.md
+      - Distribución:
+          - distribucion/index.md
+          - ¿Cómo veo dónde están mis vendedores hoy?: distribucion/mapa-de-vendedores.md
+      - CRM:
+          - crm/index.md
+          - ¿Cómo registro un prospecto?: crm/crear-prospecto.md
+          - ¿Cómo creo una oportunidad de venta?: crm/crear-oportunidad.md
+          - ¿Cómo registro y sigo mis tareas del CRM?: crm/mis-tareas.md
+          - ¿Cómo creo un embudo de ventas y sus etapas?: crm/configurar-embudos.md
       - Nómina y recursos humanos:
           - recursos-humanos/index.md
           - ¿Cómo registro un empleado?: recursos-humanos/registrar-empleado.md

@@ -23,6 +23,8 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Cómo manejo las listas de precios?](listas-de-precios.md)
 - [¿Cómo hago una factura de venta?](crear-factura-venta.md)
 - [¿Cómo registro una devolución de venta?](devolucion-venta.md)
+- [¿Cómo hago una nota débito a un cliente?](nota-debito.md)
+- [¿Cómo veo cuánto vendió cada vendedor?](ventas-por-vendedor.md)
 
 ## Estados de una factura de venta
 

@@ -1,0 +1,34 @@
+guia: ventas/nota-debito.md
+# Necesita una factura electrónica aceptada por la DIAN (facturacion-electronica/emitir-factura-electronica).
+orden: 57
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/sales/customer-debit-notes
+      - esperar: 'main'
+    resaltar: 'main a[href$="/customer-debit-notes/create"] >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/sales/customer-debit-notes/create
+      - esperar: '[data-testid="customer-debit-note-form"]'
+      - elegir: { '#customer_id': 'LAURA' }
+      - pausa: 1200
+      - elegir: { '#sale_invoice_id': 'VTA' }
+      - elegir: { '#correction_concept_code': 'Intereses' }
+      - llenar: { '#notes': 'Intereses por pago tardío' }
+    resaltar: '[data-testid="customer-debit-note-form-section-general"]'
+  - paso: 3
+    acciones:
+      - clic: 'button:has-text("Agregar nueva línea")'
+      - pausa: 800
+    resaltar: '[data-testid="customer-debit-note-form-section-lines"]'
+  - paso: 4
+    guarda_datos: true
+    resaltar: '[data-testid="customer-debit-note-form-submit"]'
+    despues:
+      - clic: '[data-testid="customer-debit-note-form-submit"]'
+      - esperar: 'VENTANA'
+      - clic: 'VENTANA >> button:has-text("Confirmar nota débito")'
+      - pausa: 3000
+  - paso: 5
+    resaltar: 'main button:has-text("Enviar a la DIAN")'

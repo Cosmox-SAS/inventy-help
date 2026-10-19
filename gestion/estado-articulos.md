@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Pendiente de validación:** 82
+**Borrador:** 8 · **Pendiente de validación:** 82
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -12,10 +12,16 @@
 | compras | [¿Cómo creo un proveedor?](../docs/compras/crear-proveedor.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | compras | [¿Cómo registro una factura de compra?](../docs/compras/registrar-factura-compra.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | contabilidad | [Contabilidad](../docs/contabilidad/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
-| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 4 | 0 | 2026-10-01 |
+| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 3 | 0 | 2026-10-01 |
 | contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | contabilidad | [¿Cómo se implementan las cuentas auxiliares?](../docs/contabilidad/cuentas-auxiliares.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| crm | [CRM](../docs/crm/index.md) | indice | Borrador | 0 | 0 | 2026-10-19 |
+| crm | [¿Cómo creo un embudo de ventas y sus etapas?](../docs/crm/configurar-embudos.md) | rapida | Borrador | 6 | 0 | 2026-10-19 |
+| crm | [¿Cómo creo una oportunidad de venta?](../docs/crm/crear-oportunidad.md) | rapida | Borrador | 7 | 0 | 2026-10-19 |
+| crm | [¿Cómo registro un prospecto?](../docs/crm/crear-prospecto.md) | rapida | Borrador | 5 | 0 | 2026-10-19 |
+| crm | [¿Cómo registro y sigo mis tareas del CRM?](../docs/crm/mis-tareas.md) | rapida | Borrador | 5 | 0 | 2026-10-19 |
 | distribucion | [Distribución](../docs/distribucion/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
+| distribucion | [¿Cómo veo dónde están mis vendedores hoy?](../docs/distribucion/mapa-de-vendedores.md) | rapida | Borrador | 4 | 1 | 2026-10-19 |
 | facturacion-electronica | [Facturación electrónica](../docs/facturacion-electronica/index.md) | indice | Pendiente de validación | 0 | 2 | 2026-09-29 |
 | facturacion-electronica | [Soluciones rápidas: facturación electrónica](../docs/soluciones-rapidas/facturacion-electronica.md) | solucion | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | facturacion-electronica | [¿Cómo emito un documento soporte electrónico?](../docs/facturacion-electronica/documento-soporte.md) | rapida | Pendiente de validación | 1 | 0 | 2026-10-01 |
@@ -85,7 +91,9 @@
 | ventas | [¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?](../docs/ventas/medios-de-pago.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-07 |
 | ventas | [¿Cómo creo un tipo de cliente?](../docs/ventas/tipos-de-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | ventas | [¿Cómo hago una factura de venta?](../docs/ventas/crear-factura-venta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
+| ventas | [¿Cómo hago una nota débito a un cliente?](../docs/ventas/nota-debito.md) | rapida | Borrador | 5 | 1 | 2026-10-19 |
 | ventas | [¿Cómo manejo las listas de precios?](../docs/ventas/listas-de-precios.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | ventas | [¿Cómo registro una devolución de venta?](../docs/ventas/devolucion-venta.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| ventas | [¿Cómo veo cuánto vendió cada vendedor?](../docs/ventas/ventas-por-vendedor.md) | rapida | Borrador | 4 | 0 | 2026-10-19 |
 | ventas | [¿Para qué sirve el rol de cliente y cuál elijo?](../docs/ventas/rol-de-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-02 |
 

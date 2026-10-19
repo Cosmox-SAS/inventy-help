@@ -1,0 +1,34 @@
+guia: crm/mis-tareas.md
+# Usa la oportunidad de crm/crear-oportunidad.
+orden: 93
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/crm/deals?view=list
+      - esperar: 'main'
+      - clic: 'tbody >> text=Dotación de herramientas 2027'
+      - esperar: 'button:has-text("Nueva actividad")'
+    resaltar: 'button:has-text("Nueva actividad")'
+  - paso: 2
+    acciones:
+      - abrir: 'button:has-text("Nueva actividad")'
+      - esperar: 'VENTANA >> #activity_title'
+      - elegir: { '#activity_type': 'Llamada' }
+      - llenar: { '#activity_due_at': '2026-10-20T09:00' }
+      - llenar: { '#activity_title': 'Llamar para revisar la propuesta' }
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+  - paso: 3
+    guarda_datos: true
+    resaltar: 'VENTANA >> button[type="submit"]:has-text("Guardar")'
+    recortar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button[type="submit"]:has-text("Guardar")'
+      - esperar: 'text=Actividad registrada.'
+  - paso: 4
+    acciones:
+      - ir: /{tenant}/crm/tasks
+      - esperar: 'main'
+    resaltar: 'main'
+  - paso: 5
+    resaltar: 'li:has-text("Llamar para revisar la propuesta") >> button[title="Completar"]'

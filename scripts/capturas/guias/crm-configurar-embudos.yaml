@@ -1,0 +1,37 @@
+guia: crm/configurar-embudos.md
+# Requiere el módulo CRM activo en la empresa demo.
+orden: 90
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/crm/pipelines
+      - esperar: 'button:has-text("Nuevo embudo")'
+    resaltar: 'button:has-text("Nuevo embudo") >> nth=0'
+  - paso: 2
+    acciones:
+      - abrir: 'button:has-text("Nuevo embudo") >> nth=0'
+      - esperar: 'VENTANA >> #pipeline_name'
+      - llenar: { '#pipeline_name': 'Ventas mayoristas' }
+    resaltar: '#pipeline_name'
+    recortar: 'VENTANA'
+  - paso: 3
+    guarda_datos: true
+    acciones:
+      - clic: 'VENTANA >> button[type="submit"]:has-text("Guardar")'
+      - esperar: 'text=Etapas del embudo, en el orden en que avanza una oportunidad.'
+    resaltar: 'main table'
+  - paso: 4
+    resaltar: 'button:has-text("Nueva etapa")'
+  - paso: 5
+    acciones:
+      - abrir: 'button:has-text("Nueva etapa")'
+      - esperar: 'VENTANA >> #stage_name'
+      - llenar: { '#stage_name': 'Visita técnica' }
+      - llenar: { '#stage_probability': '30' }
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button[type="submit"]:has-text("Guardar")'
+      - esperar: 'tbody >> text=Visita técnica'
+  - paso: 6
+    resaltar: 'tbody tr:has-text("Visita técnica") >> button[title="Subir"]'

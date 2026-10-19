@@ -105,6 +105,9 @@ Pedido del restaurante que se entrega en la dirección del cliente, con un costo
 ### Egreso { #egreso }
 Pago que haces a un proveedor (o anticipo a proveedor). · <span class="ruta">Tesorería › Egresos</span> · [Guía](finanzas/registrar-egreso.md)
 
+### Embudo { #embudo }
+Etapas por las que pasa una oportunidad de venta hasta ganarse o perderse. · <span class="ruta">CRM › Embudos</span> · [Guía](crm/configurar-embudos.md)
+
 ### Emisión automática { #emision-automatica }
 Opción para que las facturas y notas se envíen solas a la DIAN al validarlas. · <span class="ruta">Configuración › Módulos › Fiscal</span>
 
@@ -165,10 +168,16 @@ Proveedor que no expide factura. Sus compras generan **documento soporte**. Se m
 ### Nota crédito { #nota-credito }
 Documento electrónico que corrige o anula total o parcialmente una factura de venta. En Inventy nace de una **devolución de venta**.
 
+### Nota débito { #nota-debito }
+Documento electrónico que cobra un mayor valor sobre una factura de venta aceptada (intereses, gastos, cambios de valor). · <span class="ruta">Ventas › Notas débito</span> · [Guía](ventas/nota-debito.md)
+
 ## O
 
 ### Obsequio { #obsequio }
 Producto que se entrega gratis en una venta. Requiere permiso **Autorizar obsequios en venta**. Una venta no puede ser solo de obsequios.
+
+### Oportunidad { #oportunidad }
+Negocio en curso con un cliente o prospecto, ubicado en una etapa de un embudo. · <span class="ruta">CRM › Oportunidades</span> · [Guía](crm/crear-oportunidad.md)
 
 ### Orden de compra { #orden-de-compra }
 Pedido al proveedor antes de recibir la mercancía. Luego se convierte en factura de compra. · <span class="ruta">Compras › Órdenes de Compra</span>
@@ -195,6 +204,9 @@ Opción para emitir las ventas como proforma, con consecutivo propio y sin datos
 
 ### Promoción { #promocion }
 Descuento o beneficio automático sobre ciertos productos. · <span class="ruta">Ventas › Ajustes › Promociones</span>
+
+### Prospecto { #prospecto }
+Persona o empresa que aún no es cliente y a la que le haces seguimiento comercial. · <span class="ruta">CRM › Prospectos</span> · [Guía](crm/crear-prospecto.md)
 
 ## R
 
