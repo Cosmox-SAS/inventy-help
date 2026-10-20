@@ -1,0 +1,29 @@
+guia: distribucion/razones-no-venta.md
+# Requiere el módulo Distribución activo en la empresa demo.
+# El paso 4 guarda la razón "Local cerrado":
+#   CAPTURAS_PERMITIR_GUARDAR=1 npm run capturas -- distribucion/razones-no-venta
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Razones de no venta
+      - esperar: 'text=Administra las razones que el vendedor elige'
+    resaltar: 'main button:has-text("Nueva razón") >> nth=0'
+  - paso: 2
+    acciones:
+      - abrir: 'main button:has-text("Nueva razón") >> nth=0'
+      - esperar: 'text=Nueva razón de no venta'
+      - llenar: { '#visit-reason-name': 'Local cerrado' }
+    resaltar: '#visit-reason-name >> xpath=..'
+    recortar: 'VENTANA'
+  - paso: 3
+    acciones:
+      - llenar: { '#visit-reason-sort-order': '1' }
+    resaltar: '#visit-reason-sort-order >> xpath=..'
+    recortar: 'VENTANA'
+  - paso: 4
+    guarda_datos: true
+    resaltar: 'VENTANA >> button[type="submit"]:has-text("Guardar")'
+    recortar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button[type="submit"]:has-text("Guardar")'
+      - pausa: 2000

@@ -1,0 +1,30 @@
+guia: distribucion/consolidado-rutas.md
+# Requiere el módulo Distribución activo y preventas con ruta de venta en la demo.
+# Si hoy no hay pedidos, amplía el Periodo antes de los pasos 5 y 6.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Consolidado de rutas
+      - esperar: 'text=con los productos a alistar por ruta'
+    resaltar: 'main'
+  - paso: 2
+    acciones:
+      - pausa: 300
+    resaltar: 'label:has-text("Periodo") >> xpath=..'
+  - paso: 3
+    acciones:
+      - pausa: 300
+    resaltar: 'label:has-text("Sede") >> xpath=..'
+  - paso: 4
+    acciones:
+      - abrir: 'button:has-text("Facturadas y pendientes")'
+      - pausa: 1000
+    resaltar: 'label:has-text("Preventas") >> xpath=..'
+  - paso: 5
+    acciones:
+      - abrir: 'main tbody tr[aria-expanded] >> nth=0'
+      - esperar: 'text=Artículo'
+    resaltar: 'main tbody'
+    detener_si_falla: false
+  - paso: 6
+    resaltar: 'main a:has-text("Exportar Excel")'

@@ -165,7 +165,11 @@ nav:
           - produccion/index.md
           - ¿Cómo creo una receta de producción?: produccion/crear-receta.md
           - ¿Cómo registro una producción?: produccion/registrar-produccion.md
-      - Distribución: distribucion/index.md
+      - Distribución:
+          - distribucion/index.md
+          - ¿Cómo creo las razones de no venta?: distribucion/razones-no-venta.md
+          - ¿Cómo veo el recorrido de un vendedor?: distribucion/recorrido-vendedores.md
+          - ¿Cómo veo el consolidado de rutas?: distribucion/consolidado-rutas.md
       - Nómina y recursos humanos:
           - recursos-humanos/index.md
           - ¿Cómo registro un empleado?: recursos-humanos/registrar-empleado.md

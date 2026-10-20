@@ -2,6 +2,64 @@
 
 > Generado por `scripts/sync_erp.py` después de cada `git pull` en inventy-erp. Lo más reciente, arriba.
 
+## 2026-10-20 09:57 · inventy-erp `785e7aeb..f3378848`
+
+Último commit: feat(sales): title the proforma PDF "P - Factura" and print the sale invoice notice (#1716)
+
+**32** archivos de interfaz cambiaron · **3** textos quitados · **0** guías afectadas.
+
+### Cambios en el menú
+
+- ➕ Consolidado de rutas
+- ➕ Razones de no venta
+- ➕ Recorrido de vendedores
+
+### Pantallas nuevas (revisar si necesitan guía)
+
+- `resources/js/pages/distribution/report/route-consolidated/index.tsx`
+- `resources/js/pages/distribution/report/seller-trail/index.tsx`
+- `resources/js/pages/distribution/report/seller-trail/seller-trail-canvas.tsx`
+- `resources/js/pages/distribution/report/seller-trail/trail-events.tsx`
+- `resources/js/pages/distribution/report/seller-trail/visit-order-card.tsx`
+- `resources/js/pages/distribution/seller-map/invalidate-size-on-resize.tsx`
+- `resources/js/pages/distribution/seller-map/map-fullscreen.tsx`
+- `resources/js/pages/distribution/visit-reasons/index.tsx`
+- `resources/js/pages/distribution/visit-reasons/visit-reason-form-modal.tsx`
+
+<details><summary>Archivos con cambios de texto</summary>
+
+- `resources/js/components/navigation/navigation-registry.ts` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/admin/tenants/index.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/distribution/report/route-consolidated/index.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/distribution/report/seller-trail/index.tsx` (nuevo): 0 texto(s) quitados, 31 agregados
+- `resources/js/pages/distribution/report/seller-trail/seller-trail-utils.ts` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/distribution/report/seller-trail/trail-events.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/distribution/report/seller-trail/visit-order-card.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/distribution/seller-map/index.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/distribution/seller-map/map-fullscreen.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/distribution/seller-map/seller-map-utils.ts` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/distribution/visit-reasons/index.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/distribution/visit-reasons/visit-reason-form-modal.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/sales/customer-debit-notes/CustomerDebitNoteForm.tsx` (modificado): 1 texto(s) quitados, 17 agregados
+- `resources/js/pages/sales/customer-debit-notes/index.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/customer-debit-notes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/settings/components/sales-section.tsx` (modificado): 1 texto(s) quitados, 3 agregados
+- `resources/js/pages/workshop/dashboard/components/workshop-capacity-modal.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+
+</details>
+
+### Qué actualizó Claude
+
+- Sin guías afectadas: el detector no reportó guías existentes con textos desaparecidos.
+- `distribucion/index.md`: se agregaron al menú **Recorrido de vendedores**, **Consolidado de rutas** y **Razones de no venta**, con enlace a sus guías.
+- `glosario.md`: nuevo término **Razón de no venta**.
+
+Guías nuevas (`estado: borrador`, redactadas desde el código, capturas provisionales):
+
+- [¿Cómo creo las razones de no venta?](../docs/distribucion/razones-no-venta.md) — 4 pasos.
+- [¿Cómo veo el recorrido de un vendedor?](../docs/distribucion/recorrido-vendedores.md) — 6 pasos; para la captura hace falta en la demo un vendedor con ruta y ubicación enviada (cambiar `VENDEDOR DEMO` en el recorrido).
+- [¿Cómo veo el consolidado de rutas?](../docs/distribucion/consolidado-rutas.md) — 6 pasos; para la captura hacen falta preventas con ruta en la demo.
+
 ## 2026-10-01 19:06 · inventy-erp `d6fb7d41..a90cbe5b`
 
 Último commit: fix(pos): permitir vender sin stock cuando "Vender con stock en negativo" está activo (#1542)
