@@ -121,6 +121,8 @@ nav:
       - compras/index.md
       - ¿Cómo creo un proveedor?: compras/crear-proveedor.md
       - ¿Cómo registro una factura de compra?: compras/registrar-factura-compra.md
+      - ¿Cómo pido mercancía a compras con una requisición?: compras/requisiciones.md
+      - ¿Cómo sé qué pedir a mis proveedores con el sugerido de compras?: compras/sugerido-compras.md
   - Ventas:
       - ventas/index.md
       - ¿Cómo creo un tipo de cliente?: ventas/tipos-de-cliente.md
@@ -179,7 +181,11 @@ nav:
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
           - ¿Cómo activo varias cuentas en una misma mesa?: restaurante/varias-cuentas-mesa.md
           - ¿Cómo creo los meseros?: restaurante/crear-meseros.md
-      - Administración: administracion/index.md
+      - Administración:
+          - administracion/index.md
+          - ¿Cómo exijo autorización para anular o ajustar documentos?: administracion/autorizaciones.md
+          - ¿Cómo apruebo o rechazo una solicitud de autorización?: administracion/solicitudes-autorizacion.md
+          - ¿Cómo reviso mis notificaciones?: administracion/notificaciones.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md
       - Soluciones rápidas:

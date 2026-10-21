@@ -2,17 +2,22 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Pendiente de validación:** 82
+**Borrador:** 5 · **Pendiente de validación:** 82
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
 | administracion | [Administración](../docs/administracion/index.md) | indice | Pendiente de validación | 0 | 2 | 2026-09-29 |
 | administracion | [Soluciones rápidas: usuarios y permisos](../docs/soluciones-rapidas/usuarios.md) | solucion | Pendiente de validación | 0 | 1 | 2026-09-29 |
+| administracion | [¿Cómo apruebo o rechazo una solicitud de autorización?](../docs/administracion/solicitudes-autorizacion.md) | rapida | Borrador | 5 | 0 | 2026-10-21 |
+| administracion | [¿Cómo exijo autorización para anular o ajustar documentos?](../docs/administracion/autorizaciones.md) | rapida | Borrador | 5 | 0 | 2026-10-21 |
+| administracion | [¿Cómo reviso mis notificaciones?](../docs/administracion/notificaciones.md) | rapida | Borrador | 4 | 0 | 2026-10-21 |
 | compras | [Compras](../docs/compras/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | compras | [¿Cómo creo un proveedor?](../docs/compras/crear-proveedor.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
+| compras | [¿Cómo pido mercancía a compras con una requisición?](../docs/compras/requisiciones.md) | rapida | Borrador | 7 | 0 | 2026-10-21 |
 | compras | [¿Cómo registro una factura de compra?](../docs/compras/registrar-factura-compra.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
+| compras | [¿Cómo sé qué pedir a mis proveedores con el sugerido de compras?](../docs/compras/sugerido-compras.md) | rapida | Borrador | 4 | 1 | 2026-10-21 |
 | contabilidad | [Contabilidad](../docs/contabilidad/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
-| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 4 | 0 | 2026-10-01 |
+| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 3 | 0 | 2026-10-01 |
 | contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | contabilidad | [¿Cómo se implementan las cuentas auxiliares?](../docs/contabilidad/cuentas-auxiliares.md) | rapida | Pendiente de validación | 0 | 0 | 2026-09-30 |
 | distribucion | [Distribución](../docs/distribucion/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
@@ -64,7 +69,7 @@
 | productos-inventario | [¿Cómo manejo las presentaciones de compra y de venta?](../docs/productos-inventario/presentaciones.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | productos-inventario | [¿Cómo registro un celular con su IMEI?](../docs/productos-inventario/registrar-imei.md) | rapida | Pendiente de validación | 7 | 0 | 2026-10-05 |
 | recursos-humanos | [Nómina y recursos humanos](../docs/recursos-humanos/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-10-05 |
-| recursos-humanos | [¿Cómo envío la nómina electrónica a la DIAN?](../docs/recursos-humanos/nomina-electronica.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-05 |
+| recursos-humanos | [¿Cómo envío la nómina electrónica a la DIAN?](../docs/recursos-humanos/nomina-electronica.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-21 |
 | recursos-humanos | [¿Cómo liquido y pago la nómina?](../docs/recursos-humanos/liquidar-nomina.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-05 |
 | recursos-humanos | [¿Cómo registro las vacaciones de un empleado?](../docs/recursos-humanos/registrar-vacaciones.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-05 |
 | recursos-humanos | [¿Cómo registro un empleado?](../docs/recursos-humanos/registrar-empleado.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-05 |

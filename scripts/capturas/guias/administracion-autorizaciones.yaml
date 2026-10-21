@@ -1,0 +1,18 @@
+guia: administracion/autorizaciones.md
+# Solo consulta: la pantalla guarda sola, así que el robot NO cambia
+# interruptores ni autorizadores en la empresa demo.
+orden: 92
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/authorizations/settings
+      - esperar: 'text=Configurar autorizaciones'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'section:has(:is(h2,h3):has-text("Autorizadores generales"))'
+  - paso: 3
+    resaltar: 'section:has(:is(h2,h3)) >> nth=1'
+  - paso: 4
+    resaltar: '[data-testid^="authorization-operation-"] >> nth=0'
+  - paso: 5
+    resaltar: '[data-testid="authorization-settings-save-status"]'

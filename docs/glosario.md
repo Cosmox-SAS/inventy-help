@@ -34,6 +34,9 @@ Contar el efectivo de la caja al cerrarla y compararlo con lo esperado. · <span
 ### Atributos y variantes { #atributos-y-variantes }
 Atributos = características (talla, color). Variantes = cada combinación (camiseta roja talla M), que se maneja como producto propio. Se activa en <span class="ruta">Configuración › Módulos › Inventario</span>. Ver [¿Cómo creo productos con variantes?](productos-inventario/variantes.md).
 
+### Autorización { #autorizacion }
+Permiso que un autorizador da antes de que se ejecute una operación, como anular un documento. · <span class="ruta">Configuración › Accesos › Autorizaciones</span> · [Guía](administracion/autorizaciones.md)
+
 ## B
 
 ### Base gravable { #base-gravable }
@@ -206,6 +209,9 @@ Documento para entregar mercancía **antes** de facturarla. Luego se factura en 
 
 ### Repartidor { #repartidor }
 Domiciliario que entrega pedidos. Se crea a partir de un proveedor (tercero). · <span class="ruta">Restaurante › Repartidores</span> · [Guía](restaurante/domicilios.md)
+
+### Requisición { #requisicion }
+Pedido de mercancía que una sede le hace a compras; compras la resuelve con traslados, órdenes de compra o preórdenes. · <span class="ruta">Compras › Operación › Requisiciones</span> · [Guía](compras/requisiciones.md)
 
 ### Resolución { #resolucion }
 Autorización de la DIAN con el prefijo y rango de números para documentos electrónicos. · <span class="ruta">Fiscal › Resoluciones</span> · [Guía](facturacion-electronica/resoluciones.md)

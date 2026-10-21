@@ -2,6 +2,96 @@
 
 > Generado por `scripts/sync_erp.py` después de cada `git pull` en inventy-erp. Lo más reciente, arriba.
 
+## 2026-10-21 17:47 · inventy-erp `f33788484..e8288fd55`
+
+Último commit: feat(users): sugerir contraseña al crear y editar usuarios (#1738)
+
+**63** archivos de interfaz cambiaron · **14** textos quitados · **1** guías afectadas.
+
+### Guías que requieren actualización
+
+- [ ] [recursos-humanos/nomina-electronica.md](../docs/recursos-humanos/nomina-electronica.md)
+    - «Enviar todos los pendientes» ya no existe en Inventy
+
+### Cambios en el menú
+
+- ➕ Autorizaciones
+- ➕ Mi cuenta
+- ➕ Notificaciones
+- ➕ Requisiciones
+- ➕ Solicitudes de autorización
+- ➕ Sugerido de compras
+
+### Pantallas nuevas (revisar si necesitan guía)
+
+- `resources/js/pages/authorizations/index.tsx`
+- `resources/js/pages/authorizations/settings.tsx`
+- `resources/js/pages/authorizations/show.tsx`
+- `resources/js/pages/notifications/components/notification-bulk-bar.tsx`
+- `resources/js/pages/notifications/index.tsx`
+- `resources/js/pages/purchases/report/purchase-suggestion/index.tsx`
+- `resources/js/pages/purchases/requisitions/create.tsx`
+- `resources/js/pages/purchases/requisitions/edit.tsx`
+- `resources/js/pages/purchases/requisitions/form.tsx`
+- `resources/js/pages/purchases/requisitions/index.tsx`
+- `resources/js/pages/purchases/requisitions/show.tsx`
+
+<details><summary>Archivos con cambios de texto</summary>
+
+- `resources/js/components/authorizations/PendingAuthorizationNotice.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/navigation/navigation-registry.ts` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/notifications/notification-bell.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/components/users/suggested-password-fields.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/authorizations/index.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/authorizations/settings.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/authorizations/show.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/banks/consignations/components/VoidCashDepositDialog.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/banks/consignations/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/distribution/presales/show.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/expenses/components/VoidExpenseDialog.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/electronic-payroll/index.tsx` (modificado): 3 texto(s) quitados, 3 agregados
+- `resources/js/pages/hr/payroll/periods/show.tsx` (modificado): 1 texto(s) quitados, 0 agregados
+- `resources/js/pages/income/components/VoidIncomeDialog.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/adjustments/form.tsx` (modificado): 2 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/adjustments/show.tsx` (modificado): 3 texto(s) quitados, 3 agregados
+- `resources/js/pages/inventory/cost-adjustments/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/notifications/components/notification-bulk-bar.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/notifications/index.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/purchases/delivery-notes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/purchases/expense-legalizations/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/purchases/purchase-invoices/show.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/purchases/report/purchase-suggestion/index.tsx` (nuevo): 0 texto(s) quitados, 20 agregados
+- `resources/js/pages/purchases/requisitions/create.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/purchases/requisitions/edit.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/purchases/requisitions/form.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/purchases/requisitions/index.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/purchases/requisitions/show.tsx` (nuevo): 0 texto(s) quitados, 24 agregados
+- `resources/js/pages/sales/delivery-notes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/quotes/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/quotes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/sale-invoices/show.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/settings/components/purchases-section.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/treasury/account-compensations/components/VoidAccountCompensationDialog.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/treasury/account-compensations/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/treasury/money-transfers/components/VoidMoneyTransferDialog.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/treasury/money-transfers/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+
+</details>
+
+### Qué actualizó Claude
+
+- [recursos-humanos/nomina-electronica.md](../docs/recursos-humanos/nomina-electronica.md): «Enviar todos los pendientes» ahora es **Transmitir pendientes**; la nómina electrónica se transmite desde que el período está **Liquidada** (ya no hay que esperar a **Pagada**); el período pasa a **Transmitida DIAN** cuando está pagado y la DIAN aceptó todo; nueva fila en *Si algo falla*; resaltado del paso 2 en el recorrido de captura. **Verificada en el código** → `pendiente-validacion`.
+
+Guías nuevas (`borrador`, con capturas provisionales):
+
+- [compras/requisiciones.md](../docs/compras/requisiciones.md) — Compras › Operación › Requisiciones (pedir y gestionar).
+- [compras/sugerido-compras.md](../docs/compras/sugerido-compras.md) — Compras › Reportes › Sugerido de compras (1 `PENDIENTE DE VALIDACIÓN FUNCIONAL` sobre **Exportar Excel**).
+- [administracion/autorizaciones.md](../docs/administracion/autorizaciones.md) — Configuración › Accesos › Autorizaciones.
+- [administracion/solicitudes-autorizacion.md](../docs/administracion/solicitudes-autorizacion.md) — Configuración › Mi cuenta › Solicitudes de autorización.
+- [administracion/notificaciones.md](../docs/administracion/notificaciones.md) — Configuración › Mi cuenta › Notificaciones.
+
+«Mi cuenta» es un grupo del menú, no una función: no lleva guía propia. Glosario: se agregaron **Autorización** y **Requisición**.
+
 ## 2026-10-01 19:06 · inventy-erp `d6fb7d41..a90cbe5b`
 
 Último commit: fix(pos): permitir vender sin stock cuando "Vender con stock en negativo" está activo (#1542)
