@@ -116,6 +116,8 @@ nav:
       - ¿Cómo registro un celular con su IMEI?: productos-inventario/registrar-imei.md
       - ¿Cómo hago un traslado entre sedes?: productos-inventario/traslados.md
       - ¿Cómo manejo las presentaciones de compra y de venta?: productos-inventario/presentaciones.md
+      - ¿Cuándo debo crear una presentación y cuándo no?: productos-inventario/cuando-crear-presentaciones.md
+      - ¿Cómo importo las presentaciones de varios productos a la vez?: productos-inventario/importar-presentaciones.md
       - ¿Cómo creo productos con variantes (talla, color, medida)?: productos-inventario/variantes.md
   - Compras:
       - compras/index.md

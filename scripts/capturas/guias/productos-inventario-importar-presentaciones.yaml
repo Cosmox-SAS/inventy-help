@@ -1,0 +1,24 @@
+guia: productos-inventario/importar-presentaciones.md
+# Corre después de productos-inventario/presentaciones (que activa la opción
+# Presentaciones de la empresa). Los pasos 3, 5, 6 y 7 son manuales: el paso 3
+# es la plantilla abierta en Excel y los otros necesitan un archivo ya subido,
+# que el robot no puede cargar desde el disco.
+orden: 30
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/inventory/presentation-imports/create
+      - esperar: 'text=Paso 1 — Descarga la plantilla'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'main a:has-text("Descargar plantilla")'
+  - paso: 3
+    manual: Plantilla plantilla-presentaciones-<empresa>.xlsx abierta en Excel, con la fila de ejemplo en gris y la lista desplegable de la columna Unidad abierta.
+  - paso: 4
+    resaltar: '[aria-label="Seleccionar archivo de presentaciones en formato XLSX"]'
+  - paso: 5
+    manual: Vista previa de una importación con filas válidas y con errores, resaltando los contadores Presentaciones válidas y Con errores.
+  - paso: 6
+    manual: Una celda de la vista previa en modo edición, con el dato siendo corregido y la papelera de la fila visible.
+  - paso: 7
+    manual: Botón "Importar N presentaciones" de la vista previa, con N filas válidas.

@@ -23,6 +23,8 @@ tags:
 
 **Qué es:** un empaque del producto (caja, paquete, blíster) con su propio código de barras y precio. **No hay presentaciones separadas de compra y de venta**: las mismas sirven para las dos.
 
+**Antes de empezar:** si no tienes claro si tu caso necesita una presentación, una variante o un producto aparte, mira [¿Cuándo debo crear una presentación y cuándo no?](cuando-crear-presentaciones.md).
+
 ## Pasos
 
 **Paso 1.** Activa la opción (una sola vez para la empresa): ingresa a <span class="ruta">Configuración › Módulos</span>, elige **Inventario** y enciende **Presentaciones**. Se guarda solo.
@@ -69,10 +71,12 @@ tags:
 | *Ya existe un precio para esta lista/presentación/sede.* | Ese precio ya está creado: edítalo en vez de agregar otro. |
 | Al subir el XML del proveedor no elige la caja | La referencia del proveedor identifica el **producto**, no el empaque. Elige tú la presentación en esa línea. |
 | El costo promedio quedó muy alto o muy bajo | Revisa la línea de la compra: con la presentación elegida, el **Precio** debe ser el de **una caja**, no el de una unidad. |
-| Muchos productos con empaques | Usa <span class="ruta">Inventario › Importar presentaciones</span>. |
+| Muchos productos con empaques | Usa la [importación masiva](importar-presentaciones.md). |
 
 ## Relacionados
 
+- [¿Cuándo debo crear una presentación y cuándo no?](cuando-crear-presentaciones.md)
+- [¿Cómo importo las presentaciones de varios productos a la vez?](importar-presentaciones.md)
 - [¿Cómo creo un producto?](crear-producto.md)
 - [¿Cómo registro una factura de compra?](../compras/registrar-factura-compra.md)
 - [¿Cómo vendo en el POS?](../pos/vender-en-pos.md)
