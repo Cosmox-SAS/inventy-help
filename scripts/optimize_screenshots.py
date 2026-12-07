@@ -23,7 +23,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CAPTURES = DOCS / "assets" / "capturas"
 MARKDOWN_LINK = re.compile(r"(!?\[[^\]]*\]\()([^\s)]+)(\))")
-FENCED_BLOCK = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$", re.M | re.S)
+# Articles are read as bytes, so a CRLF checkout keeps its \r: the closing
+# fence must tolerate it or the block goes undetected and its example links
+# get rewritten like live ones.
+FENCED_BLOCK = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t\r]*$", re.M | re.S)
 INLINE_CODE = re.compile(r"(`+).*?\1", re.S)
 PNG_TOKEN = re.compile(r"[^\s<>'\"()\[\]`=]+?\.png\b")
 
