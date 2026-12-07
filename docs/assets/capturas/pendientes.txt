@@ -37,3 +37,9 @@ assets/capturas/restaurante/varias-cuentas-mesa/paso-4.png
 assets/capturas/restaurante/varias-cuentas-mesa/paso-5.png
 assets/capturas/ventas/regalar-producto/paso-6.png
 assets/capturas/ventas/regalar-producto/paso-7.png
+assets/capturas/ventas/reporte-ventas/paso-1.png
+assets/capturas/ventas/reporte-ventas/paso-2.png
+assets/capturas/ventas/reporte-ventas/paso-3.png
+assets/capturas/ventas/reporte-ventas/paso-4.png
+assets/capturas/ventas/reporte-ventas/paso-5.png
+assets/capturas/ventas/reporte-ventas/paso-6.png

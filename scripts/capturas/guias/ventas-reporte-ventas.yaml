@@ -1,0 +1,36 @@
+guia: ventas/reporte-ventas.md
+# Solo consulta. Corre después de las facturas y la devolución de la demo
+# (ventas/crear-factura-venta orden 40, ventas/devolucion-venta orden 55) para
+# que el reporte y la fila Totales tengan datos reales.
+orden: 60
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/sales/report/sales
+      - esperar: 'main table, text=Sin facturas'
+    resaltar: 'main'
+  - paso: 2
+    acciones:
+      - abrir: 'button:has-text("Todas las fechas")'
+      - esperar: 'button:text-is("Aplicar")'
+    resaltar: 'button:text-is("Aplicar") >> xpath=ancestor::div[1]'
+  - paso: 3
+    acciones:
+      - tecla: Escape
+      - esperar: 'button:has-text("Sede")'
+      - abrir: 'button:has-text("Sede")'
+      - pausa: 500
+    resaltar: 'button:has-text("Sede")'
+  - paso: 4
+    acciones:
+      - tecla: Escape
+      - abrir: 'button:has-text("Filtros")'
+      - esperar: 'text=Todos los estados'
+    resaltar: 'text=Todos los estados >> xpath=ancestor::div[3]'
+  - paso: 5
+    acciones:
+      - tecla: Escape
+      - esperar: 'main table tbody tr:has-text("Totales")'
+    resaltar: 'main table tbody tr:has-text("Totales")'
+  - paso: 6
+    resaltar: 'main a:has-text("Exportar Excel")'
