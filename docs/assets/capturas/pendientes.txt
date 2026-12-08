@@ -21,10 +21,7 @@ assets/capturas/primeros-pasos/configurar-empresa/paso-6.png
 assets/capturas/primeros-pasos/crear-usuarios/paso-5.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-3.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-4.png
-assets/capturas/productos-inventario/importar-presentaciones/paso-1.png
-assets/capturas/productos-inventario/importar-presentaciones/paso-2.png
 assets/capturas/productos-inventario/importar-presentaciones/paso-3.png
-assets/capturas/productos-inventario/importar-presentaciones/paso-4.png
 assets/capturas/productos-inventario/importar-presentaciones/paso-5.png
 assets/capturas/productos-inventario/importar-presentaciones/paso-6.png
 assets/capturas/productos-inventario/importar-presentaciones/paso-7.png
@@ -44,9 +41,3 @@ assets/capturas/restaurante/varias-cuentas-mesa/paso-4.png
 assets/capturas/restaurante/varias-cuentas-mesa/paso-5.png
 assets/capturas/ventas/regalar-producto/paso-6.png
 assets/capturas/ventas/regalar-producto/paso-7.png
-assets/capturas/ventas/reporte-ventas/paso-1.png
-assets/capturas/ventas/reporte-ventas/paso-2.png
-assets/capturas/ventas/reporte-ventas/paso-3.png
-assets/capturas/ventas/reporte-ventas/paso-4.png
-assets/capturas/ventas/reporte-ventas/paso-5.png
-assets/capturas/ventas/reporte-ventas/paso-6.png

@@ -1,36 +1,43 @@
 guia: ventas/reporte-ventas.md
-# Solo consulta. Corre después de las facturas y la devolución de la demo
-# (ventas/crear-factura-venta orden 40, ventas/devolucion-venta orden 55) para
-# que el reporte y la fila Totales tengan datos reales.
+# Solo consulta. Entra con un rango de fechas amplio en la URL: el reporte se
+# abre mostrando solo el día de hoy, que en la demo casi siempre está vacío, y
+# las capturas tienen que mostrar facturas y la fila Totales.
 orden: 60
 pasos:
   - paso: 1
     acciones:
-      - ir: /{tenant}/sales/report/sales
-      - esperar: 'main table, text=Sin facturas'
-    resaltar: 'main'
+      - ir: /{tenant}/sales/report/sales?date_from=2026-01-01&date_to=2026-12-31
+      - esperar: 'main table tbody tr:has-text("Totales")'
+      - pausa: 600
+    resaltar: 'a[data-testid$="/sales/report/sales"]'
   - paso: 2
+    # El botón de fechas no tiene texto fijo (muestra el rango activo), así que
+    # se localiza por su icono de calendario.
     acciones:
-      - abrir: 'button:has-text("Todas las fechas")'
+      - abrir: 'main button:has(svg.lucide-calendar-days)'
       - esperar: 'button:text-is("Aplicar")'
-    resaltar: 'button:text-is("Aplicar") >> xpath=ancestor::div[1]'
+      - pausa: 400
+    resaltar: 'main button:has(svg.lucide-calendar-days)'
   - paso: 3
     acciones:
       - tecla: Escape
-      - esperar: 'button:has-text("Sede")'
-      - abrir: 'button:has-text("Sede")'
+      - esperar: '[data-testid="branch-filter"]'
+      - abrir: '[data-testid="branch-filter"] >> button'
       - pausa: 500
-    resaltar: 'button:has-text("Sede")'
+    resaltar: '[data-testid="branch-filter"]'
   - paso: 4
     acciones:
       - tecla: Escape
       - abrir: 'button:has-text("Filtros")'
-      - esperar: 'text=Todos los estados'
-    resaltar: 'text=Todos los estados >> xpath=ancestor::div[3]'
+      - esperar: 'VENTANA'
+      - pausa: 400
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
   - paso: 5
     acciones:
       - tecla: Escape
       - esperar: 'main table tbody tr:has-text("Totales")'
+      - pausa: 500
     resaltar: 'main table tbody tr:has-text("Totales")'
   - paso: 6
     resaltar: 'main a:has-text("Exportar Excel")'

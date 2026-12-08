@@ -26,7 +26,7 @@ tags:
 
 ![Paso 1: pantalla Reporte de ventas](../assets/capturas/ventas/reporte-ventas/paso-1.png)
 
-**Paso 2.** Haz clic en **Todas las fechas** y elige el período: en el calendario haz clic en el día inicial, luego en el día final y haz clic en **Aplicar**.
+**Paso 2.** El reporte se abre mostrando solo las ventas **de hoy**. Haz clic en el botón de fechas —el del icono de calendario, que muestra el rango activo— y elige el período: en el calendario haz clic en el día inicial, luego en el día final y haz clic en **Aplicar**.
 
 ![Paso 2: selector de rango de fechas](../assets/capturas/ventas/reporte-ventas/paso-2.png)
 
@@ -52,7 +52,7 @@ tags:
 
 | Filtro | Dónde está | Para qué sirve |
 |---|---|---|
-| **Fechas** | Barra de arriba, botón **Todas las fechas** | Limita el reporte a un período (por ejemplo, del 1 al 30 de noviembre). |
+| **Fechas** | Barra de arriba, el botón con el icono de calendario | Limita el reporte a un período (por ejemplo, del 1 al 30 de noviembre). Al entrar siempre viene en el día de hoy. |
 | **Sede** | Barra de arriba | Muestra solo las ventas de una sede, o de **Todas las sedes**. |
 | **Buscar** | Barra de arriba | Busca por código de la factura, consecutivo DIAN o nombre del cliente. |
 | **Código** | Ventana **Filtros** | Trae una factura por su código. |
@@ -75,7 +75,7 @@ Para volver a empezar, abre **Filtros** y haz clic en **Limpiar filtros**.
 | No veo el botón **Exportar Excel** | Te falta el permiso **Exportar reporte de ventas a Excel**. |
 | *El reporte tiene … facturas y el límite de exportación es de 200000* | Reduce el rango de fechas o agrega más filtros, y vuelve a exportar. |
 | El archivo no baja de inmediato y aparece *Estamos generando el reporte de ventas* | Son más de 5.000 facturas. Inventy lo arma aparte y te avisa en las notificaciones cuando esté listo para descargar. |
-| *Sin facturas* aunque sabes que hubo ventas | Revisa el rango de fechas y la sede. Las facturas en **Borrador** y las **Anulada** nunca entran al reporte. |
+| *Sin facturas* al entrar, aunque sabes que hubo ventas | El reporte arranca en el día de hoy. Amplía el rango de fechas y revisa la sede. Las facturas en **Borrador** y las **Anulada** nunca entran al reporte. |
 | Falta una factura que sí hiciste | Si se numeró con una resolución de documento de entrega, está en <span class="ruta">Ventas › Reportes › Reporte de ventas documentos de entrega</span>, no en este. |
 | Aviso amarillo *No se pudieron resolver a un nombre legible los siguientes filtros* | El filtro sigue aplicado y el resultado es válido. Si quieres quitar la duda, vuelve a elegir el cliente o el vendedor en **Filtros**. |
 | El total no coincide con lo que esperabas | Compara con **Venta Neta** (el total menos las devoluciones), no con **Total**. El **Domicilio** y la **Propina** ya están sumados dentro del **Total**. |
