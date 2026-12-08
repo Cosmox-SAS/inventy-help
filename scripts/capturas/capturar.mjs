@@ -261,7 +261,10 @@ async function main() {
     }
 
     const navegador = await chromium.launch({ channel: 'chrome', headless: !visible }).catch(() => chromium.launch({ headless: !visible }));
-    const pendientes = new Set(fs.existsSync(PENDIENTES) ? fs.readFileSync(PENDIENTES, 'utf8').split('\n').filter(Boolean) : []);
+    // split(/\r?\n/), nunca split('\n'): en un checkout CRLF cada entrada se
+    // quedaba con un '\r' final y pendientes.delete() no encontraba nunca la
+    // ruta, así que una captura real seguía figurando como pendiente.
+    const pendientes = new Set(fs.existsSync(PENDIENTES) ? fs.readFileSync(PENDIENTES, 'utf8').split(/\r?\n/).filter(Boolean) : []);
     const resultados = [];
 
     for (const guia of guias) {

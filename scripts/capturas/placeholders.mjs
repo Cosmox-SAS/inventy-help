@@ -34,7 +34,10 @@ for (const md of archivosMd(DOCS)) {
     }
 }
 
-const pendientes = new Set(fs.existsSync(PENDIENTES) ? fs.readFileSync(PENDIENTES, 'utf8').split('\n').filter(Boolean) : []);
+// split(/\r?\n/), nunca split('\n'): en un checkout CRLF las entradas leídas
+// conservan un '\r' final y no coinciden con las que agrega este script, así
+// que la misma ruta podía quedar dos veces en la lista.
+const pendientes = new Set(fs.existsSync(PENDIENTES) ? fs.readFileSync(PENDIENTES, 'utf8').split(/\r?\n/).filter(Boolean) : []);
 
 if (faltantes.length) {
     const navegador = await chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch());

@@ -71,7 +71,9 @@ def capturas_pendientes() -> set[str]:
     variants = set(listed)
     for name in listed:
         if name.endswith((".png", ".webp")):
-            variants.update({str(Path(name).with_suffix(ext)) for ext in (".png", ".webp")})
+            # as_posix(), never str(): the callers compare against posix paths,
+            # and str() emits backslashes on Windows, so no variant would match.
+            variants.update({Path(name).with_suffix(ext).as_posix() for ext in (".png", ".webp")})
     return variants
 
 
