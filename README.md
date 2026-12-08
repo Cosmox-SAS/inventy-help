@@ -71,7 +71,8 @@ npm run capturas -- --ver                    # viendo el navegador
 npm run capturas:placeholders                # imágenes "Captura pendiente" para las que falten
 ```
 
-- Recorridos por guía: `scripts/capturas/guias/*.yaml` (acciones: `menu`, `ir`, `abrir`, `llenar`, `escribir`, `tecla`, `esperar`, `pausa`; `resaltar`, `recortar`, `manual`, `sin_sesion`).
+- Recorridos por guía: `scripts/capturas/guias/*.yaml` (acciones: `menu`, `ir`, `abrir`, `llenar`, `escribir`, `subir`, `tecla`, `esperar`, `pausa`; `resaltar`, `recortar`, `manual`, `sin_sesion`).
+- `subir` carga un archivo en un campo de tipo archivo: `subir: { 'input[type="file"]': scripts/capturas/archivos/ejemplo.xlsx }`. La ruta va relativa a la raíz del repositorio y los archivos de ejemplo viven en `scripts/capturas/archivos/`.
 - **Nunca guarda datos en la demo:** bloquea clics en *Guardar, Confirmar, Crear, Validar, Aprobar…* salvo que el paso tenga `guarda_datos: true` y se corra con `CAPTURAS_PERMITIR_GUARDAR=1`. Toma la foto justo antes de confirmar.
 - Resultado en `gestion/capturas-reporte.md` (pasos que fallaron y pasos de captura manual).
 - `.env.capturas` no se sube a Git. Usa solo un usuario de una **empresa de demostración**.
