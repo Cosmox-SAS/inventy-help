@@ -1,0 +1,51 @@
+guia: productos-inventario/importar-presentaciones.md
+# Corre después de productos-inventario/presentaciones (que activa la opción
+# Presentaciones de la empresa).
+#
+# Los pasos 5 a 7 suben scripts/capturas/archivos/presentaciones-ejemplo.xlsx,
+# que trae tres filas válidas y dos con error a propósito, para que la vista
+# previa muestre los dos casos. Subir el archivo crea una importación en
+# borrador (expira sola a las 24 h) y por eso el paso 5 lleva `guarda_datos`:
+# hay que correr esta guía con CAPTURAS_PERMITIR_GUARDAR=1. La importación
+# NUNCA se confirma: del paso 7 solo se fotografía el botón.
+#
+# El paso 3 es la plantilla abierta en Excel: ninguna herramienta de captura de
+# páginas web puede tomarla, hay que hacerla a mano.
+orden: 30
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/inventory/presentation-imports/create
+      - esperar: 'text=Paso 1 — Descarga la plantilla'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'main a:has-text("Descargar plantilla")'
+  - paso: 3
+    manual: Plantilla plantilla-presentaciones-<empresa>.xlsx abierta en Excel, con la fila de ejemplo en gris y la lista desplegable de la columna Unidad abierta.
+  - paso: 4
+    resaltar: '[aria-label="Seleccionar archivo de presentaciones en formato XLSX"]'
+  - paso: 5
+    guarda_datos: true
+    acciones:
+      - ir: /{tenant}/inventory/presentation-imports/create
+      - subir:
+          'input[type="file"]': scripts/capturas/archivos/presentaciones-ejemplo.xlsx
+      - clic: 'button:has-text("Subir archivo")'
+      - esperar: 'text=Presentaciones válidas'
+      - pausa: 900
+    resaltar: '[data-testid="import-info"]'
+  - paso: 6
+    acciones:
+      # Se busca por el valor "Kilogramo" y no por posición: es justo el dato
+      # que esa fila tiene mal, así la captura muestra la corrección del error
+      # y no la de una celda correcta.
+      # text-is (coincidencia exacta) y no has-text: la celda del nombre dice
+      # "KILOGRAMO X2" y se llevaba el clic.
+      - abrir: 'main table tbody tr:has-text("ACIDO GRASO") >> button:text-is("Kilogramo")'
+      - pausa: 600
+    resaltar: 'main table tbody tr >> nth=1'
+  - paso: 7
+    acciones:
+      - tecla: Escape
+      - pausa: 400
+    resaltar: '[data-testid="import-actions"]'

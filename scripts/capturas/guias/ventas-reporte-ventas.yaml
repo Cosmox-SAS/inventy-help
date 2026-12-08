@@ -1,0 +1,43 @@
+guia: ventas/reporte-ventas.md
+# Solo consulta. Entra con un rango de fechas amplio en la URL: el reporte se
+# abre mostrando solo el día de hoy, que en la demo casi siempre está vacío, y
+# las capturas tienen que mostrar facturas y la fila Totales.
+orden: 60
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/sales/report/sales?date_from=2026-01-01&date_to=2026-12-31
+      - esperar: 'main table tbody tr:has-text("Totales")'
+      - pausa: 600
+    resaltar: 'a[data-testid$="/sales/report/sales"]'
+  - paso: 2
+    # El botón de fechas no tiene texto fijo (muestra el rango activo), así que
+    # se localiza por su icono de calendario.
+    acciones:
+      - abrir: 'main button:has(svg.lucide-calendar-days)'
+      - esperar: 'button:text-is("Aplicar")'
+      - pausa: 400
+    resaltar: 'main button:has(svg.lucide-calendar-days)'
+  - paso: 3
+    acciones:
+      - tecla: Escape
+      - esperar: '[data-testid="branch-filter"]'
+      - abrir: '[data-testid="branch-filter"] >> button'
+      - pausa: 500
+    resaltar: '[data-testid="branch-filter"]'
+  - paso: 4
+    acciones:
+      - tecla: Escape
+      - abrir: 'button:has-text("Filtros")'
+      - esperar: 'VENTANA'
+      - pausa: 400
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+  - paso: 5
+    acciones:
+      - tecla: Escape
+      - esperar: 'main table tbody tr:has-text("Totales")'
+      - pausa: 500
+    resaltar: 'main table tbody tr:has-text("Totales")'
+  - paso: 6
+    resaltar: 'main a:has-text("Exportar Excel")'

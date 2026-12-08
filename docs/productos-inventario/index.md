@@ -16,6 +16,10 @@ revisado: 2026-09-29
 - [¿Cómo hago un ajuste de inventario?](ajuste-inventario.md)
 - [¿Cómo hago un traslado entre sedes?](traslados.md)
 - [¿Cómo manejo las presentaciones de compra y de venta?](presentaciones.md)
+- [¿Cuándo debo crear una presentación y cuándo no?](cuando-crear-presentaciones.md)
+- [¿Cómo importo las presentaciones de varios productos a la vez?](importar-presentaciones.md)
+- [¿Cómo creo productos con variantes (talla, color, medida)?](variantes.md)
+- [¿Cómo registro un celular con su IMEI?](registrar-imei.md)
 - [Soluciones rápidas: productos e inventario](../soluciones-rapidas/productos-inventario.md)
 
 ## ¿Qué hay en el menú Inventario?
@@ -35,4 +39,4 @@ revisado: 2026-09-29
 
 ## Próximamente
 
-Editar productos · Categorías · Unidades de medida · Importar productos · Servicios · Variantes · Kits · Conteo físico · Kardex · Etiquetas · Lotes y vencimientos · Seriales.
+Editar productos · Categorías · Unidades de medida · Importar productos · Servicios · Kits · Conteo físico · Kardex · Etiquetas · Lotes y vencimientos · Seriales.

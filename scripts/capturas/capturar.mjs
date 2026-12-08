@@ -221,6 +221,16 @@ async function ejecutarPaso(page, paso, ctx) {
             case 'escribir':
                 for (const [sel, texto] of Object.entries(valor)) await localizar(page, sel).pressSequentially(expandir(texto), { delay: 30 });
                 break;
+            case 'subir':
+                // Carga un archivo en un <input type="file">, normalmente oculto
+                // detrás de un recuadro "arrastra aquí". La ruta se da relativa a
+                // la raíz del repositorio (ej. scripts/capturas/archivos/x.xlsx).
+                for (const [sel, archivo] of Object.entries(valor)) {
+                    const ruta = path.join(RAIZ, expandir(archivo));
+                    if (!fs.existsSync(ruta)) throw new Error(`No existe el archivo a subir: ${archivo}`);
+                    await localizar(page, sel).setInputFiles(ruta);
+                }
+                break;
             case 'tecla':
                 await page.keyboard.press(valor);
                 break;

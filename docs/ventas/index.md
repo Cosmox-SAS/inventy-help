@@ -28,6 +28,7 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Cómo anulo una factura de venta?](anular-factura.md)
 - [¿Cómo registro una devolución de venta?](devolucion-venta.md)
 - [¿Cómo regalo un producto al vender otro?](regalar-producto.md)
+- [¿Cómo descargo un reporte de ventas?](reporte-ventas.md)
 
 ## Estados de una factura de venta
 
@@ -40,4 +41,4 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 
 ## Próximamente
 
-Facturas recurrentes · Vendedores · Remisiones · Reportes de ventas (Productos vendidos, Rentabilidad por ítem, Ventas).
+Facturas recurrentes · Vendedores · Remisiones · Promociones · Otros reportes de ventas (Productos vendidos, Rentabilidad por ítem, Ventas por vendedor, Metas de venta).
