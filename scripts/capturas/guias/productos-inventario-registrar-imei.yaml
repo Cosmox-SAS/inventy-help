@@ -30,13 +30,13 @@ pasos:
       - ir: /{tenant}/inventory/adjustments/create
       - esperar: 'text=Datos del ajuste'
       - llenar: { '#notes': 'Ingreso de celulares' }
-      - elegir: { 'section:has(h2:has-text("Lineas del ajuste")) >> button:has-text("Buscar producto")': 'SAMSUNG GALAXY A15' }
-      - llenar: { 'section:has(h2:has-text("Lineas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=0': '2', 'section:has(h2:has-text("Lineas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=1': '650000' }
+      - elegir: { 'section:has(h2:has-text("Líneas del ajuste")) >> button:has-text("Buscar producto")': 'SAMSUNG GALAXY A15' }
+      - llenar: { 'section:has(h2:has-text("Líneas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=0': '2', 'section:has(h2:has-text("Líneas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=1': '650000' }
       - pausa: 800
-    resaltar: 'section:has(h2:has-text("Lineas del ajuste"))'
+    resaltar: 'section:has(h2:has-text("Líneas del ajuste"))'
   - paso: 4
     acciones:
-      - abrir: 'section:has(h2:has-text("Lineas del ajuste")) >> button:has-text("seriales")'
+      - abrir: 'section:has(h2:has-text("Líneas del ajuste")) >> button:has-text("seriales")'
       - esperar: '#identifier-type'
       - llenar: { '#identifier-type': 'IMEI1', '#identifier-value': '350000000000011' }
       - tecla: Enter

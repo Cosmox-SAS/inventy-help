@@ -21,7 +21,17 @@ assets/capturas/primeros-pasos/configurar-empresa/paso-6.png
 assets/capturas/primeros-pasos/crear-usuarios/paso-5.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-3.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-4.png
+assets/capturas/productos-inventario/baja-rotacion/paso-1.png
+assets/capturas/productos-inventario/baja-rotacion/paso-2.png
+assets/capturas/productos-inventario/baja-rotacion/paso-3.png
+assets/capturas/productos-inventario/baja-rotacion/paso-4.png
+assets/capturas/productos-inventario/baja-rotacion/paso-5.png
 assets/capturas/productos-inventario/importar-presentaciones/paso-3.png
+assets/capturas/productos-inventario/inventario-a-una-fecha/paso-1.png
+assets/capturas/productos-inventario/inventario-a-una-fecha/paso-2.png
+assets/capturas/productos-inventario/inventario-a-una-fecha/paso-3.png
+assets/capturas/productos-inventario/inventario-a-una-fecha/paso-4.png
+assets/capturas/productos-inventario/inventario-a-una-fecha/paso-5.png
 assets/capturas/productos-inventario/presentaciones/paso-8.png
 assets/capturas/productos-inventario/registrar-imei/paso-6.png
 assets/capturas/productos-inventario/registrar-imei/paso-7.png

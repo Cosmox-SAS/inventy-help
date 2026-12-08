@@ -13,6 +13,8 @@ revisado: 2026-09-29
 
 - [¿Cómo creo un producto?](crear-producto.md)
 - [¿Cuánto inventario tengo?](consultar-existencias.md)
+- [¿Cómo veo cuánto inventario tenía en una fecha pasada?](inventario-a-una-fecha.md)
+- [¿Cómo veo los productos que no se venden?](baja-rotacion.md)
 - [¿Cómo hago un ajuste de inventario?](ajuste-inventario.md)
 - [¿Cómo hago un traslado entre sedes?](traslados.md)
 - [¿Cómo manejo las presentaciones de compra y de venta?](presentaciones.md)
@@ -31,6 +33,8 @@ revisado: 2026-09-29
 | **Stock** | Cuántas unidades tienes de cada producto en cada sede y cuánto valen. |
 | **Niveles de stock** / **Alertas de stock** | Define mínimos y máximos y consulta qué productos están por agotarse. |
 | **Movimientos** / **Kardex** | Historial de entradas y salidas de cada producto. |
+| **Inventario a una fecha** | Existencias y valor del inventario al cierre de una fecha pasada. Ver [guía](inventario-a-una-fecha.md). |
+| **Baja rotación** | Productos con existencia que no se venden o se venden poco. Ver [guía](baja-rotacion.md). |
 | **Ajuste de inventario** | Corrige existencias por pérdidas, daños, sobrantes o saldo inicial. |
 | **Conteo físico** | Cuenta tu inventario real y compáralo con el sistema. |
 | **Traslados** | Mueve mercancía de una sede a otra. Ver [guía](traslados.md). |

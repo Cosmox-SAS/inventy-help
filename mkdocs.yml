@@ -112,6 +112,8 @@ nav:
       - productos-inventario/index.md
       - ¿Cómo creo un producto?: productos-inventario/crear-producto.md
       - ¿Cuánto inventario tengo?: productos-inventario/consultar-existencias.md
+      - ¿Cómo veo cuánto inventario tenía en una fecha pasada?: productos-inventario/inventario-a-una-fecha.md
+      - ¿Cómo veo los productos que no se venden?: productos-inventario/baja-rotacion.md
       - ¿Cómo hago un ajuste de inventario?: productos-inventario/ajuste-inventario.md
       - ¿Cómo registro un celular con su IMEI?: productos-inventario/registrar-imei.md
       - ¿Cómo hago un traslado entre sedes?: productos-inventario/traslados.md

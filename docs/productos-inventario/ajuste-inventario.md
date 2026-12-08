@@ -8,7 +8,7 @@ menu: "Inventario › Ajuste de inventario"
 permisos:
   - Ver ajustes de inventario
   - Crear ajustes de inventario
-revisado: 2026-09-30
+revisado: 2026-12-08
 tags:
   - Inventario
   - Ajustes
@@ -28,7 +28,7 @@ tags:
 
 ![Paso 2: datos del ajuste](../assets/capturas/productos-inventario/ajuste-inventario/paso-2.webp)
 
-**Paso 3.** En **Lineas del ajuste**, elige el producto, el **Tipo de ajuste** (ej. **Entrada manual**), la **Cantidad** y el **Costo**. Para más productos, haz clic en **Agregar linea**.
+**Paso 3.** En **Líneas del ajuste**, elige el producto, el **Tipo de ajuste** (ej. **Entrada manual**), la **Cantidad** y el **Costo**. Para más productos, haz clic en **Agregar línea**.
 
 ![Paso 3: líneas del ajuste](../assets/capturas/productos-inventario/ajuste-inventario/paso-3.webp)
 

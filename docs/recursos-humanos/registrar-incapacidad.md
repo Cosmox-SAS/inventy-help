@@ -4,10 +4,10 @@ description: "Pasos para registrar la incapacidad de un empleado por enfermedad 
 estado: pendiente-validacion
 tipo: rapida
 modulo: recursos-humanos
-menu: "Nómina › Nómina › Incapacidades"
+menu: "Nómina › Nómina › Incapacidades y licencias"
 permisos:
   - Gestionar nómina (parámetros, períodos, novedades)
-revisado: 2026-10-05
+revisado: 2026-12-08
 tags:
   - Nómina
 ---
@@ -18,7 +18,7 @@ tags:
 
 ## Pasos
 
-**Paso 1.** Ingresa a <span class="ruta">Nómina › Nómina › Incapacidades</span> y haz clic en **Nueva Incapacidad**.
+**Paso 1.** Ingresa a <span class="ruta">Nómina › Nómina › Incapacidades y licencias</span> y haz clic en **Nueva Incapacidad**.
 
 ![Paso 1: botón Nueva Incapacidad](../assets/capturas/recursos-humanos/registrar-incapacidad/paso-1.png)
 
