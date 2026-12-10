@@ -2,6 +2,487 @@
 
 > Generado por `scripts/sync_erp.py` después de cada `git pull` en inventy-erp. Lo más reciente, arriba.
 
+## 2026-12-10 11:10 · inventy-erp `9b7a61b84..d3bce937d`
+
+Último commit: fix(sales): on-time collection tier at 100% and payment date in commission detail (#2346)
+
+**7** archivos de interfaz cambiaron · **0** textos quitados · **0** guías afectadas.
+
+<details><summary>Archivos con cambios de texto</summary>
+
+- `resources/js/components/products/ProductDetailsRow.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/components/products/VariantSubRows.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/settings/components/products-section.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+
+</details>
+
+## 2026-12-08 12:44 · inventy-erp `9f6b419d4..9b7a61b84`
+
+Último commit: feat(hr): abonos extraordinarios a créditos y descuento del saldo en la liquidación (#2345)
+
+**550** archivos de interfaz cambiaron · **183** textos quitados · **5** guías afectadas.
+
+### Guías que requieren actualización
+
+> Revisado el 2026-12-08 contra inventy-erp `9b7a61b84`. Las guías marcadas ya se corrigieron. En noviembre, los avisos de descuentos, listas de precios y nómina fueron falsos positivos: los textos siguen existiendo, solo están partidos en dos líneas en el código.
+
+- [x] [finanzas/cartera-clientes.md](../docs/finanzas/cartera-clientes.md)
+    - «+90 dias» ya no existe en Inventy → posible reemplazo: «+90 días», «1-30 días», «31-60 días»
+    - «1-30 dias» ya no existe en Inventy → posible reemplazo: «+90 días», «1-30 días», «31-60 días»
+    - «31-60 dias» ya no existe en Inventy → posible reemplazo: «+90 días», «1-30 días», «31-60 días»
+    - «61-90 dias» ya no existe en Inventy → posible reemplazo: «+90 días», «1-30 días», «31-60 días»
+- [x] [finanzas/registrar-ingreso.md](../docs/finanzas/registrar-ingreso.md)
+    - «Cada factura debe tener un valor de abono o una retención para finalizar el ingreso» ya no existe en Inventy → posible reemplazo: «Anticipos y notas débito devueltos», «Buscar proveedor...», «Cada factura debe tener un valor de abono, un descuento o una retención para finalizar el ingreso»
+- [x] [productos-inventario/ajuste-inventario.md](../docs/productos-inventario/ajuste-inventario.md)
+    - «Agregar linea» ya no existe en Inventy → posible reemplazo: «Agregar línea», «Algunas variantes no están disponibles en esta sede y no se agregaron.», «Costo promedio de cada una»
+    - «Lineas del ajuste» ya no existe en Inventy → posible reemplazo: «Agregar línea», «Algunas variantes no están disponibles en esta sede y no se agregaron.», «Costo promedio de cada una»
+- [x] [productos-inventario/traslados.md](../docs/productos-inventario/traslados.md)
+    - «Confirmar recepcion» ya no existe en Inventy → posible reemplazo: «Al confirmar la recepción se libera la reserva del origen y el stock pasa a la sede destino. Esta acción no se puede deshacer.», «Al enviar el traslado, quedará pendiente de aprobación por el responsable de la sede origen.», «Confirmar recepción», «El traslado quedará pendiente de aprobación por la sede de origen y ya no podrás editarlo. ¿Deseas continuar?», «Esta acción eliminará el traslado en borrador de forma permanente.»
+- [x] [productos-inventario/variantes.md](../docs/productos-inventario/variantes.md)
+    - «Nuevo valor» ya no existe en Inventy → posible reemplazo: «Agrega valores a este atributo para usarlos en variantes.», «Agregar valores», «Ej: S, M, L, XL»
+
+### Cambios en el menú
+
+- ➕ Activos fijos
+- ➕ Averías
+- ➕ Baja rotación
+- ➕ Certificados de retención
+- ➕ Certificados laborales
+- ➕ Cierres de impuestos
+- ➕ Comisiones de vendedores
+- ➕ Conceptos de notas bancarias
+- ➕ Conceptos retención
+- ➕ Conciliación bancaria
+- ➕ Créditos bancarios
+- ➕ Créditos empleados
+- ➕ Deducciones retención
+- ➕ Depreciación
+- ➕ Devoluciones por cliente
+- ➕ Documentos sin asiento
+- ➕ Incapacidades y licencias
+- ➕ Inventario a una fecha
+- ➕ Inventario de averías
+- ➕ Notas débito y crédito
+- ➕ Obsequios de ofertas
+- ➕ Programación de pagos
+- ➕ Salidas de averías
+- ➕ Seguimiento retención
+- ➕ Venta proveedores
+- ➕ Zonas
+- ➖ Facturas sin asiento
+- ➖ Incapacidades
+
+### Pantallas nuevas (revisar si necesitan guía)
+
+- `resources/js/pages/accounting/entry-regeneration/index.tsx`
+- `resources/js/pages/accounting/entry-regeneration/regenerate-bulk-bar.tsx`
+- `resources/js/pages/accounting/tax-closings/EntryLinesTable.tsx`
+- `resources/js/pages/accounting/tax-closings/RevertTaxClosingModal.tsx`
+- `resources/js/pages/accounting/tax-closings/create.tsx`
+- `resources/js/pages/accounting/tax-closings/index.tsx`
+- `resources/js/pages/accounting/tax-closings/show.tsx`
+- `resources/js/pages/accounting/withholding-certificates/index.tsx`
+- `resources/js/pages/banks/loans/form.tsx`
+- `resources/js/pages/banks/loans/index.tsx`
+- `resources/js/pages/banks/loans/show.tsx`
+- `resources/js/pages/banks/note-concepts/concept-form-modal.tsx`
+- `resources/js/pages/banks/note-concepts/index.tsx`
+- `resources/js/pages/banks/reconciling-items/index.tsx`
+- `resources/js/pages/banks/statements/bank-notes-card.tsx`
+- `resources/js/pages/banks/statements/generate-notes-modal.tsx`
+- `resources/js/pages/banks/statements/index.tsx`
+- `resources/js/pages/banks/statements/show.tsx`
+- `resources/js/pages/banks/statements/upload-statement-modal.tsx`
+- `resources/js/pages/distribution/damage-reports/index.tsx`
+- `resources/js/pages/distribution/damage-reports/show.tsx`
+- `resources/js/pages/distribution/damaged-stock-outs/form.tsx`
+- `resources/js/pages/distribution/damaged-stock-outs/index.tsx`
+- `resources/js/pages/distribution/damaged-stock-outs/show.tsx`
+- `resources/js/pages/distribution/damaged-stock/index.tsx`
+- `resources/js/pages/distribution/dispatches/add-replacements-modal.tsx`
+- `resources/js/pages/distribution/presales/presale-financial-summary.tsx`
+- `resources/js/pages/distribution/presales/presale-totals-footer.tsx`
+- `resources/js/pages/distribution/report/customer-returns/index.tsx`
+- `resources/js/pages/distribution/report/supplier-sales/index.tsx`
+- `resources/js/pages/errors/error-page.tsx`
+- `resources/js/pages/expenses/components/BankLoanInstallmentsPaymentTable.tsx`
+- `resources/js/pages/expenses/components/EmployeeLoansDisbursementTable.tsx`
+- `resources/js/pages/expenses/components/ExpenseAttachmentsSection.tsx`
+- `resources/js/pages/expenses/components/PayrollSettlementsPaymentTable.tsx`
+- `resources/js/pages/expenses/components/PurchaseCreditNotesPaymentTable.tsx`
+- `resources/js/pages/expenses/components/SupplierBalancePickerTable.tsx`
+- `resources/js/pages/expenses/payment-batches/index.tsx`
+- `resources/js/pages/expenses/payment-batches/schedule.tsx`
+- `resources/js/pages/expenses/payment-batches/show.tsx`
+- `resources/js/pages/fixed-assets/create.tsx`
+- `resources/js/pages/fixed-assets/depreciation/index.tsx`
+- `resources/js/pages/fixed-assets/depreciation/show.tsx`
+- `resources/js/pages/fixed-assets/edit.tsx`
+- `resources/js/pages/fixed-assets/index.tsx`
+- `resources/js/pages/fixed-assets/show.tsx`
+- `resources/js/pages/hotel/rack/components/stay-summary-modal.tsx`
+- `resources/js/pages/hr/labor-certificates/index.tsx`
+- `resources/js/pages/hr/labor-certificates/templates.tsx`
+- `resources/js/pages/hr/payroll/concept-accounts/clone-accounts-modal.tsx`
+- `resources/js/pages/hr/payroll/employee-loans/form.tsx`
+- `resources/js/pages/hr/payroll/employee-loans/index.tsx`
+- `resources/js/pages/hr/payroll/employee-loans/show.tsx`
+- `resources/js/pages/hr/payroll/liquidaciones/components/settlement-tabs.tsx`
+- `resources/js/pages/hr/payroll/liquidaciones/novelties.tsx`
+- `resources/js/pages/hr/payroll/vacaciones/separate-payment-modals.tsx`
+- `resources/js/pages/hr/payroll/withholding-concepts/index.tsx`
+- `resources/js/pages/hr/payroll/withholding-deductions/index.tsx`
+- `resources/js/pages/hr/payroll/withholding-tracking/index.tsx`
+- `resources/js/pages/inventory/cost-adjustment-imports/create.tsx`
+- `resources/js/pages/inventory/cost-adjustment-imports/show.tsx`
+- `resources/js/pages/inventory/physical-counts/components/count-variant-grid-modal.tsx`
+- `resources/js/pages/inventory/physical-counts/components/finalization-progress-banner.tsx`
+- `resources/js/pages/inventory/reports/low-turnover.tsx`
+- `resources/js/pages/inventory/reports/stock-at-date.tsx`
+- `resources/js/pages/inventory/stocks/stock-pdf-export-modal.tsx`
+- `resources/js/pages/inventory/stocks/stock-presentation-quantities.tsx`
+- `resources/js/pages/products/parts/BasePriceProfitabilityFields.tsx`
+- `resources/js/pages/products/parts/MaxDiscountsTab.tsx`
+- `resources/js/pages/products/parts/VariantFamilySection.tsx`
+- `resources/js/pages/products/parts/VariantPricesTab.tsx`
+- `resources/js/pages/products/parts/VolumeDiscountsTab.tsx`
+- `resources/js/pages/promotions/branch-scope-field.tsx`
+- `resources/js/pages/purchases/purchase-notes/create.tsx`
+- `resources/js/pages/purchases/purchase-notes/index.tsx`
+- `resources/js/pages/purchases/purchase-notes/show.tsx`
+- `resources/js/pages/purchases/suppliers/components/SupplierWithholdingScopeField.tsx`
+- `resources/js/pages/sales/commissions/assignments/form.tsx`
+- `resources/js/pages/sales/commissions/assignments/index.tsx`
+- `resources/js/pages/sales/commissions/components/commission-tabs.tsx`
+- `resources/js/pages/sales/commissions/components/line-invoices-modal.tsx`
+- `resources/js/pages/sales/commissions/plans/form.tsx`
+- `resources/js/pages/sales/commissions/plans/index.tsx`
+- `resources/js/pages/sales/commissions/report/index.tsx`
+- `resources/js/pages/sales/report/sales/components/sales-report-summary-cards.tsx`
+- `resources/js/pages/sales/report/supplier-offer-gifts/index.tsx`
+- `resources/js/pages/settings/components/app-section.tsx`
+- `resources/js/pages/settings/components/receivables-section.tsx`
+- `resources/js/pages/settings/components/shop-theme-picker-modal.tsx`
+- `resources/js/pages/settings/components/table-qr-codes-modal.tsx`
+- `resources/js/pages/users/zones-field.tsx`
+- `resources/js/pages/zones/index.tsx`
+
+<details><summary>Archivos con cambios de texto</summary>
+
+- `resources/js/components/accounting/HideVoidedToggle.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/app-update-notice.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/background-export-indicator.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/banks/BankLoanEntriesModal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/cashregister/open-cash-session-modal.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/components/contacts/contact-movements-report.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/core/document-date-field-filter.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/core/document-date-field-params.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/distribution/damaged-stock-out.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/distribution/settlement-run-progress.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/distribution/settlement-summary.ts` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/expenses/ExpenseFinalizeModal.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/components/expenses/SendExpenseVoucherModal.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/fixed-assets/add-cost-modal.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/components/fixed-assets/capitalize-modal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/fixed-assets/fixed-asset-form.tsx` (nuevo): 0 texto(s) quitados, 40 agregados
+- `resources/js/components/hr/CostCenterSharesEditor.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/hr/WithholdingBreakdownModal.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/components/hr/employee-loans/LoanConditionsFields.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/components/hr/employee-loans/LoanImplicitScheduleSection.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/components/hr/employee-loans/LoanScheduleSection.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/navigation/navigation-registry.ts` (modificado): 1 texto(s) quitados, 23 agregados
+- `resources/js/components/pos/cart-line.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/pos/order-totals.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/pos/orders/digital-menu-alert.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/pos/orders/order-card.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/pos/pos-cash-buttons.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/pos/pos-cash-consign-modal.tsx` (modificado): 1 texto(s) quitados, 0 agregados
+- `resources/js/components/pos/pos-expense-modal.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/pos/pos-open-cash-modal.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/components/pos/pos-topbar.tsx` (modificado): 3 texto(s) quitados, 0 agregados
+- `resources/js/components/pos/product-card.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/pos/quote-seller-modal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/products/GrowVariantMatrixModal.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/products/VariantsSection.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/components/products/VariantsTable.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/products/VolumeDiscountsBadge.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/products/variant-matrix/CombinationBulkFill.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/components/products/variant-matrix/InlineAttributeCreator.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/components/products/variant-matrix/VariantMatrixEditor.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/purchases/BalanceCrossingFields.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/components/purchases/CostCenterSplitFields.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/components/purchases/FixedAssetCharacterizationModal.tsx` (nuevo): 0 texto(s) quitados, 29 agregados
+- `resources/js/components/purchases/LegalizationFiscalSummary.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/purchases/LegalizationLinesTable.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/purchases/LineDiscountsModal.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/components/purchases/MandataryField.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/purchases/PaymentSourceFields.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/components/purchases/PurchaseEntryPreviewModal.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/purchases/PurchaseFiscalBreakdown.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/purchases/PurchaseItemsTable.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/components/purchases/PurchaseLineDiscountField.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/purchases/SagrilafNotice.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/components/purchases/delivery-notes/DeliveryNoteInvoiceLinesTable.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/components/purchases/fixed-asset-line-trigger.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/components/purchases/purchase-charges.ts` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/purchases/purchase-notes/PurchaseInvoiceNotesCard.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/components/purchases/purchase-notes/purchase-note-effect.ts` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/components/purchases/service-account-fields.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/components/receivables/balance-cutoff-filter.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/restaurant/VoidDeliverySettlementDialog.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/restaurant/VoidTipSettlementDialog.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/sales/SaleFiscalBreakdown.tsx` (modificado): 1 texto(s) quitados, 2 agregados
+- `resources/js/components/sales/SaleItemsTable.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/sales/authenticated-seller.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/shop-admin/new-pending-orders.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/components/treasury/AccountCompensationEntryPreviewModal.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/components/variants/VariantFamilyGroupHeader.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/components/variants/VariantFamilyModal.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/components/variants/variant-family-option.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/accounting/entry-regeneration/index.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/pages/accounting/entry-regeneration/regenerate-bulk-bar.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/accounting/reports/account-ledger.tsx` (modificado): 1 texto(s) quitados, 12 agregados
+- `resources/js/pages/accounting/reports/journal-entry-report.tsx` (modificado): 2 texto(s) quitados, 10 agregados
+- `resources/js/pages/accounting/reports/journal-entry-summary-helpers.ts` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/accounting/sale-entry-regeneration/index.tsx` (eliminado): 11 texto(s) quitados, 0 agregados
+- `resources/js/pages/accounting/sale-entry-regeneration/regenerate-bulk-bar.tsx` (eliminado): 2 texto(s) quitados, 0 agregados
+- `resources/js/pages/accounting/settings.tsx` (modificado): 0 texto(s) quitados, 31 agregados
+- `resources/js/pages/accounting/tax-closings/EntryLinesTable.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/accounting/tax-closings/RevertTaxClosingModal.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/accounting/tax-closings/create.tsx` (nuevo): 0 texto(s) quitados, 28 agregados
+- `resources/js/pages/accounting/tax-closings/index.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/accounting/tax-closings/show.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/pages/accounting/withholding-certificates/index.tsx` (nuevo): 0 texto(s) quitados, 25 agregados
+- `resources/js/pages/admin/electronic-documents/onboarding.tsx` (modificado): 5 texto(s) quitados, 8 agregados
+- `resources/js/pages/admin/staff-users/index.tsx` (modificado): 2 texto(s) quitados, 2 agregados
+- `resources/js/pages/admin/tenants/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/authorizations/index.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/authorizations/settings.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/banks/accounts/index.tsx` (modificado): 2 texto(s) quitados, 2 agregados
+- `resources/js/pages/banks/accounts/show.tsx` (modificado): 3 texto(s) quitados, 3 agregados
+- `resources/js/pages/banks/loans/form.tsx` (nuevo): 0 texto(s) quitados, 45 agregados
+- `resources/js/pages/banks/loans/index.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/banks/loans/show.tsx` (nuevo): 0 texto(s) quitados, 50 agregados
+- `resources/js/pages/banks/loans/types.ts` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/banks/note-concepts/concept-form-modal.tsx` (nuevo): 0 texto(s) quitados, 15 agregados
+- `resources/js/pages/banks/note-concepts/index.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/banks/reconciling-items/index.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/banks/statements/bank-notes-card.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/banks/statements/generate-notes-modal.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/banks/statements/index.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/banks/statements/show.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/banks/statements/upload-statement-modal.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/business-lines/index.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/cashregister/registers/cash-register-fields.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/distribution/damage-reports/index.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/distribution/damage-reports/show.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/pages/distribution/damaged-stock-outs/form.tsx` (nuevo): 0 texto(s) quitados, 15 agregados
+- `resources/js/pages/distribution/damaged-stock-outs/index.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/distribution/damaged-stock-outs/show.tsx` (nuevo): 0 texto(s) quitados, 32 agregados
+- `resources/js/pages/distribution/damaged-stock/index.tsx` (nuevo): 0 texto(s) quitados, 14 agregados
+- `resources/js/pages/distribution/dispatches/add-replacements-modal.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/distribution/dispatches/index.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/distribution/dispatches/settlement.tsx` (modificado): 0 texto(s) quitados, 17 agregados
+- `resources/js/pages/distribution/dispatches/show.tsx` (modificado): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/distribution/pre-dispatches/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/distribution/presales/index.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/distribution/presales/presale-discounts.ts` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/distribution/presales/presale-financial-summary.tsx` (nuevo): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/distribution/presales/presale-form.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/distribution/presales/show.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/distribution/report/customer-returns/index.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/distribution/report/supplier-sales/index.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/distribution/report/zero-sale-customers/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/distribution/sales-routes/show.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/electronic-documents/bulk-issue-bar.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/electronic-documents/reports/document-taxes-report.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/errors/error-page.tsx` (nuevo): 0 texto(s) quitados, 15 agregados
+- `resources/js/pages/expenses/components/AdvancePickerTable.tsx` (eliminado): 10 texto(s) quitados, 0 agregados
+- `resources/js/pages/expenses/components/BankLoanInstallmentsPaymentTable.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/expenses/components/EmployeeLoansDisbursementTable.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/expenses/components/ExpenseAllocationsTable.tsx` (modificado): 1 texto(s) quitados, 0 agregados
+- `resources/js/pages/expenses/components/ExpenseAttachmentsSection.tsx` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/expenses/components/PayrollSettlementsPaymentTable.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/expenses/components/PurchaseCreditNotesPaymentTable.tsx` (nuevo): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/expenses/components/SupplierBalancePickerTable.tsx` (nuevo): 0 texto(s) quitados, 16 agregados
+- `resources/js/pages/expenses/form.tsx` (modificado): 8 texto(s) quitados, 14 agregados
+- `resources/js/pages/expenses/index.tsx` (modificado): 3 texto(s) quitados, 2 agregados
+- `resources/js/pages/expenses/movement-type.ts` (modificado): 5 texto(s) quitados, 8 agregados
+- `resources/js/pages/expenses/payment-batches/index.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/expenses/payment-batches/schedule.tsx` (nuevo): 0 texto(s) quitados, 20 agregados
+- `resources/js/pages/expenses/payment-batches/show.tsx` (nuevo): 0 texto(s) quitados, 32 agregados
+- `resources/js/pages/expenses/show.tsx` (modificado): 4 texto(s) quitados, 19 agregados
+- `resources/js/pages/fixed-assets/depreciation/index.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/fixed-assets/depreciation/show.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/fixed-assets/index.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/fixed-assets/show.tsx` (nuevo): 0 texto(s) quitados, 20 agregados
+- `resources/js/pages/hotel/rack/components/stay-summary-modal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/hotel/rack/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hotel/rate-plans/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hotel/rates/index.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/hotel/reservations/components/folio-section.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/hotel/reservations/form.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/hotel/room-types/components/room-type-form-modal.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/hotel/room-types/index.tsx` (modificado): 1 texto(s) quitados, 3 agregados
+- `resources/js/pages/hr/configuration/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/disciplinary/processes/components/stage-modals.tsx` (modificado): 1 texto(s) quitados, 3 agregados
+- `resources/js/pages/hr/disciplinary/processes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/disciplinary/warnings/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/hr/employees/create.tsx` (modificado): 2 texto(s) quitados, 0 agregados
+- `resources/js/pages/hr/employees/edit.tsx` (modificado): 2 texto(s) quitados, 0 agregados
+- `resources/js/pages/hr/employees/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/employees/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/labor-certificates/index.tsx` (nuevo): 0 texto(s) quitados, 18 agregados
+- `resources/js/pages/hr/labor-certificates/templates.tsx` (nuevo): 0 texto(s) quitados, 22 agregados
+- `resources/js/pages/hr/payroll/concept-accounts/clone-accounts-modal.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/hr/payroll/concept-accounts/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/employee-loans/form.tsx` (nuevo): 0 texto(s) quitados, 27 agregados
+- `resources/js/pages/hr/payroll/employee-loans/index.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/hr/payroll/employee-loans/show.tsx` (nuevo): 0 texto(s) quitados, 31 agregados
+- `resources/js/pages/hr/payroll/incapacidades/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/liquidaciones/novelties.tsx` (nuevo): 0 texto(s) quitados, 20 agregados
+- `resources/js/pages/hr/payroll/liquidaciones/show.tsx` (modificado): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/hr/payroll/novelties/index.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/hr/payroll/paid/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/pay/index.tsx` (modificado): 3 texto(s) quitados, 19 agregados
+- `resources/js/pages/hr/payroll/periods/create.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/hr/payroll/periods/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/periods/show.tsx` (modificado): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/hr/payroll/pila/components/PilaPaymentModals.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/provisions/show.tsx` (modificado): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/hr/payroll/vacaciones/create.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/vacaciones/edit.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/hr/payroll/vacaciones/index.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/hr/payroll/vacaciones/separate-payment-modals.tsx` (nuevo): 0 texto(s) quitados, 15 agregados
+- `resources/js/pages/hr/payroll/withholding-concepts/index.tsx` (nuevo): 0 texto(s) quitados, 14 agregados
+- `resources/js/pages/hr/payroll/withholding-deductions/index.tsx` (nuevo): 0 texto(s) quitados, 16 agregados
+- `resources/js/pages/hr/payroll/withholding-tracking/index.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/income/components/VoidIncomeDialog.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/income/form.tsx` (modificado): 2 texto(s) quitados, 9 agregados
+- `resources/js/pages/income/non-caused.ts` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/income/show.tsx` (modificado): 1 texto(s) quitados, 5 agregados
+- `resources/js/pages/income/supplier-refund.ts` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/inventory/adjustments/edit.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/adjustments/form.tsx` (modificado): 5 texto(s) quitados, 11 agregados
+- `resources/js/pages/inventory/adjustments/index.tsx` (modificado): 2 texto(s) quitados, 2 agregados
+- `resources/js/pages/inventory/adjustments/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/cost-adjustment-imports/create.tsx` (nuevo): 0 texto(s) quitados, 19 agregados
+- `resources/js/pages/inventory/cost-adjustment-imports/show.tsx` (nuevo): 0 texto(s) quitados, 21 agregados
+- `resources/js/pages/inventory/cost-adjustments/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/movements/index.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/physical-counts/components/count-variant-grid-modal.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/inventory/physical-counts/components/finalization-progress-banner.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/inventory/physical-counts/components/pending-items-panel.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/inventory/physical-counts/components/scope-picker.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/physical-counts/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/physical-counts/lib/finalization-progress.ts` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/inventory/physical-counts/lib/variant-count-grid.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/physical-counts/show.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/inventory/reports/low-turnover.tsx` (nuevo): 0 texto(s) quitados, 24 agregados
+- `resources/js/pages/inventory/reports/serial-history.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/reports/stock-at-date.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/inventory/returnable-containers/movements/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/returnable-containers/movements/void-movement-modal.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/stocks/index.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/inventory/stocks/stock-breakdown.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/stocks/stock-pdf-export-modal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/inventory/transfers/form.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/inventory/transfers/index.tsx` (modificado): 6 texto(s) quitados, 6 agregados
+- `resources/js/pages/inventory/transfers/show.tsx` (modificado): 6 texto(s) quitados, 6 agregados
+- `resources/js/pages/pos/index.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/production/novelties/annul-novelty-modal.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/production/productions/show.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/products/attributes/index.tsx` (modificado): 4 texto(s) quitados, 10 agregados
+- `resources/js/pages/products/create.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/products/edit.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/products/parts/BasePriceProfitabilityFields.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/products/parts/CompositionCard.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/products/parts/ItemPriceTab.tsx` (modificado): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/products/parts/KitComponentsTab.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/products/parts/MaxDiscountsTab.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/products/parts/VariantFamilySection.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/products/parts/VariantPricesTab.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/products/parts/VolumeDiscountsTab.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/products/show.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/promotions/branch-scope-field.tsx` (nuevo): 0 texto(s) quitados, 9 agregados
+- `resources/js/pages/promotions/create.tsx` (modificado): 5 texto(s) quitados, 2 agregados
+- `resources/js/pages/promotions/edit.tsx` (modificado): 5 texto(s) quitados, 2 agregados
+- `resources/js/pages/promotions/promotion-target-row.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/purchases/expense-legalizations/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/purchases/purchase-invoices/create.tsx` (modificado): 1 texto(s) quitados, 8 agregados
+- `resources/js/pages/purchases/purchase-invoices/edit.tsx` (modificado): 2 texto(s) quitados, 5 agregados
+- `resources/js/pages/purchases/purchase-invoices/index.tsx` (modificado): 1 texto(s) quitados, 5 agregados
+- `resources/js/pages/purchases/purchase-invoices/show.tsx` (modificado): 2 texto(s) quitados, 15 agregados
+- `resources/js/pages/purchases/purchase-notes/create.tsx` (nuevo): 0 texto(s) quitados, 38 agregados
+- `resources/js/pages/purchases/purchase-notes/index.tsx` (nuevo): 0 texto(s) quitados, 14 agregados
+- `resources/js/pages/purchases/purchase-notes/show.tsx` (nuevo): 0 texto(s) quitados, 16 agregados
+- `resources/js/pages/purchases/purchase-orders/show.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/purchases/purchase-returns/create.tsx` (modificado): 3 texto(s) quitados, 3 agregados
+- `resources/js/pages/purchases/purchase-returns/edit.tsx` (modificado): 3 texto(s) quitados, 4 agregados
+- `resources/js/pages/purchases/purchase-returns/index.tsx` (modificado): 1 texto(s) quitados, 3 agregados
+- `resources/js/pages/purchases/purchase-returns/show.tsx` (modificado): 1 texto(s) quitados, 4 agregados
+- `resources/js/pages/purchases/report/purchase-suggestion/index.tsx` (modificado): 6 texto(s) quitados, 2 agregados
+- `resources/js/pages/purchases/requisitions/form.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/purchases/suppliers/components/SupplierWithholdingScopeField.tsx` (nuevo): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/purchases/suppliers/show.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/receivables/customer-balances/index.tsx` (modificado): 9 texto(s) quitados, 15 agregados
+- `resources/js/pages/receivables/customer-balances/show.tsx` (modificado): 3 texto(s) quitados, 8 agregados
+- `resources/js/pages/receivables/supplier-balances/index.tsx` (modificado): 9 texto(s) quitados, 11 agregados
+- `resources/js/pages/receivables/supplier-balances/show.tsx` (modificado): 3 texto(s) quitados, 10 agregados
+- `resources/js/pages/restaurant/orders/index.tsx` (modificado): 3 texto(s) quitados, 3 agregados
+- `resources/js/pages/roles-permissions/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/commissions/assignments/form.tsx` (nuevo): 0 texto(s) quitados, 15 agregados
+- `resources/js/pages/sales/commissions/assignments/index.tsx` (nuevo): 0 texto(s) quitados, 19 agregados
+- `resources/js/pages/sales/commissions/components/commission-tabs.tsx` (nuevo): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/commissions/components/line-invoices-filter.ts` (nuevo): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/commissions/components/line-invoices-modal.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/sales/commissions/plans/form.tsx` (nuevo): 0 texto(s) quitados, 22 agregados
+- `resources/js/pages/sales/commissions/plans/index.tsx` (nuevo): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/sales/commissions/report/index.tsx` (nuevo): 0 texto(s) quitados, 23 agregados
+- `resources/js/pages/sales/customer-credit-notes/index.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/customer-credit-notes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/customer-debit-notes/CustomerDebitNoteForm.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/customer-debit-notes/index.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/customers/index.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/sales/customers/show.tsx` (modificado): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/sales/delivery-documents/resolutions/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/delivery-documents/returns.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/quotes/show.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/sales/report/goals/index.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/report/products/index.tsx` (modificado): 1 texto(s) quitados, 5 agregados
+- `resources/js/pages/sales/report/sales/components/sales-report-summary-cards.tsx` (nuevo): 0 texto(s) quitados, 11 agregados
+- `resources/js/pages/sales/report/sales/index.tsx` (modificado): 4 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/report/sellers/index.tsx` (modificado): 1 texto(s) quitados, 9 agregados
+- `resources/js/pages/sales/report/supplier-offer-gifts/index.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+- `resources/js/pages/sales/returns/create.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/sale-invoices/index.tsx` (modificado): 0 texto(s) quitados, 5 agregados
+- `resources/js/pages/sales/sale-invoices/show.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/sales/supplier-offers/show.tsx` (modificado): 6 texto(s) quitados, 7 agregados
+- `resources/js/pages/services/components/service-fields.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/services/index.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/settings/components/app-section.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/settings/components/banks-section.tsx` (modificado): 0 texto(s) quitados, 19 agregados
+- `resources/js/pages/settings/components/distribution-section.tsx` (modificado): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/settings/components/inventory-section.tsx` (modificado): 0 texto(s) quitados, 6 agregados
+- `resources/js/pages/settings/components/module-detail-panel.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/settings/components/purchases-section.tsx` (modificado): 0 texto(s) quitados, 20 agregados
+- `resources/js/pages/settings/components/receivables-section.tsx` (nuevo): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/settings/components/sales-section.tsx` (modificado): 0 texto(s) quitados, 7 agregados
+- `resources/js/pages/settings/components/shop-section.tsx` (modificado): 0 texto(s) quitados, 12 agregados
+- `resources/js/pages/settings/components/shop-theme-picker-modal.tsx` (nuevo): 0 texto(s) quitados, 4 agregados
+- `resources/js/pages/settings/components/table-qr-codes-modal.tsx` (nuevo): 0 texto(s) quitados, 10 agregados
+- `resources/js/pages/settings/types.ts` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/shop-admin/orders.tsx` (modificado): 0 texto(s) quitados, 8 agregados
+- `resources/js/pages/shop-admin/settings.tsx` (modificado): 0 texto(s) quitados, 1 agregados
+- `resources/js/pages/tax-catalogs/create.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/tax-catalogs/edit.tsx` (modificado): 0 texto(s) quitados, 2 agregados
+- `resources/js/pages/treasury/money-transfers/index.tsx` (modificado): 1 texto(s) quitados, 8 agregados
+- `resources/js/pages/users/zones-field.tsx` (nuevo): 0 texto(s) quitados, 3 agregados
+- `resources/js/pages/workshop/orders/show.tsx` (modificado): 1 texto(s) quitados, 1 agregados
+- `resources/js/pages/zones/index.tsx` (nuevo): 0 texto(s) quitados, 13 agregados
+
+</details>
+
 ## 2026-11-10 11:26 · inventy-erp `a90cbe5b4..9f6b419d4`
 
 Último commit: feat(contacts): reject contact emails whose domain receives no mail (#1985)
@@ -10,27 +491,29 @@
 
 ### Guías que requieren actualización
 
-- [ ] [contabilidad\configuracion-contable.md](../docs/contabilidad/configuracion-contable.md)
+> Revisado el 2026-12-08 contra inventy-erp `9b7a61b84`. Las guías marcadas ya se corrigieron. En noviembre, los avisos de descuentos, listas de precios y nómina fueron falsos positivos: los textos siguen existiendo, solo están partidos en dos líneas en el código.
+
+- [x] [contabilidad\configuracion-contable.md](../docs/contabilidad/configuracion-contable.md)
     - «Ajuste al Peso» ya no existe en Inventy → posible reemplazo: «Cuenta de recargos por datáfono», «Cuenta de saldos a favor de aliados», «Recargos por pago con datáfono»
-- [ ] [finanzas\registrar-ingreso.md](../docs/finanzas/registrar-ingreso.md)
+- [x] [finanzas\registrar-ingreso.md](../docs/finanzas/registrar-ingreso.md)
     - «Ingresa el valor de abono para la factura con retención antes de finalizar» ya no existe en Inventy → posible reemplazo: «Aliado de recaudo *», «Aplica al menos una factura: el ingreso total debe ser igual a lo aplicado a las facturas menos los saldos a favor cruzados», «Aplicar saldos a favor»
-- [ ] [pos\vender-en-pos.md](../docs/pos/vender-en-pos.md)
+- [x] [pos\vender-en-pos.md](../docs/pos/vender-en-pos.md)
     - «Descuento manual por producto en el POS» ya no existe en Inventy → posible reemplazo: «Activar vendedores por sede», «Aliados de recaudo», «Aviso en el PDF de la factura de venta»
-- [ ] [preguntas-frecuentes.md](../docs/preguntas-frecuentes.md)
+- [x] [preguntas-frecuentes.md](../docs/preguntas-frecuentes.md)
     - «Descuento manual por producto en el POS» ya no existe en Inventy → posible reemplazo: «Activar vendedores por sede», «Aliados de recaudo», «Aviso en el PDF de la factura de venta»
-- [ ] [primeros-pasos\opciones-modulos.md](../docs/primeros-pasos/opciones-modulos.md)
+- [x] [primeros-pasos\opciones-modulos.md](../docs/primeros-pasos/opciones-modulos.md)
     - «Cuenta contable de descuentos a clientes» ya no existe en Inventy
     - «Cuenta contable de descuentos a proveedores» ya no existe en Inventy
     - «Descuento manual por producto en el POS» ya no existe en Inventy → posible reemplazo: «Activar vendedores por sede», «Aliados de recaudo», «Aviso en el PDF de la factura de venta»
     - «Descuento máximo a clientes» ya no existe en Inventy
     - «Descuento máximo a proveedores» ya no existe en Inventy
-- [ ] [primeros-pasos\pantalla-principal.md](../docs/primeros-pasos/pantalla-principal.md)
+- [x] [primeros-pasos\pantalla-principal.md](../docs/primeros-pasos/pantalla-principal.md)
     - «Buscar en el menú…» ya no existe en Inventy → posible reemplazo: «Buscar en el menú, clientes, proveedores o empleados…»
-- [ ] [recursos-humanos\liquidar-nomina.md](../docs/recursos-humanos/liquidar-nomina.md)
+- [x] [recursos-humanos\liquidar-nomina.md](../docs/recursos-humanos/liquidar-nomina.md)
     - «Todos los empleados activos» ya no existe en Inventy → posible reemplazo: «Buscar centros de costo...», «Centros de costo», «Incluye a los empleados activos cuyo centro de costo pertenece a una sede de esta línea de negocio.»
-- [ ] [recursos-humanos\nomina-electronica.md](../docs/recursos-humanos/nomina-electronica.md)
+- [x] [recursos-humanos\nomina-electronica.md](../docs/recursos-humanos/nomina-electronica.md)
     - «Enviar todos los pendientes» ya no existe en Inventy → posible reemplazo: «Confirmar anulación», «Descargar Excel», «Editar fechas»
-- [ ] [ventas\listas-de-precios.md](../docs/ventas/listas-de-precios.md)
+- [x] [ventas\listas-de-precios.md](../docs/ventas/listas-de-precios.md)
     - «Permitir cambiar la lista de precios desde la venta POS» ya no existe en Inventy
 
 ### Cambios en el menú

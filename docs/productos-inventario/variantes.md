@@ -9,7 +9,7 @@ permisos:
   - Ver atributos de producto
   - Crear atributos de producto
   - Crear productos
-revisado: 2026-10-07
+revisado: 2026-12-08
 search:
   boost: 2
 tags:
@@ -36,9 +36,9 @@ tags:
 
 ![Paso 2: ventana Nuevo atributo](../assets/capturas/productos-inventario/variantes/paso-2.webp)
 
-**Paso 3.** En la fila del atributo, haz clic en **Agregar valor**, escribe el **Valor** (ej. *S*) y haz clic en **Crear**. Repite con cada valor (*M*, *L*…).
+**Paso 3.** En la fila del atributo, haz clic en **Agregar valores**. En **Valores**, escribe todos los valores separados por comas o en líneas distintas (ej. *S, M, L, XL*) y haz clic en **Agregar**. Si alguno ya existe, Inventy lo omite.
 
-![Paso 3: ventana Nuevo valor](../assets/capturas/productos-inventario/variantes/paso-3.webp)
+![Paso 3: ventana Agregar valores](../assets/capturas/productos-inventario/variantes/paso-3.webp)
 
 **Paso 4.** Crea los demás atributos igual (ej. *Color*: *Negro*, *Rojo*). Quedan listados con sus valores.
 

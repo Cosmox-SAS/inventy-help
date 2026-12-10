@@ -9,7 +9,7 @@ permisos:
   - Crear traslados de inventario
   - Aprobar traslados de inventario
   - Confirmar recepción de traslados
-revisado: 2026-10-01
+revisado: 2026-12-08
 search:
   boost: 2
 tags:
@@ -49,7 +49,7 @@ tags:
 
 ![Paso 6: detalle del traslado y botón Aprobar](../assets/capturas/productos-inventario/traslados/paso-6.webp)
 
-**Paso 7.** *(Sede de destino, cuando llega la mercancía)* Abre el traslado **Aprobado**, haz clic en **Recibir** y luego en **Confirmar recepcion**.
+**Paso 7.** *(Sede de destino, cuando llega la mercancía)* Abre el traslado **Aprobado**, haz clic en **Recibir** y luego en **Confirmar recepción**.
 
 ![Paso 7: botón Recibir](../assets/capturas/productos-inventario/traslados/paso-7.webp)
 

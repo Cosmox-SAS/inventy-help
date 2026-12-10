@@ -7,7 +7,7 @@ modulo: finanzas
 menu: "Tesorería › Cartera › Saldos de clientes"
 permisos:
   - Ver cartera de clientes
-revisado: 2026-10-05
+revisado: 2026-12-08
 tags:
   - Tesorería
   - Cartera
@@ -25,7 +25,7 @@ tags:
 
 ![Paso 1: opción Saldos de clientes en el menú](../assets/capturas/finanzas/cartera-clientes/paso-1.webp)
 
-**Paso 2.** Revisa cuánto debe cada cliente: **Total pendiente**, cuánto está **Por vencer** y cuánto lleva vencido (**1-30 dias**, **31-60 dias**, **61-90 dias**, **+90 dias**). Para encontrar un cliente, usa **Buscar cliente...** o filtra por fecha de la factura.
+**Paso 2.** Revisa cuánto debe cada cliente: **Total pendiente**, cuánto está **Por vencer** y cuánto lleva vencido (**1-30 días**, **31-60 días**, **61-90 días**, **+90 días**). Para encontrar un cliente, usa **Buscar cliente...**. También puedes filtrar por **Fecha de emisión** de las facturas, por **Vendedor** o ver los saldos a una **Fecha de corte**.
 
 ![Paso 2: columnas de vencimiento](../assets/capturas/finanzas/cartera-clientes/paso-2.webp)
 
@@ -39,8 +39,8 @@ tags:
 
 ✅ **Listo:** sabes cuánto te debe cada cliente, qué facturas están vencidas y desde cuándo.
 
-!!! tip "Toda la cartera en Excel"
-    En <span class="ruta">Tesorería › Cartera › Saldos de clientes</span>, haz clic en **Exportar Excel**. El archivo respeta la búsqueda y las fechas que tengas filtradas.
+!!! tip "Toda la cartera en Excel o PDF"
+    En <span class="ruta">Tesorería › Cartera › Saldos de clientes</span>, haz clic en **Exportar** y elige **Saldos en Excel**, **Cartera detallada en Excel**, **Saldos en PDF** o **Cartera detallada en PDF**. La cartera detallada muestra una fila por cada factura pendiente. Los archivos respetan los filtros que tengas aplicados.
 
 ## Si algo falla
 

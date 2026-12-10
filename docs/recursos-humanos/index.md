@@ -4,7 +4,7 @@ description: Empleados, cargos, novedades, períodos de nómina, pagos y nómina
 estado: pendiente-validacion
 tipo: indice
 modulo: recursos-humanos
-revisado: 2026-10-05
+revisado: 2026-12-08
 ---
 
 # Nómina y recursos humanos
@@ -30,7 +30,7 @@ El menú **Nómina** está disponible si tu plan incluye el módulo de recursos 
 | Personal | **Cargos** | Cargos de tu empresa. |
 | | **Empleados** | Ficha de cada empleado, con sus datos de seguridad social. Se pueden importar. |
 | Nómina | **Dashboard** | Resumen de la nómina. |
-| | **Incapacidades**, **Vacaciones**, **Novedades** | Registrar lo que afecta el pago del período. |
+| | **Incapacidades y licencias**, **Vacaciones**, **Novedades** | Registrar lo que afecta el pago del período. |
 | | **Período Nómina** | Crear y liquidar los períodos de pago. |
 | | **Pagos Nómina**, **Nóminas Pagadas** | Pagar la nómina y consultar lo pagado. |
 | | **Provisiones** | Provisiones de prestaciones sociales. |
