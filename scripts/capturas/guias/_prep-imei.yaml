@@ -16,8 +16,8 @@ pasos:
       - ir: /{tenant}/inventory/adjustments/create
       - esperar: 'text=Datos del ajuste'
       - llenar: { '#notes': 'Ingreso de celulares Xiaomi' }
-      - elegir: { 'section:has(h2:has-text("Lineas del ajuste")) >> button:has-text("Buscar producto")': 'XIAOMI REDMI 13' }
-      - llenar: { 'section:has(h2:has-text("Lineas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=0': '2', 'section:has(h2:has-text("Lineas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=1': '560000' }
+      - elegir: { 'section:has(h2:has-text("Líneas del ajuste")) >> button:has-text("Buscar producto")': 'XIAOMI REDMI 13' }
+      - llenar: { 'section:has(h2:has-text("Líneas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=0': '2', 'section:has(h2:has-text("Líneas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=1': '560000' }
       - pausa: 800
       - clic: 'button:has-text("Confirmar ajuste")'
       - esperar: 'VENTANA'

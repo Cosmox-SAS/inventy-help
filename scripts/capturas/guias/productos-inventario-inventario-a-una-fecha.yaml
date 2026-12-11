@@ -1,0 +1,16 @@
+guia: productos-inventario/inventario-a-una-fecha.md
+# Solo consulta: no guarda nada.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/inventory/reports/stock-at-date
+      - esperar: 'text=Inventario a una fecha'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: '#stock-at-date-cutoff'
+  - paso: 3
+    resaltar: 'input[placeholder="Producto, código de barras..."] >> xpath=ancestor::div[3]'
+  - paso: 4
+    resaltar: 'main'
+  - paso: 5
+    resaltar: 'main a:has-text("Exportar Excel")'

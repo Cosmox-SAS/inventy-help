@@ -51,6 +51,9 @@ Permiso que un autorizador da antes de que se ejecute una operación, como anula
 
 ## B
 
+### Baja rotación { #baja-rotacion }
+Productos con existencia que no se vendieron o que tardarían muchos días en agotarse al ritmo de venta actual. · <span class="ruta">Inventario › Baja rotación</span> · [Guía](productos-inventario/baja-rotacion.md)
+
 ### Base gravable { #base-gravable }
 Valor sobre el que se calcula un impuesto o retención (normalmente, el subtotal sin impuestos).
 

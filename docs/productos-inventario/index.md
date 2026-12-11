@@ -13,6 +13,8 @@ revisado: 2026-09-29
 
 - [¿Cómo creo un producto?](crear-producto.md)
 - [¿Cuánto inventario tengo?](consultar-existencias.md)
+- [¿Cómo veo cuánto inventario tenía en una fecha pasada?](inventario-a-una-fecha.md)
+- [¿Cómo veo los productos que no se venden?](baja-rotacion.md)
 - [¿Cómo hago un ajuste de inventario?](ajuste-inventario.md)
 - [¿Cómo reviso los productos con costo anómalo?](costos-anomalos.md)
 - [¿Cómo corrijo el costo promedio de un producto?](ajustes-de-costo.md)
@@ -37,6 +39,8 @@ revisado: 2026-09-29
 | **Niveles de stock** / **Alertas de stock** | Define mínimos y máximos y consulta qué productos están por agotarse. |
 | **Movimientos** / **Kardex** | Historial de entradas y salidas de cada producto. |
 | **Costos anómalos** | Productos cuyo costo promedio parece incorrecto. Ver [guía](costos-anomalos.md). |
+| **Inventario a una fecha** | Existencias y valor del inventario al cierre de una fecha pasada. Ver [guía](inventario-a-una-fecha.md). |
+| **Baja rotación** | Productos con existencia que no se venden o se venden poco. Ver [guía](baja-rotacion.md). |
 | **Ajuste de inventario** | Corrige existencias por pérdidas, daños, sobrantes o saldo inicial. |
 | **Conteo físico** | Cuenta tu inventario real y compáralo con el sistema. |
 | **Ajustes de costo** | Corrige el costo promedio de los productos sin mover cantidades. Ver [guía](ajustes-de-costo.md). |
