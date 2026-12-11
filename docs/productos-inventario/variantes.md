@@ -38,7 +38,7 @@ tags:
 
 **Paso 3.** En la fila del atributo, haz clic en **Agregar valores**. En **Valores**, escribe todos los valores separados por comas o en líneas distintas (ej. *S, M, L, XL*) y haz clic en **Agregar**. Si alguno ya existe, Inventy lo omite.
 
-![Paso 3: ventana Agregar valores](../assets/capturas/productos-inventario/variantes/paso-3.webp)
+![Paso 3: ventana Agregar valores](../assets/capturas/productos-inventario/variantes/paso-3.png)
 
 **Paso 4.** Crea los demás atributos igual (ej. *Color*: *Negro*, *Rojo*). Quedan listados con sus valores.
 

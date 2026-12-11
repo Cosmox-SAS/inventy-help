@@ -8,6 +8,9 @@ pasos:
     acciones:
       - ir: /{tenant}/receivables/customer-balances
       - esperar: 'main table'
+      # La demo también tiene clientes de prueba del equipo: filtra solo el cliente demo.
+      - escribir: { 'main input[placeholder="Buscar cliente..."]': 'LAURA' }
+      - pausa: 1500
     resaltar: 'a[data-testid$="/receivables/customer-balances"]'
   - paso: 2
     resaltar: 'main table thead'
