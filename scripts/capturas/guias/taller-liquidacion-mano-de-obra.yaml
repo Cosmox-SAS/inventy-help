@@ -1,0 +1,14 @@
+guia: taller/liquidacion-mano-de-obra.md
+# Requiere el módulo Taller activo y órdenes facturadas en la empresa demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/reports/labor-settlement
+      - esperar: 'text=Liquidación de mano de obra'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: '[data-testid="labor-settlement-technician"] >> xpath=ancestor::div[contains(@class,"flex-wrap")][1]'
+  - paso: 3
+    resaltar: 'table:has(th:has-text("Valor a pagar"))'
+  - paso: 4
+    resaltar: 'a:has-text("Exportar Excel")'

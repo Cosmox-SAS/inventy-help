@@ -95,7 +95,7 @@ tags:
 | **Cuenta contable del GMF (4x1000)** | Cuenta del gasto GMF. | Módulo de Contabilidad |
 
 !!! info "¿Y el descuento por pronto pago a clientes/proveedores?"
-    Ya no está en <span class="ruta">Configuración › Módulos</span>. Edita los conceptos del sistema **Descuento pronto pago clientes** y **Descuento pronto pago proveedores** en <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> para cambiar su cuenta contable y su tope.
+    Ya no está en <span class="ruta">Configuración › Módulos</span>. Edita los conceptos del sistema **Descuento pronto pago clientes** y **Descuento pronto pago proveedores** en <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> para cambiar su cuenta contable y su tope. Ver [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md).
 
 ## Tienda web
 

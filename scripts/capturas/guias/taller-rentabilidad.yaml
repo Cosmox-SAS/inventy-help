@@ -1,0 +1,14 @@
+guia: taller/rentabilidad.md
+# Requiere el módulo Taller activo en la empresa demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/reports/profitability
+      - esperar: 'text=Rentabilidad de órdenes'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: '[data-testid="profitability-date-basis"]'
+  - paso: 3
+    resaltar: '[data-testid="profitability-technician"] >> xpath=ancestor::div[contains(@class,"flex-wrap")][1]'
+  - paso: 4
+    resaltar: 'a:has-text("Exportar Excel")'

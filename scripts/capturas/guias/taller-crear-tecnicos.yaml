@@ -1,0 +1,19 @@
+guia: taller/crear-tecnicos.md
+# Requiere el módulo Taller activo en la empresa demo. No guarda el técnico.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/technicians
+      - esperar: 'text=Técnicos'
+    resaltar: 'main a:has-text("Nuevo técnico"), main button:has-text("Nuevo técnico") >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/workshop/technicians/create
+      - esperar: 'text=Datos del técnico'
+    resaltar: '#contact_id >> xpath=ancestor::div[contains(@class,"grid")][1]'
+  - paso: 3
+    acciones:
+      - llenar: { '#labor_percent': '30' }
+    resaltar: '#labor_percent >> xpath=..'
+  - paso: 4
+    resaltar: 'button:has-text("Crear técnico")'

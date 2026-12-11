@@ -1,0 +1,23 @@
+guia: finanzas/conceptos-ajuste-pagos.md
+# Abre el formulario sin guardar (no crea conceptos en la demo).
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/receivables/adjustment-concepts
+      - esperar: 'text=Conceptos de ajuste'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'button:has-text("Nuevo concepto")'
+    despues:
+      - clic: 'button:has-text("Nuevo concepto")'
+      - esperar: 'VENTANA'
+  - paso: 3
+    acciones:
+      - llenar: { '#concept_name': 'Comisión factoring' }
+    resaltar: 'VENTANA >> #concept_name >> xpath=ancestor::div[contains(@class,"space-y-4")][1]'
+  - paso: 4
+    resaltar: 'VENTANA >> text=Cuenta contable * >> xpath=..'
+  - paso: 5
+    resaltar: 'VENTANA >> #concept_max_amount_cop >> xpath=ancestor::div[contains(@class,"grid")][1]'
+  - paso: 6
+    resaltar: 'VENTANA >> button:has-text("Guardar")'

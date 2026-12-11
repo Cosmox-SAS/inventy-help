@@ -56,7 +56,7 @@ tags:
 ✅ **Listo:** los cambios se guardan solos (verás *Configuración actualizada.*). Ya puedes registrar compras, anticipos y devoluciones con contabilidad.
 
 !!! info "¿Y el ajuste al peso?"
-    Ya no está en esta pantalla. Ve a <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> y edita los conceptos del sistema **Ajuste al peso (descuento)** y **Ajuste al peso (cargo)** para cambiar su cuenta contable y el monto máximo por pago.
+    Ya no está en esta pantalla. Su cuenta y su tope ahora se configuran en los conceptos **Ajuste al peso (descuento)** y **Ajuste al peso (cargo)** de <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span>. Ver [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md).
 
 ## Si algo falla
 

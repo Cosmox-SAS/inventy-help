@@ -25,6 +25,9 @@ Corrección del costo promedio de uno o varios productos en una sede, sin mover 
 ### Ajuste de inventario { #ajuste-de-inventario }
 Entrada o salida manual de unidades (pérdidas, daños, sobrantes, inventario inicial). · <span class="ruta">Inventario › Ajuste de inventario</span> · [Guía](productos-inventario/ajuste-inventario.md)
 
+### Ajuste al peso { #ajuste-al-peso }
+Diferencia de centavos que se cierra en cero al cobrar o pagar una factura. Se configura en los conceptos **Ajuste al peso (descuento)** y **Ajuste al peso (cargo)**. · <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> · [Guía](finanzas/conceptos-ajuste-pagos.md)
+
 ### Aliado de recaudo { #aliado-de-recaudo }
 Tercero que cobra la venta por ti: entidades de crédito (Addi, Sistecrédito) o transportadoras con pago contra entrega. · <span class="ruta">Ventas › Ajustes › Aliados de recaudo</span> · [Guía](ventas/aliados-recaudo.md)
 
@@ -82,6 +85,9 @@ Llevar efectivo de la caja al banco. Se hace al cerrar caja o desde el POS (**Re
 
 ### Consumidor Final { #consumidor-final }
 Cliente genérico para ventas sin identificar al comprador. Es el cliente por defecto del POS si la caja no tiene otro.
+
+### Concepto de ajuste de pagos { #concepto-de-ajuste-de-pagos }
+Descuento o cargo (pronto pago, ajuste al peso, comisión) que se aplica a una factura al registrar un ingreso o egreso. · <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> · [Guía](finanzas/conceptos-ajuste-pagos.md)
 
 ### Conteo físico { #conteo-fisico }
 Contar el inventario real y compararlo con el sistema para corregir diferencias. · <span class="ruta">Inventario › Conteo físico</span>
@@ -261,6 +267,9 @@ Permitir vender o sacar productos sin existencias. Se activa en <span class="rut
 Unidades apartadas (por un traslado aprobado o un pedido) que no se pueden vender. · [Traslados](productos-inventario/traslados.md)
 
 ## T
+
+### Técnico { #tecnico }
+Persona del taller que hace el trabajo de las órdenes de servicio; tiene un porcentaje de la mano de obra facturada. · <span class="ruta">Taller › Técnicos</span> · [Guía](taller/crear-tecnicos.md)
 
 ### Tipo de cliente { #tipo-de-cliente }
 Clasificación de clientes (mayorista, minorista…) que puede tener un descuento propio. · <span class="ruta">Ventas › Ajustes › Tipos de clientes</span>
