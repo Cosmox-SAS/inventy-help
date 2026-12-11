@@ -23,19 +23,19 @@ tags:
 
 **Paso 1.** Ingresa a <span class="ruta">Tesorería › Cartera › Saldos de clientes</span>.
 
-![Paso 1: opción Saldos de clientes en el menú](../assets/capturas/finanzas/cartera-clientes/paso-1.webp)
+![Paso 1: opción Saldos de clientes en el menú](../assets/capturas/finanzas/cartera-clientes/paso-1.png)
 
 **Paso 2.** Revisa cuánto debe cada cliente: **Total pendiente**, cuánto está **Por vencer** y cuánto lleva vencido (**1-30 días**, **31-60 días**, **61-90 días**, **+90 días**). Para encontrar un cliente, usa **Buscar cliente...**. También puedes filtrar por **Fecha de emisión** de las facturas, por **Vendedor** o ver los saldos a una **Fecha de corte**.
 
-![Paso 2: columnas de vencimiento](../assets/capturas/finanzas/cartera-clientes/paso-2.webp)
+![Paso 2: columnas de vencimiento](../assets/capturas/finanzas/cartera-clientes/paso-2.png)
 
 **Paso 3.** Haz clic en el cliente para ver su estado de cuenta. En **Facturas pendientes** ves cada factura con su **Saldo** y sus **Días vencido**. Arriba, la etiqueta dice **Vencido** o **Al día**.
 
-![Paso 3: estado de cuenta del cliente](../assets/capturas/finanzas/cartera-clientes/paso-3.webp)
+![Paso 3: estado de cuenta del cliente](../assets/capturas/finanzas/cartera-clientes/paso-3.png)
 
 **Paso 4.** Para enviarle el estado de cuenta al cliente, haz clic en **Descargar PDF**. Si el cliente ya te pagó, haz clic en **Registrar pago**.
 
-![Paso 4: botones Descargar PDF y Registrar pago](../assets/capturas/finanzas/cartera-clientes/paso-4.webp)
+![Paso 4: botones Descargar PDF y Registrar pago](../assets/capturas/finanzas/cartera-clientes/paso-4.png)
 
 ✅ **Listo:** sabes cuánto te debe cada cliente, qué facturas están vencidas y desde cuándo.
 

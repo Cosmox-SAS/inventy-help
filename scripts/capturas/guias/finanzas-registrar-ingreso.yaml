@@ -1,5 +1,6 @@
 guia: finanzas/registrar-ingreso.md
-# Recauda la factura a crédito de ventas/crear-factura-venta (orden 40) en la caja abierta.
+# Recauda el saldo de la factura a crédito VTA-2026-0005 de LAURA (ventas/crear-factura-venta,
+# orden 40) en la caja abierta. En la demo ya tiene un abono de $30.000: quedan $7.000.
 orden: 50
 pasos:
   - paso: 1
@@ -18,12 +19,12 @@ pasos:
     acciones:
       - abrir: 'section:has(:is(h2,h3):has-text("Información del ingreso")) >> button:has-text("Caja")'
       - pausa: 1000
-      - llenar: { '#total_cop': '37000' }
+      - llenar: { '#total_cop': '7000' }
       - pausa: 800
     resaltar: 'section:has(:is(h2,h3):has-text("Información del ingreso"))'
   - paso: 4
     acciones:
-      - abrir: 'section:has(:is(h2,h3):has-text("Distribución del ingreso")) >> tbody tr >> nth=0 >> text=$ 37.000'
+      - abrir: 'section:has(:is(h2,h3):has-text("Distribución del ingreso")) >> tbody tr:has-text("VTA-2026-0005") >> button[title^="Clic para rellenar"]'
       - pausa: 800
     resaltar: 'section:has(:is(h2,h3):has-text("Distribución del ingreso"))'
   - paso: 5
