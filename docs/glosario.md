@@ -111,6 +111,9 @@ Pago que haces a un proveedor (o anticipo a proveedor). · <span class="ruta">Te
 ### Emisión automática { #emision-automatica }
 Opción para que las facturas y notas se envíen solas a la DIAN al validarlas. · <span class="ruta">Configuración › Módulos › Fiscal</span>
 
+### Envase retornable { #envase-retornable }
+Canastilla u otro envase arrendado que entra, sale a clientes o aliados y vuelve al arrendador. · <span class="ruta">Inventario › Movimientos de envases</span> · [Guía](productos-inventario/movimientos-de-envases.md)
+
 ### Estación de preparación { #estacion-de-preparacion }
 Lugar del restaurante donde se prepara un producto (cocina, bar). La comanda llega ahí. · <span class="ruta">Restaurante › Estaciones de preparación</span>
 
@@ -173,6 +176,9 @@ Documento electrónico que corrige o anula total o parcialmente una factura de v
 ### Obsequio { #obsequio }
 Producto que se entrega gratis en una venta. Requiere permiso **Autorizar obsequios en venta**. Una venta no puede ser solo de obsequios. · [Guía](ventas/regalar-producto.md)
 
+### Oferta de proveedor { #oferta-de-proveedor }
+Precio especial de un kit, financiado por un proveedor, con vigencia y meta de unidades. · <span class="ruta">Ventas › Ofertas de proveedor</span> · [Guía](ventas/ofertas-de-proveedor.md)
+
 ### Orden de compra { #orden-de-compra }
 Pedido al proveedor antes de recibir la mercancía. Luego se convierte en factura de compra. · <span class="ruta">Compras › Órdenes de Compra</span>
 
@@ -193,6 +199,9 @@ Empaque de un producto con su propio código y precio (caja × 12, blíster). Si
 ### Preventa { #preventa }
 Pedido que toma un vendedor en ruta (app móvil) y la oficina luego factura. · <span class="ruta">Distribución › Preventas</span>
 
+### Proceso disciplinario { #proceso-disciplinario }
+Descargos de un trabajador por una falta del reglamento interno: apertura, citación, diligencia, decisión e impugnación. · <span class="ruta">Nómina › Procesos disciplinarios</span> · [Guía](recursos-humanos/procesos-disciplinarios.md)
+
 ### Proforma (modo) { #proforma }
 Opción para emitir las ventas como proforma, con consecutivo propio y sin datos de la empresa. Inventario, cartera y contabilidad funcionan igual. · <span class="ruta">Configuración › Módulos › Ventas</span>
 
@@ -206,6 +215,9 @@ Cobro de facturas a crédito. Se registra como **Ingreso** tipo *Recaudo de cart
 
 ### Remisión { #remision }
 Documento para entregar mercancía **antes** de facturarla. Luego se factura en una o varias facturas. Se activa en Módulos › Ventas.
+
+### Remisión de compra { #remision-de-compra }
+Mercancía que entrega un proveedor antes de su factura: el inventario entra con la remisión y la factura de compra la cruza después. · <span class="ruta">Compras › Remisiones de compra</span> · [Guía](compras/remisiones-de-compra.md)
 
 ### Repartidor { #repartidor }
 Domiciliario que entrega pedidos. Se crea a partir de un proveedor (tercero). · <span class="ruta">Restaurante › Repartidores</span> · [Guía](restaurante/domicilios.md)

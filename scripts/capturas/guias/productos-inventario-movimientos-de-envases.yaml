@@ -1,0 +1,22 @@
+guia: productos-inventario/movimientos-de-envases.md
+# Requiere "Envases retornables" activo y al menos un tipo de envase en la demo.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Movimientos de envases
+      - esperar: 'h1:has-text("Envases retornables")'
+    resaltar: 'a:has-text("Nuevo movimiento"), button:has-text("Nuevo movimiento")'
+  - paso: 2
+    acciones:
+      - abrir: 'a:has-text("Nuevo movimiento"), button:has-text("Nuevo movimiento")'
+      - esperar: 'text=Nuevo movimiento de envases'
+    resaltar: 'text=Movimiento >> xpath=ancestor::section[1]'
+  - paso: 3
+    resaltar: '#contact_id'
+    detener_si_falla: false
+  - paso: 4
+    acciones:
+      - llenar: { '#quantity': '40' }
+    resaltar: 'text=Detalle >> xpath=ancestor::section[1]'
+  - paso: 5
+    resaltar: 'button:has-text("Registrar movimiento")'

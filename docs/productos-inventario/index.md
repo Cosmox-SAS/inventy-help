@@ -20,6 +20,9 @@ revisado: 2026-09-29
 - [¿Cómo importo las presentaciones de varios productos a la vez?](importar-presentaciones.md)
 - [¿Cómo creo productos con variantes (talla, color, medida)?](variantes.md)
 - [¿Cómo registro un celular con su IMEI?](registrar-imei.md)
+- [¿Cómo creo un tipo de envase retornable?](tipos-de-envase.md)
+- [¿Cómo registro un movimiento de envases?](movimientos-de-envases.md)
+- [¿Cuántos envases tengo y quién los tiene?](saldos-de-envases.md)
 - [Soluciones rápidas: productos e inventario](../soluciones-rapidas/productos-inventario.md)
 
 ## ¿Qué hay en el menú Inventario?
@@ -36,6 +39,7 @@ revisado: 2026-09-29
 | **Traslados** | Mueve mercancía de una sede a otra. Ver [guía](traslados.md). |
 | **Etiquetas de productos** | Imprime etiquetas con código de barras. |
 | Lotes, Seriales, Presentaciones | Solo si tu empresa los activó. |
+| **Envases retornables** › **Movimientos de envases**, **Saldos de envases**, **Tipos de envase** | Control de canastillas y otros envases arrendados. Solo si tu empresa lo activó. |
 
 ## Próximamente
 

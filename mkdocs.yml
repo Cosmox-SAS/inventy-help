@@ -119,11 +119,15 @@ nav:
       - ¿Cuándo debo crear una presentación y cuándo no?: productos-inventario/cuando-crear-presentaciones.md
       - ¿Cómo importo las presentaciones de varios productos a la vez?: productos-inventario/importar-presentaciones.md
       - ¿Cómo creo productos con variantes (talla, color, medida)?: productos-inventario/variantes.md
+      - ¿Cómo creo un tipo de envase retornable?: productos-inventario/tipos-de-envase.md
+      - ¿Cómo registro un movimiento de envases?: productos-inventario/movimientos-de-envases.md
+      - ¿Cuántos envases tengo y quién los tiene?: productos-inventario/saldos-de-envases.md
   - Compras:
       - compras/index.md
       - ¿Cómo creo un proveedor?: compras/crear-proveedor.md
       - ¿Cómo registro una factura de compra?: compras/registrar-factura-compra.md
       - ¿Cómo registro un gasto de un proveedor con asiento manual?: compras/factura-compra-asiento-manual.md
+      - ¿Cómo registro una remisión de compra?: compras/remisiones-de-compra.md
   - Ventas:
       - ventas/index.md
       - ¿Cómo creo un tipo de cliente?: ventas/tipos-de-cliente.md
@@ -138,6 +142,7 @@ nav:
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
       - ¿Cómo regalo un producto al vender otro?: ventas/regalar-producto.md
       - ¿Cómo descargo un reporte de ventas?: ventas/reporte-ventas.md
+      - ¿Cómo creo una oferta de proveedor?: ventas/ofertas-de-proveedor.md
   - Punto de venta:
       - pos/index.md
       - ¿Cómo creo una caja?: pos/crear-caja.md
@@ -185,6 +190,10 @@ nav:
           - ¿Cómo registro las vacaciones de un empleado?: recursos-humanos/registrar-vacaciones.md
           - ¿Cómo liquido y pago la nómina?: recursos-humanos/liquidar-nomina.md
           - ¿Cómo envío la nómina electrónica a la DIAN?: recursos-humanos/nomina-electronica.md
+          - ¿Cómo registro las faltas del reglamento interno?: recursos-humanos/faltas-del-reglamento.md
+          - ¿Cómo registro un llamado de atención?: recursos-humanos/llamados-de-atencion.md
+          - ¿Cómo abro un proceso disciplinario?: recursos-humanos/procesos-disciplinarios.md
+          - ¿Cómo consulto las provisiones de cada empleado?: recursos-humanos/provisiones-por-empleado.md
       - Restaurante:
           - restaurante/index.md
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md

@@ -29,6 +29,7 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Cómo registro una devolución de venta?](devolucion-venta.md)
 - [¿Cómo regalo un producto al vender otro?](regalar-producto.md)
 - [¿Cómo descargo un reporte de ventas?](reporte-ventas.md)
+- [¿Cómo creo una oferta de proveedor?](ofertas-de-proveedor.md)
 
 ## Estados de una factura de venta
 
