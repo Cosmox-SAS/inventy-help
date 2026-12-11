@@ -17,6 +17,9 @@ Las opciones de administración están en el menú **Configuración**.
 | **Empresa** | [¿Cómo configuro los datos de mi empresa?](../primeros-pasos/configurar-empresa.md) |
 | **Usuarios** | [¿Cómo agrego usuarios a mi empresa?](../primeros-pasos/crear-usuarios.md) |
 | **Roles y Permisos** | [¿Cómo funcionan los roles y permisos?](../primeros-pasos/roles-y-permisos.md) |
+| **Autorizaciones** | [¿Cómo exijo autorización para anular o ajustar documentos?](autorizaciones.md) |
+| **Mi cuenta › Solicitudes de autorización** | [¿Cómo apruebo o rechazo una solicitud de autorización?](solicitudes-autorizacion.md) |
+| **Mi cuenta › Notificaciones** | [¿Cómo reviso mis notificaciones?](notificaciones.md) |
 | **Suscripción** | Ver abajo. |
 | **Monedas** | [¿Cómo creo una moneda y registro su TRM?](../primeros-pasos/monedas.md) |
 | **Sedes**, **Centros de Costo**, **Contactos** | Por redactar. |

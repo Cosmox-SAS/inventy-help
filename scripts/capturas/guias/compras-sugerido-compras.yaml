@@ -1,0 +1,22 @@
+guia: compras/sugerido-compras.md
+# Solo consulta.
+orden: 91
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/purchases/report/purchase-suggestion
+      - esperar: 'text=Sugerido de compras'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'main div.flex.flex-wrap:has(label:has-text("Proveedor habitual"))'
+  - paso: 3
+    acciones:
+      - abrir: 'main button:has-text("Filtros")'
+      - esperar: 'text=Días de historia'
+      - pausa: 500
+    resaltar: '[role="dialog"]'
+    despues:
+      - clic: '[role="dialog"] button:has-text("Aplicar")'
+      - pausa: 1000
+  - paso: 4
+    resaltar: 'main a:has-text("Exportar Excel"), main th:has-text("Sugerido") >> nth=0'

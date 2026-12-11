@@ -1,0 +1,34 @@
+guia: compras/requisiciones.md
+# Requiere "Habilitar requisiciones" activo en Configuración › Módulos (Compras)
+# en la empresa demo y una requisición ya enviada a compras (pasos 5-7).
+# No envía la del paso 4 ni hace clic en "Registrar gestión" (crearía
+# traslados u órdenes de compra).
+orden: 90
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/purchase-requisitions
+      - esperar: 'text=Requisiciones'
+    resaltar: 'main a:has-text("Nueva requisición"), main button:has-text("Nueva requisición") >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/purchase-requisitions/create
+      - esperar: 'text=Datos de la requisición'
+    resaltar: 'section:has(:is(h2,h3):has-text("Datos de la requisición"))'
+  - paso: 3
+    resaltar: 'section:has(:is(h2,h3):has-text("Productos que se necesitan"))'
+  - paso: 4
+    resaltar: 'button:has-text("Enviar a compras")'
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/purchase-requisitions
+      - esperar: 'text=Requisiciones'
+    resaltar: 'main tbody tr >> nth=0'
+  - paso: 6
+    acciones:
+      - abrir: 'main tbody tr >> nth=0'
+      - esperar: 'text=Información general'
+      - pausa: 500
+    resaltar: 'button:has-text("Agregar gestión") >> nth=0'
+  - paso: 7
+    resaltar: 'button:has-text("Registrar gestión")'

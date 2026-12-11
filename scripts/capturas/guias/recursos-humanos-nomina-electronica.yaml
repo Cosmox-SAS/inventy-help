@@ -14,7 +14,7 @@ pasos:
       - abrir: 'main tbody tr:has-text("1ra Quincena Octubre 2026") >> button:has-text("Ver")'
       - esperar: 'text=Nómina Electrónica (DIAN)'
       - pausa: 500
-    resaltar: 'text=Nómina Electrónica (DIAN) >> xpath=ancestor::div[contains(@class,"rounded")][1]'
+    resaltar: 'button:has-text("Transmitir pendientes") >> xpath=ancestor::div[contains(@class,"rounded")][1]'
   - paso: 3
     acciones:
       - ir: /{tenant}/hhrr/payroll/electronic-payroll
