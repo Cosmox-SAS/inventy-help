@@ -1,3 +1,9 @@
+assets/capturas/compras/movimientos-de-proveedores/paso-1.png
+assets/capturas/compras/movimientos-de-proveedores/paso-2.png
+assets/capturas/compras/movimientos-de-proveedores/paso-3.png
+assets/capturas/compras/movimientos-de-proveedores/paso-4.png
+assets/capturas/compras/movimientos-de-proveedores/paso-5.png
+assets/capturas/compras/movimientos-de-proveedores/paso-6.png
 assets/capturas/compras/remisiones-de-compra/paso-1.png
 assets/capturas/compras/remisiones-de-compra/paso-2.png
 assets/capturas/compras/remisiones-de-compra/paso-3.png
@@ -49,6 +55,11 @@ assets/capturas/primeros-pasos/monedas/paso-4.png
 assets/capturas/primeros-pasos/monedas/paso-5.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-3.png
 assets/capturas/primeros-pasos/recuperar-contrasena/paso-4.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-1.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-2.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-3.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-4.png
+assets/capturas/primeros-pasos/registro-de-actividad/paso-5.png
 assets/capturas/productos-inventario/ajustes-de-costo/paso-1.png
 assets/capturas/productos-inventario/ajustes-de-costo/paso-2.png
 assets/capturas/productos-inventario/ajustes-de-costo/paso-3.png
@@ -171,6 +182,12 @@ assets/capturas/ventas/cotizaciones/paso-4.png
 assets/capturas/ventas/cotizaciones/paso-5.png
 assets/capturas/ventas/cotizaciones/paso-6.png
 assets/capturas/ventas/cotizaciones/paso-7.png
+assets/capturas/ventas/movimientos-de-clientes/paso-1.png
+assets/capturas/ventas/movimientos-de-clientes/paso-2.png
+assets/capturas/ventas/movimientos-de-clientes/paso-3.png
+assets/capturas/ventas/movimientos-de-clientes/paso-4.png
+assets/capturas/ventas/movimientos-de-clientes/paso-5.png
+assets/capturas/ventas/movimientos-de-clientes/paso-6.png
 assets/capturas/ventas/ofertas-de-proveedor/paso-1.png
 assets/capturas/ventas/ofertas-de-proveedor/paso-2.png
 assets/capturas/ventas/ofertas-de-proveedor/paso-3.png

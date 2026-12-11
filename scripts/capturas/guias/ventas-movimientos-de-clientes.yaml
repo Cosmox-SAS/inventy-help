@@ -1,0 +1,27 @@
+guia: ventas/movimientos-de-clientes.md
+# Solo fotos (no guarda nada): reporte de movimientos de LAURA GÓMEZ.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/sales/report/customer-movements
+      - esperar: 'main button:has-text("Buscar cliente...")'
+    resaltar: 'main'
+  - paso: 2
+    acciones:
+      - elegir: { 'main button:has-text("Buscar cliente...")': 'LAURA' }
+      - esperar: 'main table'
+    resaltar: 'main label:text-is("Cliente") >> xpath=..'
+  - paso: 3
+    resaltar: 'main label:text-is("Periodo") >> xpath=..'
+  - paso: 4
+    acciones:
+      - abrir: 'main button:has-text("Filtros")'
+      - esperar: 'VENTANA'
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button:text-is("Cancelar")'
+  - paso: 5
+    resaltar: 'main table'
+  - paso: 6
+    resaltar: 'main a:has-text("Exportar Excel")'

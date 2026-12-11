@@ -106,6 +106,7 @@ nav:
       - Todas las opciones de Módulos: primeros-pasos/opciones-modulos.md
       - ¿Cómo agrego usuarios a mi empresa?: primeros-pasos/crear-usuarios.md
       - ¿Cómo funcionan los roles y permisos?: primeros-pasos/roles-y-permisos.md
+      - ¿Cómo veo qué hizo cada usuario en Inventy?: primeros-pasos/registro-de-actividad.md
       - ¿Qué es un centro de costo y cómo lo uso?: primeros-pasos/centros-de-costo.md
       - ¿Cómo creo una moneda y registro su TRM?: primeros-pasos/monedas.md
       - Recomendaciones para comenzar: primeros-pasos/recomendaciones.md
@@ -131,6 +132,7 @@ nav:
       - ¿Cómo registro una factura de compra?: compras/registrar-factura-compra.md
       - ¿Cómo registro un gasto de un proveedor con asiento manual?: compras/factura-compra-asiento-manual.md
       - ¿Cómo registro una remisión de compra?: compras/remisiones-de-compra.md
+      - ¿Cómo veo todos los movimientos de un proveedor?: compras/movimientos-de-proveedores.md
   - Ventas:
       - ventas/index.md
       - ¿Cómo creo un tipo de cliente?: ventas/tipos-de-cliente.md
@@ -147,6 +149,7 @@ nav:
       - ¿Cómo regalo un producto al vender otro?: ventas/regalar-producto.md
       - ¿Cómo descargo un reporte de ventas?: ventas/reporte-ventas.md
       - ¿Cómo creo una oferta de proveedor?: ventas/ofertas-de-proveedor.md
+      - ¿Cómo veo todos los movimientos de un cliente?: ventas/movimientos-de-clientes.md
   - Punto de venta:
       - pos/index.md
       - ¿Cómo creo una caja?: pos/crear-caja.md

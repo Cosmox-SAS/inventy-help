@@ -17,6 +17,7 @@ Usa el menú **Compras** para registrar lo que le compras a tus proveedores. Al 
 - [¿Cómo registro una factura de compra?](registrar-factura-compra.md)
 - [¿Cómo registro un gasto de un proveedor con asiento manual?](factura-compra-asiento-manual.md)
 - [¿Cómo registro una remisión de compra?](remisiones-de-compra.md)
+- [¿Cómo veo todos los movimientos de un proveedor?](movimientos-de-proveedores.md)
 - [¿Cómo emito un documento soporte electrónico?](../facturacion-electronica/documento-soporte.md) (compras a proveedores no obligados a facturar)
 
 ## ¿Qué hay en el menú Compras?
@@ -32,6 +33,7 @@ Usa el menú **Compras** para registrar lo que le compras a tus proveedores. Al 
 | **Devoluciones** | Mercancía que le devuelves al proveedor. |
 | **Proveedores** | Tus proveedores. |
 | **Reportes › Compras** | Reporte de compras. |
+| **Reportes › Movimientos de proveedores** | Todos los documentos de un proveedor. |
 
 !!! tip "¿Cómo registro un gasto?"
     - Si el gasto tiene **factura del proveedor** (arriendo, servicios, papelería): regístralo como una [factura de compra](registrar-factura-compra.md). Si usas Contabilidad y quieres elegir las cuentas, usa el modo [Asiento Manual](factura-compra-asiento-manual.md).
