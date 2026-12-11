@@ -19,8 +19,14 @@ Cada término: **qué es** · **dónde está en Inventy** · guía.
 
 ## A
 
+### Ajuste de costo { #ajuste-de-costo }
+Corrección del costo promedio de uno o varios productos en una sede, sin mover cantidades. · <span class="ruta">Inventario › Ajustes de costo</span> · [Guía](productos-inventario/ajustes-de-costo.md)
+
 ### Ajuste de inventario { #ajuste-de-inventario }
 Entrada o salida manual de unidades (pérdidas, daños, sobrantes, inventario inicial). · <span class="ruta">Inventario › Ajuste de inventario</span> · [Guía](productos-inventario/ajuste-inventario.md)
+
+### Aliado de recaudo { #aliado-de-recaudo }
+Tercero que cobra la venta por ti: entidades de crédito (Addi, Sistecrédito) o transportadoras con pago contra entrega. · <span class="ruta">Ventas › Ajustes › Aliados de recaudo</span> · [Guía](ventas/aliados-recaudo.md)
 
 ### Anticipo { #anticipo }
 Dinero pagado **antes** de la factura. Del cliente queda como **saldo a favor**; al proveedor, como saldo a tu favor. · <span class="ruta">Tesorería › Ingresos / Egresos</span> · [Guía](finanzas/anticipos.md)
@@ -76,6 +82,9 @@ Cliente genérico para ventas sin identificar al comprador. Es el cliente por de
 
 ### Conteo físico { #conteo-fisico }
 Contar el inventario real y compararlo con el sistema para corregir diferencias. · <span class="ruta">Inventario › Conteo físico</span>
+
+### Cotización { #cotizacion }
+Propuesta de precios para un cliente que se puede convertir en factura. Estados: Pendiente, Convertida, Anulada. · <span class="ruta">Ventas › Cotizaciones</span> · [Guía](ventas/cotizaciones.md)
 
 ### Crédito (cupo de crédito) { #credito }
 Vender para que el cliente pague después. El **Límite de crédito** del cliente es el máximo que te puede deber. · Ficha del cliente · [Guía](ventas/crear-cliente.md)
@@ -252,6 +261,9 @@ Clasificación de clientes (mayorista, minorista…) que puede tener un descuent
 
 ### Traslado { #traslado }
 Mover mercancía de una sede a otra: solicitar → aprobar → recibir. · [Guía](productos-inventario/traslados.md)
+
+### TRM { #trm }
+Tasa de cambio de una moneda extranjera frente al peso colombiano en una fecha. · <span class="ruta">Configuración › Monedas › Ver histórico de TRM</span> · [Guía](primeros-pasos/monedas.md)
 
 ## V
 

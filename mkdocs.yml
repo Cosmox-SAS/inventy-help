@@ -107,6 +107,7 @@ nav:
       - ¿Cómo agrego usuarios a mi empresa?: primeros-pasos/crear-usuarios.md
       - ¿Cómo funcionan los roles y permisos?: primeros-pasos/roles-y-permisos.md
       - ¿Qué es un centro de costo y cómo lo uso?: primeros-pasos/centros-de-costo.md
+      - ¿Cómo creo una moneda y registro su TRM?: primeros-pasos/monedas.md
       - Recomendaciones para comenzar: primeros-pasos/recomendaciones.md
   - Productos e inventario:
       - productos-inventario/index.md
@@ -114,6 +115,8 @@ nav:
       - ¿Cuánto inventario tengo?: productos-inventario/consultar-existencias.md
       - ¿Cómo hago un ajuste de inventario?: productos-inventario/ajuste-inventario.md
       - ¿Cómo registro un celular con su IMEI?: productos-inventario/registrar-imei.md
+      - ¿Cómo reviso los productos con costo anómalo?: productos-inventario/costos-anomalos.md
+      - ¿Cómo corrijo el costo promedio de un producto?: productos-inventario/ajustes-de-costo.md
       - ¿Cómo hago un traslado entre sedes?: productos-inventario/traslados.md
       - ¿Cómo manejo las presentaciones de compra y de venta?: productos-inventario/presentaciones.md
       - ¿Cuándo debo crear una presentación y cuándo no?: productos-inventario/cuando-crear-presentaciones.md
@@ -139,6 +142,7 @@ nav:
       - ¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?: ventas/aliados-recaudo.md
       - ¿Cómo hago una factura de venta?: ventas/crear-factura-venta.md
       - ¿Cómo anulo una factura de venta?: ventas/anular-factura.md
+      - ¿Cómo hago una cotización y la convierto en factura?: ventas/cotizaciones.md
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
       - ¿Cómo regalo un producto al vender otro?: ventas/regalar-producto.md
       - ¿Cómo descargo un reporte de ventas?: ventas/reporte-ventas.md

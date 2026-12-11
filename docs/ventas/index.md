@@ -26,6 +26,7 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?](aliados-recaudo.md)
 - [¿Cómo hago una factura de venta?](crear-factura-venta.md)
 - [¿Cómo anulo una factura de venta?](anular-factura.md)
+- [¿Cómo hago una cotización y la convierto en factura?](cotizaciones.md)
 - [¿Cómo registro una devolución de venta?](devolucion-venta.md)
 - [¿Cómo regalo un producto al vender otro?](regalar-producto.md)
 - [¿Cómo descargo un reporte de ventas?](reporte-ventas.md)

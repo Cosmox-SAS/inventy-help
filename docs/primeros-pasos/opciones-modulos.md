@@ -38,6 +38,8 @@ tags:
 | **Precios de venta sin impuestos incluidos** | El precio del producto se toma sin impuestos. | — |
 | **Mostrar el PDF de la factura en el POS** | Abre el PDF en vez de imprimir tirilla. | — |
 | **Habilitar remisiones de venta** | Entregar mercancía con remisión y facturar después. | — |
+| **Habilitar cotizaciones de venta** | Muestra el menú Cotizaciones. Ver [cotizaciones](../ventas/cotizaciones.md). | — |
+| **Aliados de recaudo** | Ventas cobradas por Addi, Sistecrédito o contra entrega. Ver [aliados de recaudo](../ventas/aliados-recaudo.md). | — |
 | **Exigir vendedor en el POS** | Obliga a elegir vendedor al cobrar. | — |
 | **Descuento manual por producto** | Descuento de 0 % a 99 % por producto en el POS. | — |
 | **Orden de pedido** | Registrar número y fecha de la orden del cliente. | — |
