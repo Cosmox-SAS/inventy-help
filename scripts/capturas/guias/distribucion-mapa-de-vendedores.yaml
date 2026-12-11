@@ -1,0 +1,19 @@
+guia: distribucion/mapa-de-vendedores.md
+# Necesita una ruta de venta activa con vendedor asignado en la empresa demo.
+orden: 95
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/distribution/seller-map
+      - esperar: 'main'
+      - pausa: 1500
+    resaltar: '[data-testid="seller-map"]'
+  - paso: 2
+    resaltar: 'main header button >> nth=0'
+  - paso: 3
+    resaltar: 'aside:has-text("Vendedores hoy")'
+    despues:
+      - clic: '[data-testid="seller-card"] >> nth=0'
+      - pausa: 800
+  - paso: 4
+    resaltar: '[data-testid="stop-list"]'

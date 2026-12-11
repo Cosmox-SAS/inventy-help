@@ -1,0 +1,37 @@
+guia: crm/crear-oportunidad.md
+# Usa el embudo de crm/configurar-embudos y el prospecto de crm/crear-prospecto.
+orden: 92
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/crm/deals
+      - esperar: 'main'
+    resaltar: 'main a[href$="/crm/deals/create"] >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/crm/deals/create
+      - esperar: '#title'
+      - llenar: { '#title': 'Dotación de herramientas 2027' }
+      - clic: 'button:has-text("Prospecto")'
+      - elegir: { 'button:has-text("Buscar prospecto…")': 'Marta' }
+    resaltar: 'section:has(:is(h2,h3):has-text("Oportunidad"))'
+  - paso: 3
+    acciones:
+      - llenar: { '#amount_cop': '4500000' }
+      - llenar: { '#expected_close_date': '2026-11-30' }
+    resaltar: '#amount_cop >> xpath=../..'
+  - paso: 4
+    resaltar: 'section:has(:is(h2,h3):has-text("Embudo y responsable"))'
+  - paso: 5
+    guarda_datos: true
+    resaltar: 'button[type="submit"]:has-text("Crear oportunidad")'
+    despues:
+      - clic: 'button[type="submit"]:has-text("Crear oportunidad")'
+      - esperar: 'text=Oportunidad creada exitosamente.'
+  - paso: 6
+    resaltar: '[data-testid="deal-stage-path"]'
+    despues:
+      - clic: '[data-testid="deal-stage-path"] >> button:has-text("Propuesta")'
+      - esperar: 'text=Oportunidad movida a Propuesta.'
+  - paso: 7
+    resaltar: 'main button:has-text("Ganada"), main button:has-text("Perdida")'

@@ -29,6 +29,7 @@ flowchart LR
 | Operación | **Preventas** | Pedidos tomados por los vendedores. La oficina los revisa, edita o convierte en factura. |
 | | **Despachos** | Agrupa facturas para entregar en un vehículo con un repartidor. |
 | | **Rutas de venta** | Clientes que visita cada vendedor. |
+| | **Mapa de vendedores** | Dónde están hoy los vendedores en ruta y qué clientes llevan visitados. Ver [guía](mapa-de-vendedores.md). |
 | Reportes | **Clientes venta cero** | Clientes de la ruta que no compraron. |
 | Configuración | **Vehículos** | Vehículos de reparto. |
 
