@@ -212,6 +212,12 @@ nav:
           - ¿Cómo uso el tablero del taller?: taller/tablero.md
           - ¿Cómo veo la rentabilidad de las órdenes?: taller/rentabilidad.md
           - ¿Cómo liquido la mano de obra de los técnicos?: taller/liquidacion-mano-de-obra.md
+          - ¿Cómo registro una orden rápida en el taller?: taller/orden-rapida.md
+          - ¿Cómo agendo una cita en el taller?: taller/citas.md
+          - ¿Cómo hago seguimiento a las alertas de mantenimiento?: taller/alertas-mantenimiento.md
+          - ¿Cómo creo los puestos de trabajo del taller?: taller/puestos-de-trabajo.md
+          - ¿Cómo veo las calificaciones de los clientes del taller?: taller/calificaciones.md
+          - ¿Cómo veo los tiempos de los técnicos?: taller/tiempos-tecnicos.md
       - Administración: administracion/index.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md

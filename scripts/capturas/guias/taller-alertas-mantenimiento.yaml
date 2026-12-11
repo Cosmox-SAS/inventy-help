@@ -1,0 +1,25 @@
+guia: taller/alertas-mantenimiento.md
+# Requiere el módulo Taller activo y al menos una alerta pendiente en la empresa demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/alerts
+      - esperar: 'text=Mantenimientos vencidos y próximos de los vehículos de los clientes.'
+    resaltar: 'h1:has-text("Alertas de mantenimiento")'
+  - paso: 2
+    resaltar: '[data-testid="maintenance-alerts-tab"]'
+  - paso: 3
+    acciones:
+      - abrir: 'tbody >> button[aria-label="Acciones"] >> nth=0'
+      - esperar: 'text=Enviar por WhatsApp'
+    resaltar: 'text=Enviar por WhatsApp'
+    detener_si_falla: false
+  - paso: 4
+    resaltar: 'text=Nueva orden'
+    detener_si_falla: false
+  - paso: 5
+    acciones:
+      - clic: 'text=Nueva orden'
+      - esperar: 'text=Nueva orden de servicio'
+    resaltar: '[data-testid="service-order-pending-alerts"]'
+    detener_si_falla: false

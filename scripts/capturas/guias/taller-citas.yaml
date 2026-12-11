@@ -1,0 +1,33 @@
+guia: taller/citas.md
+# Requiere el módulo Taller activo y el horario de citas configurado en la sede demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/appointments
+      - esperar: 'text=Agenda de citas del taller por día o por semana.'
+    resaltar: 'button:has-text("Nueva cita")'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/workshop/appointments/settings
+      - esperar: 'text=Horario de atención, turnos y reservas en línea'
+    resaltar: 'text=Horario semanal'
+  - paso: 3
+    acciones:
+      - ir: /{tenant}/workshop/appointments
+      - esperar: 'text=Agenda de citas del taller por día o por semana.'
+    resaltar: 'button:has-text("Agendar") >> nth=0'
+  - paso: 4
+    acciones:
+      - abrir: 'button:has-text("Agendar") >> nth=0'
+      - esperar: 'VENTANA >> text=Servicio solicitado'
+      - llenar: { '#appointment_customer_name': 'Cliente Demo', '#appointment_customer_phone': '3001234567', '#appointment_plate': 'ABC123', '#appointment_requested_service': 'Cambio de aceite' }
+    resaltar: 'VENTANA >> button:has-text("Agendar cita")'
+    recortar: 'VENTANA'
+  - paso: 5
+    # Necesita una cita pendiente o confirmada en la agenda demo.
+    acciones:
+      - ir: /{tenant}/workshop/appointments
+      - abrir: 'button[aria-label="Acciones"] >> nth=0'
+      - esperar: 'text=Convertir en orden'
+    resaltar: 'text=Convertir en orden'
+    detener_si_falla: false
