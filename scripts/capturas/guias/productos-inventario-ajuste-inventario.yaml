@@ -15,9 +15,10 @@ pasos:
     resaltar: 'section:has(h2:has-text("Datos del ajuste"))'
   - paso: 3
     acciones:
-      - elegir: { 'section:has(h2:has-text("Lineas del ajuste")) >> button:has-text("Buscar producto")': 'CAFÉ MOLIDO' }
-      - llenar: { 'section:has(h2:has-text("Lineas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=0': '50', 'section:has(h2:has-text("Lineas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=1': '11000' }
-    resaltar: 'section:has(h2:has-text("Lineas del ajuste"))'
+      - elegir: { 'section:has(h2:has-text("Líneas del ajuste")) >> button:has-text("Buscar producto")': 'CAFÉ MOLIDO' }
+      - elegir: { 'section:has(h2:has-text("Líneas del ajuste")) >> button:has-text("Selecciona el tipo")': 'Entrada manual' }
+      - llenar: { 'section:has(h2:has-text("Líneas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=0': '50', 'section:has(h2:has-text("Líneas del ajuste")) >> tbody tr >> nth=0 >> input >> nth=1': '11000' }
+    resaltar: 'section:has(h2:has-text("Líneas del ajuste"))'
   - paso: 4
     guarda_datos: true
     resaltar: 'button:has-text("Confirmar ajuste")'
