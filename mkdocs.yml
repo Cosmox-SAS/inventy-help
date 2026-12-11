@@ -194,6 +194,9 @@ nav:
       - Distribución:
           - distribucion/index.md
           - ¿Cómo veo dónde están mis vendedores hoy?: distribucion/mapa-de-vendedores.md
+          - ¿Cómo creo las razones de no venta?: distribucion/razones-no-venta.md
+          - ¿Cómo veo el recorrido de un vendedor?: distribucion/recorrido-vendedores.md
+          - ¿Cómo veo el consolidado de rutas?: distribucion/consolidado-rutas.md
       - CRM:
           - crm/index.md
           - ¿Cómo registro un prospecto?: crm/crear-prospecto.md

@@ -1,0 +1,33 @@
+guia: distribucion/recorrido-vendedores.md
+# Requiere el módulo Distribución activo y, en la demo, un vendedor con usuario,
+# asignado a una ruta de venta y con ubicación enviada desde la app móvil en los
+# últimos 30 días. Cambia 'VENDEDOR DEMO' por el nombre real del vendedor de la demo.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Recorrido de vendedores
+      - esperar: 'text=Camino que hizo un vendedor en un día'
+    resaltar: 'main'
+  - paso: 2
+    acciones:
+      - elegir: { 'text=Selecciona un vendedor': 'VENDEDOR DEMO' }
+      - esperar: 'text=Distancia recorrida'
+    resaltar: '#seller-trail-seller >> xpath=ancestor::div[contains(@class,"flex-col")][1]'
+    detener_si_falla: false
+  - paso: 3
+    acciones:
+      - pausa: 300
+    resaltar: '#seller-trail-date >> xpath=ancestor::div[contains(@class,"flex-col")][1]'
+  - paso: 4
+    acciones:
+      - esperar: 'text=Distancia recorrida'
+    resaltar: 'text=Distancia recorrida >> xpath=ancestor::div[.//*[contains(text(),"Preventas")]][1]'
+  - paso: 5
+    acciones:
+      - esperar: 'section[aria-label="Mapa del recorrido"]'
+      - pausa: 1500
+    resaltar: 'section[aria-label="Mapa del recorrido"]'
+  - paso: 6
+    acciones:
+      - esperar: 'section[aria-label="Clientes del día"]'
+    resaltar: 'section[aria-label="Para revisar"], section[aria-label="Clientes del día"]'

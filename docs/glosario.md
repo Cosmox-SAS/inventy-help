@@ -252,6 +252,9 @@ Persona o empresa que aún no es cliente y a la que le haces seguimiento comerci
 
 ## R
 
+### Razón de no venta { #razon-de-no-venta }
+Motivo que elige el vendedor en la app móvil cuando visita a un cliente y no toma preventa (ej. local cerrado). · <span class="ruta">Distribución › Razones de no venta</span> · [Guía](distribucion/razones-no-venta.md)
+
 ### Recaudo { #recaudo }
 Cobro de facturas a crédito. Se registra como **Ingreso** tipo *Recaudo de cartera*. · [Guía](finanzas/registrar-ingreso.md)
 
