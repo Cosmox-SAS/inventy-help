@@ -34,6 +34,7 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Cómo veo todos los movimientos de un cliente?](movimientos-de-clientes.md)
 - [¿Cómo hago una nota débito a un cliente?](nota-debito.md)
 - [¿Cómo veo cuánto vendió cada vendedor?](ventas-por-vendedor.md)
+- [¿Cómo calculo y pago las comisiones de los vendedores?](../recursos-humanos/comisiones-vendedores.md)
 
 ## Estados de una factura de venta
 

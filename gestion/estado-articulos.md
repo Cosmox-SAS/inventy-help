@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Borrador:** 48 · **Pendiente de validación:** 93
+**Borrador:** 49 · **Pendiente de validación:** 92
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -97,7 +97,6 @@
 | productos-inventario | [¿Cómo veo los productos que no se venden?](../docs/productos-inventario/baja-rotacion.md) | rapida | Borrador | 5 | 0 | 2026-12-08 |
 | recursos-humanos | [Nómina y recursos humanos](../docs/recursos-humanos/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-12-08 |
 | recursos-humanos | [¿Cómo abro un proceso disciplinario?](../docs/recursos-humanos/procesos-disciplinarios.md) | rapida | Borrador | 9 | 0 | 2026-10-05 |
-| recursos-humanos | [¿Cómo calculo y pago las comisiones de los vendedores?](../docs/recursos-humanos/comisiones-vendedores.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-14 |
 | recursos-humanos | [¿Cómo consulto las provisiones de cada empleado?](../docs/recursos-humanos/provisiones-por-empleado.md) | rapida | Borrador | 3 | 0 | 2026-10-05 |
 | recursos-humanos | [¿Cómo envío la nómina electrónica a la DIAN?](../docs/recursos-humanos/nomina-electronica.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-10 |
 | recursos-humanos | [¿Cómo liquido y pago la nómina?](../docs/recursos-humanos/liquidar-nomina.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-10 |
@@ -131,6 +130,7 @@
 | ventas | [Soluciones rápidas: ventas](../docs/soluciones-rapidas/ventas.md) | solucion | Pendiente de validación | 0 | 1 | 2026-10-17 |
 | ventas | [Ventas](../docs/ventas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | ventas | [¿Cómo anulo una factura de venta?](../docs/ventas/anular-factura.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-13 |
+| ventas | [¿Cómo calculo y pago las comisiones de los vendedores?](../docs/recursos-humanos/comisiones-vendedores.md) | rapida | Borrador | 6 | 0 | 2026-12-11 |
 | ventas | [¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?](../docs/ventas/aliados-recaudo.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-17 |
 | ventas | [¿Cómo corrijo los precios de una lista de precios?](../docs/ventas/corregir-precios-lista.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-15 |
 | ventas | [¿Cómo creo un cliente?](../docs/ventas/crear-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-14 |

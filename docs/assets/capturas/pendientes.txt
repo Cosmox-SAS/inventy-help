@@ -172,6 +172,12 @@ assets/capturas/productos-inventario/traslados/paso-4.png
 assets/capturas/productos-inventario/traslados/paso-5.png
 assets/capturas/productos-inventario/traslados/paso-6.png
 assets/capturas/productos-inventario/traslados/paso-7.png
+assets/capturas/recursos-humanos/comisiones-vendedores/paso-1.png
+assets/capturas/recursos-humanos/comisiones-vendedores/paso-2.png
+assets/capturas/recursos-humanos/comisiones-vendedores/paso-3.png
+assets/capturas/recursos-humanos/comisiones-vendedores/paso-4.png
+assets/capturas/recursos-humanos/comisiones-vendedores/paso-5.png
+assets/capturas/recursos-humanos/comisiones-vendedores/paso-6.png
 assets/capturas/recursos-humanos/faltas-del-reglamento/paso-1.png
 assets/capturas/recursos-humanos/faltas-del-reglamento/paso-2.png
 assets/capturas/recursos-humanos/faltas-del-reglamento/paso-3.png
