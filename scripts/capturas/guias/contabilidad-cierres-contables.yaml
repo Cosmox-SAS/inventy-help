@@ -1,0 +1,31 @@
+guia: contabilidad/cierres-contables.md
+# El paso 4 cierra la contabilidad de la demo: tómalo solo con
+#   CAPTURAS_PERMITIR_GUARDAR=1 npm run capturas -- contabilidad/cierres-contables --pasos 4
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/accounting/period-locks
+      - esperar: 'h1:has-text("Cierres contables")'
+    resaltar: 'main'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/accounting/period-locks
+      - esperar: 'button:has-text("Cerrar período")'
+    resaltar: 'button:has-text("Cerrar período")'
+  - paso: 3
+    acciones:
+      - ir: /{tenant}/accounting/period-locks
+      - clic: 'button:has-text("Cerrar período")'
+      - esperar: '#lock_locked_until'
+      - llenar: { '#lock_reason': 'Cierre de prueba' }
+    resaltar: 'form#lock-accounting-period-form'
+  - paso: 4
+    guarda_datos: true
+    detener_si_falla: false
+    acciones:
+      - ir: /{tenant}/accounting/period-locks
+      - clic: 'button:has-text("Cerrar período")'
+      - esperar: '#lock_locked_until'
+      - clic: 'button[form="lock-accounting-period-form"]'
+      - esperar: 'text=Cerrada hasta el'
+    resaltar: 'text=Cerrada hasta el >> xpath=ancestor::div[2]'

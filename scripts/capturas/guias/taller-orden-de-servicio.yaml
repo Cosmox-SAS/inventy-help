@@ -1,0 +1,59 @@
+guia: taller/orden-de-servicio.md
+# Requiere el módulo Taller activo en la empresa demo.
+# Pasos 6 a 8 usan la primera orden del listado: debe existir al menos una orden
+# Finalizada (paso 7) y una Facturada (paso 8) en la demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/orders
+      - esperar: 'h1:has-text("Órdenes de servicio")'
+    resaltar: 'a:has-text("Nueva orden") >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/workshop/orders/create
+      - esperar: 'text=Nueva orden de servicio'
+    resaltar: 'text=Cliente y vehículo >> xpath=ancestor::div[2]'
+    detener_si_falla: false
+  - paso: 3
+    acciones:
+      - ir: /{tenant}/workshop/orders/create
+      - esperar: '#received_at'
+      - llenar: { '#mileage': '15200' }
+    resaltar: '#received_at >> xpath=ancestor::div[3]'
+    detener_si_falla: false
+  - paso: 4
+    acciones:
+      - ir: /{tenant}/workshop/orders/create
+      - esperar: 'text=Servicios y repuestos'
+    resaltar: 'button:has-text("Agregar nueva línea")'
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/workshop/orders/create
+      - esperar: 'button:has-text("Crear orden")'
+    resaltar: 'button:has-text("Crear orden")'
+  - paso: 6
+    detener_si_falla: false
+    acciones:
+      - ir: /{tenant}/workshop/orders
+      - abrir: 'tbody tr >> nth=0'
+      - esperar: 'button:has-text("Cambiar estado")'
+      - clic: 'button:has-text("Cambiar estado")'
+      - esperar: '#target_status'
+    resaltar: '#target_status'
+  - paso: 7
+    detener_si_falla: false
+    acciones:
+      - ir: /{tenant}/workshop/orders?status=finished
+      - abrir: 'tbody tr >> nth=0'
+      - esperar: 'button:has-text("Generar factura")'
+      - clic: 'button:has-text("Generar factura")'
+      - esperar: 'text=Forma de pago'
+    resaltar: 'text=Forma de pago >> xpath=ancestor::div[2]'
+  - paso: 8
+    detener_si_falla: false
+    acciones:
+      - ir: /{tenant}/workshop/orders?status=invoiced
+      - abrir: 'tbody tr >> nth=0'
+      - esperar: 'text=Más acciones'
+      - clic: 'text=Más acciones'
+    resaltar: 'text=PDF entrega'

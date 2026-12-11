@@ -180,6 +180,7 @@ nav:
           - ¿Cómo parametrizo la contabilidad de una empresa nueva?: contabilidad/parametrizar-empresa-nueva.md
           - ¿Cómo cargo y creo cuentas auxiliares?: contabilidad/cuentas-auxiliares.md
           - ¿Cómo hago la configuración contable inicial?: contabilidad/configuracion-contable.md
+          - ¿Cómo cierro un período contable?: contabilidad/cierres-contables.md
       - Producción:
           - produccion/index.md
           - ¿Cómo creo una receta de producción?: produccion/crear-receta.md
@@ -203,6 +204,9 @@ nav:
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
           - ¿Cómo activo varias cuentas en una misma mesa?: restaurante/varias-cuentas-mesa.md
           - ¿Cómo creo los meseros?: restaurante/crear-meseros.md
+      - Taller:
+          - taller/index.md
+          - ¿Cómo recibo un vehículo y creo una orden de servicio?: taller/orden-de-servicio.md
       - Administración: administracion/index.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md

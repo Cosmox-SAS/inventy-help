@@ -21,7 +21,7 @@ Inventy genera la contabilidad **automáticamente** ([cómo funciona](como-funci
 | Movimientos | **Asientos Contables** | Consultar asientos automáticos y registrar asientos manuales. Se pueden importar. |
 | Reportes | **Reporte de Asientos**, **Balance de Prueba**, **Libro Auxiliar**, **Estado de Resultados**, **Balance General**, **Reporte de Impuestos** | Informes contables. |
 | Configuración | **Configuración** | Cuentas por defecto que usa Inventy al contabilizar. Ver [guía](configuracion-contable.md). |
-| | **Cierres contables** | Cerrar la contabilidad hasta una fecha: después no se pueden crear, eliminar ni modificar asientos con fecha anterior o igual. |
+| | **Cierres contables** | Cerrar la contabilidad hasta una fecha: después no se pueden crear, eliminar ni modificar asientos con fecha anterior o igual. Ver [guía](cierres-contables.md). |
 
 !!! info "¿Por qué me sale “El asiento contable no está balanceado”?"
     Algún producto, impuesto, medio de pago o tercero no tiene su **cuenta contable** configurada. Tu contador debe revisar <span class="ruta">Contabilidad › Configuración</span> y el **Catálogo de Impuestos**.
@@ -35,5 +35,5 @@ Inventy genera la contabilidad **automáticamente** ([cómo funciona](como-funci
 | [¿Cómo cargo y creo cuentas auxiliares?](cuentas-auxiliares.md) | Disponible |
 | [¿Cómo hago la configuración contable inicial?](configuracion-contable.md) | Disponible |
 | Asientos contables: consultar y registrar un asiento manual | Por redactar |
-| Cierres contables: cerrar y reabrir un período | Por redactar |
+| [¿Cómo cierro un período contable?](cierres-contables.md) | Disponible |
 | Informes: balance de prueba, libro auxiliar, estado de resultados y balance general | Por redactar |
