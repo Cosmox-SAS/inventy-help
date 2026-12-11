@@ -116,21 +116,21 @@
 | soporte | [Soluciones rápidas: acceso al sistema](../docs/soluciones-rapidas/acceso.md) | solucion | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | soporte | [Soluciones rápidas](../docs/soluciones-rapidas/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
 | taller | [Taller](../docs/taller/index.md) | indice | Borrador | 0 | 0 | 2026-12-11 |
-| taller | [¿Cómo agendo una cita en el taller?](../docs/taller/citas.md) | rapida | Borrador | 5 | 0 | 2026-10-09 |
+| taller | [¿Cómo agendo una cita en el taller?](../docs/taller/citas.md) | rapida | Borrador | 3 | 0 | 2026-10-09 |
 | taller | [¿Cómo creo los puestos de trabajo del taller?](../docs/taller/puestos-de-trabajo.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
 | taller | [¿Cómo creo un técnico?](../docs/taller/crear-tecnicos.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
 | taller | [¿Cómo hago seguimiento a las alertas de mantenimiento?](../docs/taller/alertas-mantenimiento.md) | rapida | Borrador | 5 | 0 | 2026-10-09 |
-| taller | [¿Cómo liquido la mano de obra de los técnicos?](../docs/taller/liquidacion-mano-de-obra.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
+| taller | [¿Cómo liquido la mano de obra de los técnicos?](../docs/taller/liquidacion-mano-de-obra.md) | rapida | Borrador | 2 | 0 | 2026-10-09 |
 | taller | [¿Cómo recibo un vehículo y creo una orden de servicio?](../docs/taller/orden-de-servicio.md) | rapida | Borrador | 8 | 0 | 2026-10-08 |
-| taller | [¿Cómo registro una orden rápida en el taller?](../docs/taller/orden-rapida.md) | rapida | Borrador | 5 | 0 | 2026-10-09 |
-| taller | [¿Cómo uso el tablero del taller?](../docs/taller/tablero.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
-| taller | [¿Cómo veo la rentabilidad de las órdenes?](../docs/taller/rentabilidad.md) | rapida | Borrador | 4 | 0 | 2026-10-09 |
+| taller | [¿Cómo registro una orden rápida en el taller?](../docs/taller/orden-rapida.md) | rapida | Borrador | 0 | 0 | 2026-10-09 |
+| taller | [¿Cómo uso el tablero del taller?](../docs/taller/tablero.md) | rapida | Borrador | 3 | 0 | 2026-10-09 |
+| taller | [¿Cómo veo la rentabilidad de las órdenes?](../docs/taller/rentabilidad.md) | rapida | Borrador | 0 | 0 | 2026-10-09 |
 | taller | [¿Cómo veo las calificaciones de los clientes del taller?](../docs/taller/calificaciones.md) | rapida | Borrador | 3 | 0 | 2026-10-09 |
 | taller | [¿Cómo veo los tiempos de los técnicos?](../docs/taller/tiempos-tecnicos.md) | rapida | Borrador | 3 | 0 | 2026-10-09 |
 | ventas | [Soluciones rápidas: ventas](../docs/soluciones-rapidas/ventas.md) | solucion | Pendiente de validación | 0 | 1 | 2026-10-17 |
 | ventas | [Ventas](../docs/ventas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
 | ventas | [¿Cómo anulo una factura de venta?](../docs/ventas/anular-factura.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-13 |
-| ventas | [¿Cómo calculo y pago las comisiones de los vendedores?](../docs/recursos-humanos/comisiones-vendedores.md) | rapida | Borrador | 6 | 0 | 2026-12-11 |
+| ventas | [¿Cómo calculo y pago las comisiones de los vendedores?](../docs/recursos-humanos/comisiones-vendedores.md) | rapida | Borrador | 3 | 0 | 2026-12-11 |
 | ventas | [¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?](../docs/ventas/aliados-recaudo.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-17 |
 | ventas | [¿Cómo corrijo los precios de una lista de precios?](../docs/ventas/corregir-precios-lista.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-15 |
 | ventas | [¿Cómo creo un cliente?](../docs/ventas/crear-cliente.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-14 |

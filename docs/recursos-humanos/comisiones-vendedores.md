@@ -40,7 +40,7 @@ Si las ventas a crédito solo deben pagar comisión cuando se cobran, activa **C
 
 ![Paso 3: pestaña Comisiones por vendedor y botón Asignar comisión](../assets/capturas/recursos-humanos/comisiones-vendedores/paso-3.png)
 
-**Paso 4.** Elige el **Vendedor**, el **Año**, la **Línea de negocio** y en **Aplica a** qué ventas cuentan (**Todas las ventas**, **Grupo**, **Subgrupo**, **Marca** o **Artículo**). En **Plan de comisión**, elige el plan. Si el plan es por rangos, escribe en **Metas mensuales** las ventas sin IVA que debe alcanzar cada mes. Haz clic en **Asignar comisión**.
+**Paso 4.** Elige el **Vendedor**, el **Año** y, si tu empresa usa líneas de negocio, la **Línea de negocio**. En **Aplica a**, elige qué ventas cuentan (**Todas las ventas**, **Grupo**, **Subgrupo**, **Marca** o **Artículo**). En **Plan de comisión**, elige el plan. Si el plan es por rangos, escribe en **Metas mensuales** las ventas sin IVA que debe alcanzar cada mes. Haz clic en **Asignar comisión**.
 
 ![Paso 4: vendedor, alcance, plan y metas](../assets/capturas/recursos-humanos/comisiones-vendedores/paso-4.png)
 
