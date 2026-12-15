@@ -1,0 +1,50 @@
+guia: finanzas/descuento-pronto-pago-proveedores.md
+# No guarda datos: abre el concepto y el proveedor y llena los campos sin hacer
+# clic en Guardar ni en Actualizar proveedor. Los pasos 6 a 8 necesitan que la
+# demo tenga el concepto con porcentaje y el proveedor con el descuento habilitado.
+orden: 63
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/receivables/adjustment-concepts
+      - esperar: 'text=Conceptos de ajuste'
+    resaltar: 'main tbody tr:has-text("Descuento pronto pago proveedores")'
+  - paso: 2
+    acciones:
+      - clic: 'main tbody tr:has-text("Descuento pronto pago proveedores") >> button[aria-label="Acciones"]'
+      - pausa: 500
+      - clic: ':is([role="menu"] button, [role="menu"] a, [role="menuitem"]):has-text("Editar")'
+      - esperar: 'VENTANA'
+      - llenar: { 'VENTANA >> input[placeholder="Sin límite"] >> nth=1': '2' }
+      - pausa: 500
+    resaltar: 'VENTANA'
+  - paso: 3
+    acciones:
+      - ir: /{tenant}/suppliers
+      - esperar: 'input[placeholder="Nombre, NIT, empresa..."]'
+      - llenar: { 'input[placeholder="Nombre, NIT, empresa..."]': 'DISTRIBUIDORA CAFÉ' }
+      - pausa: 2000
+    resaltar: 'main tbody tr >> nth=0'
+  - paso: 4
+    acciones:
+      - clic: 'main tbody tr >> nth=0 >> button[aria-label="Acciones"]'
+      - pausa: 500
+      - clic: ':is([role="menu"] button, [role="menu"] a, [role="menuitem"]):has-text("Editar")'
+      - esperar: 'text=Habilitar descuentos por pronto'
+      - clic: 'input[type="checkbox"][name="payment_discount_enabled"]'
+      - pausa: 500
+    resaltar: 'label:has-text("Habilitar descuentos por pronto")'
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/expenses/create
+      - esperar: 'text=Información del egreso'
+      - elegir: { 'button:has-text("Seleccionar tipo...")': 'Pago a proveedor' }
+      - elegir: { 'button:has-text("Buscar proveedor...")': 'DISTRIBUIDORA' }
+      - pausa: 1500
+    resaltar: 'text=Tipo de movimiento * >> xpath=ancestor::div[contains(@class,"grid")][1]'
+  - paso: 6
+    manual: 'necesita el proveedor con el descuento habilitado y el concepto con porcentaje'
+  - paso: 7
+    manual: 'necesita el proveedor con el descuento habilitado y el concepto con porcentaje'
+  - paso: 8
+    manual: 'necesita el proveedor con el descuento habilitado y el concepto con porcentaje'

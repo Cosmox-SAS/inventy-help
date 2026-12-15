@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Borrador:** 1 · **Pendiente de validación:** 92
+**Borrador:** 2 · **Pendiente de validación:** 92
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | facturacion-electronica | [¿Qué hago si un documento electrónico es rechazado?](../docs/facturacion-electronica/documento-rechazado.md) | rapida | Pendiente de validación | 3 | 0 | 2026-09-30 |
 | facturacion-electronica | [¿Qué significa cada estado de un documento electrónico?](../docs/facturacion-electronica/estados-documento.md) | concepto | Pendiente de validación | 1 | 0 | 2026-09-29 |
 | finanzas | [Finanzas](../docs/finanzas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
+| finanzas | [¿Cómo aplico un descuento por pronto pago de un proveedor?](../docs/finanzas/descuento-pronto-pago-proveedores.md) | rapida | Borrador | 3 | 0 | 2026-12-15 |
 | finanzas | [¿Cómo hago una compensación de cuentas?](../docs/finanzas/compensacion-cuentas.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-02 |
 | finanzas | [¿Cómo registro un pago a un proveedor?](../docs/finanzas/registrar-egreso.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | finanzas | [¿Cómo registro un pago de un cliente?](../docs/finanzas/registrar-ingreso.md) | rapida | Pendiente de validación | 0 | 0 | 2026-12-08 |

@@ -54,5 +54,6 @@ tags:
 
 ## Relacionados
 
+- [¿Cómo aplico un descuento por pronto pago de un proveedor?](descuento-pronto-pago-proveedores.md)
 - [¿Qué es un anticipo y cómo se maneja?](anticipos.md)
 - [¿Cómo registro una factura de compra?](../compras/registrar-factura-compra.md)
