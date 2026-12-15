@@ -6,9 +6,9 @@ tipo: rapida
 modulo: finanzas
 menu: "Tesorería › Cartera › Conceptos de ajuste de pagos"
 permisos:
-  - Ver conceptos de ajuste de pagos
-  - Gestionar conceptos de ajuste de pagos
-revisado: 2026-10-09
+  - Ver configuración de cartera
+  - Gestionar configuración de cartera
+revisado: 2026-12-15
 tags:
   - Cartera
   - Descuentos
@@ -50,7 +50,7 @@ tags:
 
 | Problema | Solución |
 |---|---|
-| No veo el botón **Nuevo concepto** ni las **Acciones** | Tu rol necesita el permiso **Gestionar conceptos de ajuste de pagos**. |
+| No veo el botón **Nuevo concepto** ni las **Acciones** | Tu rol necesita el permiso **Gestionar configuración de cartera**. |
 | No puedo cambiar **Naturaleza** ni **Se usa en** | Es un concepto del sistema (etiqueta **Sistema**): solo cambian su cuenta, límites y estado. |
 | *Los conceptos del sistema no se pueden eliminar. Desactívalo en lugar de eliminarlo.* | Usa **Desactivar** en **Acciones**. |
 | *Este concepto ya se usó en pagos y no se puede eliminar. Desactívalo en lugar de eliminarlo.* | Usa **Desactivar** en **Acciones**. |
