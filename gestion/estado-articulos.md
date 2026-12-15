@@ -2,7 +2,7 @@
 
 > Generado con `python scripts/check_docs.py --estado > gestion/estado-articulos.md`. No editar a mano.
 
-**Borrador:** 49 · **Pendiente de validación:** 92
+**Borrador:** 50 · **Pendiente de validación:** 91
 
 | Módulo | Artículo | Tipo | Estado | Capturas pendientes | Validaciones pendientes | Revisado |
 |---|---|---|---|---|---|---|
@@ -22,8 +22,8 @@
 | contabilidad | [Contabilidad](../docs/contabilidad/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-10-14 |
 | contabilidad | [¿Cómo cargo y creo cuentas auxiliares?](../docs/contabilidad/cuentas-auxiliares.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-14 |
 | contabilidad | [¿Cómo cierro un período contable?](../docs/contabilidad/cierres-contables.md) | rapida | Borrador | 4 | 0 | 2026-10-08 |
-| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 4 | 0 | 2026-10-14 |
-| contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Pendiente de validación | 0 | 0 | 2026-11-11 |
+| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 4 | 0 | 2026-12-15 |
+| contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Borrador | 0 | 0 | 2026-12-15 |
 | contabilidad | [¿Cómo parametrizo la contabilidad de una empresa nueva?](../docs/contabilidad/parametrizar-empresa-nueva.md) | concepto | Pendiente de validación | 0 | 0 | 2026-11-12 |
 | crm | [CRM](../docs/crm/index.md) | indice | Borrador | 0 | 0 | 2026-10-19 |
 | crm | [¿Cómo creo un embudo de ventas y sus etapas?](../docs/crm/configurar-embudos.md) | rapida | Borrador | 6 | 0 | 2026-10-19 |
@@ -44,7 +44,7 @@
 | facturacion-electronica | [¿Qué hago si un documento electrónico es rechazado?](../docs/facturacion-electronica/documento-rechazado.md) | rapida | Pendiente de validación | 3 | 0 | 2026-09-30 |
 | facturacion-electronica | [¿Qué significa cada estado de un documento electrónico?](../docs/facturacion-electronica/estados-documento.md) | concepto | Pendiente de validación | 1 | 0 | 2026-09-29 |
 | finanzas | [Finanzas](../docs/finanzas/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-09-29 |
-| finanzas | [¿Cómo creo un concepto de ajuste de pagos?](../docs/finanzas/conceptos-ajuste-pagos.md) | rapida | Borrador | 6 | 0 | 2026-10-09 |
+| finanzas | [¿Cómo creo un concepto de ajuste de pagos?](../docs/finanzas/conceptos-ajuste-pagos.md) | rapida | Borrador | 6 | 0 | 2026-12-15 |
 | finanzas | [¿Cómo hago una compensación de cuentas?](../docs/finanzas/compensacion-cuentas.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-02 |
 | finanzas | [¿Cómo registro un pago a un proveedor?](../docs/finanzas/registrar-egreso.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-01 |
 | finanzas | [¿Cómo registro un pago de un cliente?](../docs/finanzas/registrar-ingreso.md) | rapida | Pendiente de validación | 0 | 0 | 2026-12-08 |

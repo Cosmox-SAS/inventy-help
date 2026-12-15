@@ -8,7 +8,7 @@ menu: "Contabilidad"
 permisos:
   - Ver plan de cuentas
   - Ver asientos contables
-revisado: 2026-10-14
+revisado: 2026-12-15
 search:
   boost: 2
 tags:
@@ -53,8 +53,8 @@ Ninguna cuenta está fija: cada asiento usa las cuentas que la empresa configur�
 | Cuentas por cobrar (ventas a crédito) | El **tipo de cliente** |
 | Cuentas por pagar (compras) | Se elige en cada factura de compra, de la lista de <span class="ruta">Contabilidad › Configuración</span> |
 | Retefuente, ReteIVA y ReteICA del tercero | Ficha del **cliente** o **proveedor** (sección **Retenciones**) |
-| Anticipos, notas crédito y saldos a favor de aliados de recaudo | <span class="ruta">Contabilidad › Configuración</span> |
-| Ajuste al peso y descuentos por pronto pago en recaudos y pagos | <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> |
+| Anticipos, notas crédito y débito, saldos a favor de aliados, averías, ajuste al peso de los totales, créditos a empleados y comisiones | <span class="ruta">Contabilidad › Configuración</span> (ver [la configuración contable](configuracion-contable.md)) |
+| Ajuste al peso y descuentos por pronto pago al cobrar y pagar | <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> (ver [conceptos de ajuste](../finanzas/conceptos-ajuste-pagos.md)) |
 | Domicilios, propinas, GMF (4x1000) | <span class="ruta">Configuración › Módulos</span> (Restaurante, Bancos) |
 
 !!! tip "Cuenta propia por producto"
