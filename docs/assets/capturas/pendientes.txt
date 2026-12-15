@@ -11,9 +11,6 @@ assets/capturas/facturacion-electronica/enviar-documento-email/paso-1.png
 assets/capturas/facturacion-electronica/enviar-documento-email/paso-2.png
 assets/capturas/facturacion-electronica/enviar-documento-email/paso-3.png
 assets/capturas/facturacion-electronica/enviar-documento-email/paso-4.png
-assets/capturas/finanzas/descuento-pronto-pago-proveedores/paso-6.png
-assets/capturas/finanzas/descuento-pronto-pago-proveedores/paso-7.png
-assets/capturas/finanzas/descuento-pronto-pago-proveedores/paso-8.png
 assets/capturas/primeros-pasos/activar-modulos/paso-4.png
 assets/capturas/primeros-pasos/configurar-empresa/paso-1.png
 assets/capturas/primeros-pasos/configurar-empresa/paso-2.png

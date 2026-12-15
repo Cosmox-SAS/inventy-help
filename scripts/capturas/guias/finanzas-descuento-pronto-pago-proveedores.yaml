@@ -1,7 +1,8 @@
 guia: finanzas/descuento-pronto-pago-proveedores.md
 # No guarda datos: abre el concepto y el proveedor y llena los campos sin hacer
-# clic en Guardar ni en Actualizar proveedor. Los pasos 6 a 8 necesitan que la
-# demo tenga el concepto con porcentaje y el proveedor con el descuento habilitado.
+# clic en Guardar ni en Actualizar proveedor, y no finaliza el egreso. Los pasos 6
+# a 8 necesitan correr antes finanzas/_prep-pronto-pago (concepto con 2 % y
+# proveedor con el descuento habilitado).
 orden: 63
 pasos:
   - paso: 1
@@ -43,8 +44,27 @@ pasos:
       - pausa: 1500
     resaltar: 'text=Tipo de movimiento * >> xpath=ancestor::div[contains(@class,"grid")][1]'
   - paso: 6
-    manual: 'necesita el proveedor con el descuento habilitado y el concepto con porcentaje'
+    acciones:
+      - llenar: { '#total_cop': '1146600' }
+      - pausa: 800
+    resaltar: 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010") >> button[title^="Agregar ajustes"]'
   - paso: 7
-    manual: 'necesita el proveedor con el descuento habilitado y el concepto con porcentaje'
+    # «Aplicar» solo cierra la ventana y pasa el ajuste al formulario; no guarda
+    # nada en el servidor, pero el robot lo bloquea por su nombre.
+    guarda_datos: true
+    acciones:
+      - clic: 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010") >> button[title^="Agregar ajustes"]'
+      - esperar: 'VENTANA'
+      - clic: 'VENTANA >> button:has-text("Agregar ajuste")'
+      - elegir: { 'VENTANA >> button:has-text("Selecciona un concepto")': 'Descuento pronto pago proveedores' }
+      - llenar: { 'VENTANA >> input[placeholder="0"] >> nth=-1': '23400' }
+      - pausa: 800
+    resaltar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button:has-text("Aplicar")'
+      - pausa: 800
   - paso: 8
-    manual: 'necesita el proveedor con el descuento habilitado y el concepto con porcentaje'
+    acciones:
+      - llenar: { 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010") >> input >> nth=0': '1146600' }
+      - pausa: 1000
+    resaltar: 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010")'

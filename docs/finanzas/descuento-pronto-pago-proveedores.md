@@ -48,11 +48,11 @@ tags:
 
 ![Paso 6: columna Ajustes de la factura](../assets/capturas/finanzas/descuento-pronto-pago-proveedores/paso-6.png)
 
-**Paso 7.** Haz clic en **Agregar ajuste**, elige el **Concepto** **Descuento pronto pago proveedores**, escribe el **Valor** del descuento y haz clic en **Aplicar**.
+**Paso 7.** Haz clic en **Agregar ajuste**, elige el **Concepto** **Descuento pronto pago proveedores**, escribe el **Valor** del descuento (debajo verás cuánto tienes **Disponible**) y haz clic en **Aplicar**.
 
 ![Paso 7: ventana de ajustes con el descuento](../assets/capturas/finanzas/descuento-pronto-pago-proveedores/paso-7.png)
 
-**Paso 8.** Escribe el **Valor abono** (lo que de verdad pagas: el saldo menos el descuento), revisa que abajo diga **Distribución completa** y haz clic en **Finalizar**.
+**Paso 8.** Escribe el **Valor abono**, que es lo que de verdad pagas: el saldo menos el descuento. Por ejemplo, una factura de $1.170.000 con 2 % de descuento: **Valor** del descuento $23.400 y **Valor abono** $1.146.600 (el mismo **Egreso Total**). Revisa que abajo diga **Distribución completa** y haz clic en **Finalizar**.
 
 ![Paso 8: distribución con el descuento aplicado](../assets/capturas/finanzas/descuento-pronto-pago-proveedores/paso-8.png)
 
