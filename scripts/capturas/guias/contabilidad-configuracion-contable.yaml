@@ -1,6 +1,6 @@
 guia: contabilidad/configuracion-contable.md
-# No guarda datos: la demo ya tiene una cuenta en Cuentas a Pagar y las demás
-# cuentas asignadas por "Cargar auxiliares por defecto".
+# No guarda datos: solo resalta cada bloque de la pantalla. No hace clic en
+# buscadores ni interruptores porque cada cambio se guarda solo.
 orden: 9
 pasos:
   - paso: 1
@@ -9,16 +9,36 @@ pasos:
       - esperar: 'text=Configuración Contable'
     resaltar: 'main'
   - paso: 2
-    resaltar: 'div.rounded-xl:has(h3:has-text("Cuentas a Pagar")) >> button:has-text("Agregar cuenta")'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Cuentas a Pagar (Compras)"))'
   - paso: 3
-    resaltar: 'div.rounded-xl:has(h3:has-text("Cuentas a Pagar"))'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Anticipos de Clientes"))'
   - paso: 4
-    resaltar: 'div.rounded-xl:has(h3:has-text("Anticipos de Clientes"))'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Notas Crédito de Clientes"))'
   - paso: 5
-    resaltar: 'div.rounded-xl:has(h3:has-text("Notas Crédito de Clientes"))'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Saldos a favor de aliados de recaudo"))'
   - paso: 6
-    resaltar: 'div.rounded-xl:has(h3:has-text("Saldos a favor de aliados de recaudo"))'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Recargos por pago con datáfono"))'
   - paso: 7
-    resaltar: 'div.rounded-xl:has(h3:has-text("Recargos por pago con datáfono"))'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Inventario de averías"))'
   - paso: 8
-    resaltar: 'div.rounded-xl:has(h3:has-text("Anticipo a Proveedores"))'
+    resaltar: 'div.rounded-xl:has(h3:text-is("Gasto por averías"))'
+  - paso: 9
+    resaltar: 'div.rounded-xl:has(h3:text-is("Ingreso por averías"))'
+  - paso: 10
+    resaltar: 'div.rounded-xl:has(h3:text-is("Asientos en los PDF"))'
+  - paso: 11
+    resaltar: 'div.rounded-xl:has(h3:text-is("Retenciones por catálogo de impuestos"))'
+  - paso: 12
+    resaltar: 'div.rounded-xl:has(h3:text-is("Ajuste al peso"))'
+  - paso: 13
+    resaltar: 'div.rounded-xl:has(h3:text-is("Ingreso por ajuste al peso"))'
+  - paso: 14
+    resaltar: 'div.rounded-xl:has(h3:text-is("Gasto por ajuste al peso"))'
+  - paso: 15
+    resaltar: 'div.rounded-xl:has(h3:text-is("Créditos a empleados"))'
+  - paso: 16
+    resaltar: 'div.rounded-xl:has(h3:text-is("Comisiones de vendedores"))'
+  - paso: 17
+    resaltar: 'div.rounded-xl:has(h3:text-is("Anticipo a Proveedores"))'
+  - paso: 18
+    resaltar: 'div.rounded-xl:has(h3:text-is("Notas débito a Proveedores"))'
