@@ -70,5 +70,6 @@ tags:
 
 ## Relacionados
 
+- [¿Cómo manejo un plan separe?](plan-separe.md)
 - [¿Cómo registro un pago de un cliente?](registrar-ingreso.md)
 - [¿Cómo vendo en el POS?](../pos/vender-en-pos.md)

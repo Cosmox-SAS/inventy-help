@@ -1,0 +1,85 @@
+guia: finanzas/plan-separe.md
+# Abono de plan separe de LAURA GÓMEZ como anticipo y uso del saldo en el POS.
+# El paso 4 finaliza un anticipo de $200.000 a LAURA (autorizado el 2026-12-17)
+# para que los pasos 5 a 8 tengan saldo. No confirma el cobro en el POS.
+orden: 66
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/income
+      - esperar: 'text=Nuevo ingreso'
+    resaltar: 'main a:has-text("Nuevo ingreso"), main button:has-text("Nuevo ingreso") >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/income/create
+      - esperar: 'text=Información del ingreso'
+      - elegir: { 'text=Tipo de movimiento * >> xpath=.. >> button': 'Anticipo de cliente' }
+      - elegir: { 'button:has-text("Buscar cliente...")': 'LAURA' }
+      - elegir: { 'button:has-text("Buscar centro de costo...")': 'Principal' }
+      - llenar: { '#payment_date': '2026-12-17' }
+      - abrir: 'section:has(:is(h2,h3):has-text("Información del ingreso")) >> button:has-text("Caja")'
+      - pausa: 1000
+      - llenar: { '#total_cop': '200000' }
+      - pausa: 800
+    resaltar: 'section:has(:is(h2,h3):has-text("Información del ingreso"))'
+  - paso: 3
+    acciones:
+      - llenar: { '#observation': 'Plan separe: ACEITE 20W50 YAMALUBE CAJA, abono 1' }
+      - pausa: 500
+    resaltar: '#observation'
+  - paso: 4
+    guarda_datos: true
+    resaltar: 'button:has-text("Finalizar")'
+    despues:
+      - clic: 'button:has-text("Finalizar")'
+      - esperar: 'VENTANA'
+      - clic: 'VENTANA >> button:has-text("Finalizar")'
+      - pausa: 3000
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/receivables/customer-balances
+      - esperar: 'text=Saldos de clientes'
+      - llenar: { 'input[placeholder="Buscar cliente..."]': 'LAURA' }
+      - pausa: 2000
+      - abrir: 'main table a:has-text("LAURA GÓMEZ") >> nth=0'
+      - esperar: '[data-testid="customer-balance-advances"]'
+      - pausa: 800
+    resaltar: '[data-testid="customer-balance-advances"]'
+  - paso: 6
+    acciones:
+      - ir: /{tenant}/pos
+      - esperar: '[data-testid="pos-catalog"]'
+      - escribir: { 'input[placeholder^="Buscar producto"]': 'aceite' }
+      - pausa: 1200
+      - abrir: '[data-testid="pos-catalog"] >> text=ACEITE 20W50 YAMALUBE 4T 1LT · CAJA'
+      - pausa: 800
+      - abrir: 'text=Consumidor Final'
+      - esperar: 'VENTANA'
+      - abrir: 'VENTANA >> button:has-text("LAURA GÓMEZ") >> nth=0'
+      - pausa: 1000
+      - abrir: 'aside [data-testid="pos-submit-order"]'
+      - esperar: '[data-testid="pos-modal-payment"]'
+      - abrir: 'VENTANA >> button:has-text("Anticipo de clie")'
+      - pausa: 1200
+    resaltar: 'VENTANA >> button:has-text("Anticipo de clie")'
+    recortar: 'VENTANA'
+  - paso: 7
+    acciones:
+      - abrir: 'VENTANA >> button:has-text("Agregar Anticipo de cliente")'
+      - esperar: 'text=Distribuir anticipo'
+      - abrir: 'VENTANA >> [title="Usar este saldo"] >> nth=0'
+      - abrir: 'VENTANA >> [title="Usar este saldo"] >> nth=1'
+      - abrir: 'VENTANA >> [title="Usar este saldo"] >> nth=2'
+      - pausa: 800
+    resaltar: 'VENTANA >> button:has-text("Confirmar distribución")'
+    recortar: 'VENTANA'
+  - paso: 8
+    acciones:
+      - abrir: 'VENTANA >> button:has-text("Confirmar distribución")'
+      - pausa: 1200
+      - abrir: 'VENTANA >> button:has-text("Efectivo")'
+      - pausa: 600
+      - abrir: 'VENTANA >> button:has-text("Exacto")'
+      - pausa: 800
+    resaltar: 'VENTANA >> button:has-text("Confirmar cobro")'
+    recortar: 'VENTANA'

@@ -18,6 +18,7 @@ Todo lo relacionado con el dinero está en el menú **Tesorería**.
 - [¿Cómo registro un pago a un proveedor?](registrar-egreso.md) (Egresos)
 - [¿Cómo aplico un descuento por pronto pago de un proveedor?](descuento-pronto-pago-proveedores.md)
 - [¿Qué es un anticipo y cómo se maneja?](anticipos.md)
+- [¿Cómo manejo un plan separe?](plan-separe.md)
 - [¿Cómo hago una compensación de cuentas?](compensacion-cuentas.md)
 - [¿Cómo creo un concepto de ajuste de pagos?](conceptos-ajuste-pagos.md) (Cartera)
 - [¿Cómo abro la caja?](../pos/abrir-caja.md) y [¿Cómo cierro la caja?](../pos/cierre-de-caja.md)
