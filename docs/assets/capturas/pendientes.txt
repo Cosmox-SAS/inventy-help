@@ -39,10 +39,6 @@ assets/capturas/contabilidad/cierres-contables/paso-1.png
 assets/capturas/contabilidad/cierres-contables/paso-2.png
 assets/capturas/contabilidad/cierres-contables/paso-3.png
 assets/capturas/contabilidad/cierres-contables/paso-4.png
-assets/capturas/contabilidad/como-funciona/paso-asientos-contables.png
-assets/capturas/contabilidad/como-funciona/paso-medio-de-pago.png
-assets/capturas/contabilidad/como-funciona/paso-plan-de-cuentas.png
-assets/capturas/contabilidad/como-funciona/paso-ver-asientos.png
 assets/capturas/crm/configurar-embudos/paso-1.png
 assets/capturas/crm/configurar-embudos/paso-2.png
 assets/capturas/crm/configurar-embudos/paso-3.png

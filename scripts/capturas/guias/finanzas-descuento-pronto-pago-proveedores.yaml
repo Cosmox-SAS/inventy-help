@@ -1,0 +1,70 @@
+guia: finanzas/descuento-pronto-pago-proveedores.md
+# No guarda datos: abre el concepto y el proveedor y llena los campos sin hacer
+# clic en Guardar ni en Actualizar proveedor, y no finaliza el egreso. Los pasos 6
+# a 8 necesitan correr antes finanzas/_prep-pronto-pago (concepto con 2 % y
+# proveedor con el descuento habilitado).
+orden: 63
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/receivables/adjustment-concepts
+      - esperar: 'text=Conceptos de ajuste'
+    resaltar: 'main tbody tr:has-text("Descuento pronto pago proveedores")'
+  - paso: 2
+    acciones:
+      - clic: 'main tbody tr:has-text("Descuento pronto pago proveedores") >> button[aria-label="Acciones"]'
+      - pausa: 500
+      - clic: ':is([role="menu"] button, [role="menu"] a, [role="menuitem"]):has-text("Editar")'
+      - esperar: 'VENTANA'
+      - llenar: { 'VENTANA >> input[placeholder="Sin límite"] >> nth=1': '2' }
+      - pausa: 500
+    resaltar: 'VENTANA'
+  - paso: 3
+    acciones:
+      - ir: /{tenant}/suppliers
+      - esperar: 'input[placeholder="Nombre, NIT, empresa..."]'
+      - llenar: { 'input[placeholder="Nombre, NIT, empresa..."]': 'DISTRIBUIDORA CAFÉ' }
+      - pausa: 2000
+    resaltar: 'main tbody tr >> nth=0'
+  - paso: 4
+    acciones:
+      - clic: 'main tbody tr >> nth=0 >> button[aria-label="Acciones"]'
+      - pausa: 500
+      - clic: ':is([role="menu"] button, [role="menu"] a, [role="menuitem"]):has-text("Editar")'
+      - esperar: 'text=Habilitar descuentos por pronto'
+      - clic: 'input[type="checkbox"][name="payment_discount_enabled"]'
+      - pausa: 500
+    resaltar: 'label:has-text("Habilitar descuentos por pronto")'
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/expenses/create
+      - esperar: 'text=Información del egreso'
+      - elegir: { 'button:has-text("Seleccionar tipo...")': 'Pago a proveedor' }
+      - elegir: { 'button:has-text("Buscar proveedor...")': 'DISTRIBUIDORA' }
+      - pausa: 1500
+    resaltar: 'text=Tipo de movimiento * >> xpath=ancestor::div[contains(@class,"grid")][1]'
+  - paso: 6
+    acciones:
+      - llenar: { '#total_cop': '1146600' }
+      - pausa: 800
+    resaltar: 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010") >> button[title^="Agregar ajustes"]'
+  - paso: 7
+    # «Aplicar» solo cierra la ventana y pasa el ajuste al formulario; no guarda
+    # nada en el servidor, pero el robot lo bloquea por su nombre.
+    guarda_datos: true
+    acciones:
+      - clic: 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010") >> button[title^="Agregar ajustes"]'
+      - esperar: 'VENTANA'
+      - clic: 'VENTANA >> button:has-text("Agregar ajuste")'
+      - elegir: { 'VENTANA >> button:has-text("Selecciona un concepto")': 'Descuento pronto pago proveedores' }
+      - llenar: { 'VENTANA >> input[placeholder="0"] >> nth=-1': '23400' }
+      - pausa: 800
+    resaltar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button:has-text("Aplicar")'
+      - pausa: 800
+  - paso: 8
+    acciones:
+      - llenar: { 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010") >> input >> nth=0': '1146600' }
+      - pausa: 1000
+    resaltar: 'section:has(:is(h2,h3):has-text("Distribución del egreso")) >> tbody tr:has-text("FAC-2026-0010")'

@@ -29,11 +29,16 @@ pasos:
     recortar: 'VENTANA'
     detener_si_falla: false
   - paso: medio-de-pago
+    # No guarda: abre el formulario de un medio de pago nuevo de tipo Transferencia.
     acciones:
       - ir: /{tenant}/payment-methods
-      - abrir: 'button:has-text("Nuevo"), a:has-text("Nuevo")'
-      - esperar: 'text=Cuentas bancarias por sede'
-    resaltar: 'VENTANA >> text=Cuentas bancarias por sede >> xpath=..'
+      - esperar: 'text=Administra los medios de pago disponibles'
+      - abrir: 'main button:has-text("Nuevo medio de pago")'
+      - esperar: 'text=Nuevo medio de pago >> nth=-1'
+      - llenar: { '#payment_method_name': 'Nequi' }
+      - elegir: { 'VENTANA >> text=Seleccionar tipo...': 'Transferencia' }
+      - pausa: 800
+    resaltar: 'VENTANA >> text=Cuentas bancarias por sede >> xpath=ancestor::div[2]'
     recortar: 'VENTANA'
     detener_si_falla: false
   - paso: configuracion-contable
@@ -43,23 +48,38 @@ pasos:
     resaltar: 'main'
     detener_si_falla: false
   - paso: ver-asientos
-    manual: detalle o formulario de una factura de venta con la ventana Ver asientos abierta
+    # No guarda: arma una factura sin validarla y abre la vista previa de asientos.
+    acciones:
+      - ir: /{tenant}/sale-invoices/create
+      - esperar: 'text=Información General'
+      - elegir: { 'button:has-text("Buscar cliente...")': 'LAURA' }
+      - elegir: { 'section:has(:is(h2,h3):has-text("Ítems de la Factura")) >> button:has-text("Buscar producto...")': 'CAFÉ' }
+      - pausa: 1000
+      - abrir: 'main button:has-text("Ver asientos")'
+      - esperar: 'VENTANA'
+      - pausa: 1000
+    resaltar: 'VENTANA'
+    detener_si_falla: false
   - paso: asientos-contables
     acciones:
       - ir: /{tenant}/accounting/entries
       - esperar: 'table'
+      # Filtra dos compras de empresas de prueba: la lista completa muestra
+      # terceros con nombres de personas y cédulas que parecen reales.
+      - llenar: { 'input[placeholder="Buscar por número o descripción..."]': 'FAC-2026-003' }
+      - pausa: 2000
     resaltar: 'table'
     detener_si_falla: false
   - paso: estado-resultados
     acciones:
-      - ir: /{tenant}/accounting/reports/income-statement
+      - ir: /{tenant}/accounting/reports/income-statement?date_from=2026-01-01&date_to=2026-12-31
       - esperar: 'main'
       - pausa: 1500
     resaltar: 'main'
     detener_si_falla: false
   - paso: balance-prueba
     acciones:
-      - ir: /{tenant}/accounting/reports/trial-balance
+      - ir: /{tenant}/accounting/reports/trial-balance?date_from=2026-01-01&date_to=2026-12-31
       - esperar: 'main'
       - pausa: 1500
     resaltar: 'main'

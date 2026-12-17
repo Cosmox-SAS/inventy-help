@@ -16,6 +16,7 @@ Todo lo relacionado con el dinero está en el menú **Tesorería**.
 - [¿Cómo veo cuánto me deben mis clientes?](cartera-clientes.md) (Cartera)
 - [¿Cómo registro un pago de un cliente?](registrar-ingreso.md) (Ingresos)
 - [¿Cómo registro un pago a un proveedor?](registrar-egreso.md) (Egresos)
+- [¿Cómo aplico un descuento por pronto pago de un proveedor?](descuento-pronto-pago-proveedores.md)
 - [¿Qué es un anticipo y cómo se maneja?](anticipos.md)
 - [¿Cómo hago una compensación de cuentas?](compensacion-cuentas.md)
 - [¿Cómo creo un concepto de ajuste de pagos?](conceptos-ajuste-pagos.md) (Cartera)

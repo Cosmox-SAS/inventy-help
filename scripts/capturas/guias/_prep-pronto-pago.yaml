@@ -1,0 +1,35 @@
+guia: finanzas/_prep-pronto-pago.md
+# Prepara la demo para la guía del descuento por pronto pago a proveedores:
+# pone el máximo de 2 % en el concepto y habilita el descuento en el proveedor
+# de prueba. Correr una sola vez:
+#   CAPTURAS_PERMITIR_GUARDAR=1 npm run capturas -- finanzas/_prep-pronto-pago
+orden: 999
+pasos:
+  - paso: 1
+    guarda_datos: true
+    acciones:
+      - ir: /{tenant}/receivables/adjustment-concepts
+      - esperar: 'text=Conceptos de ajuste'
+      - clic: 'main tbody tr:has-text("Descuento pronto pago proveedores") >> button[aria-label="Acciones"]'
+      - pausa: 500
+      - clic: ':is([role="menu"] button, [role="menu"] a, [role="menuitem"]):has-text("Editar")'
+      - esperar: 'VENTANA'
+      - llenar: { 'VENTANA >> input[placeholder="Sin límite"] >> nth=1': '2' }
+      - clic: 'VENTANA >> button:has-text("Guardar")'
+      - pausa: 2500
+    resaltar: 'main tbody tr:has-text("Descuento pronto pago proveedores")'
+  - paso: 2
+    guarda_datos: true
+    acciones:
+      - ir: /{tenant}/suppliers
+      - esperar: 'input[placeholder="Nombre, NIT, empresa..."]'
+      - llenar: { 'input[placeholder="Nombre, NIT, empresa..."]': 'DISTRIBUIDORA CAFÉ' }
+      - pausa: 2000
+      - clic: 'main tbody tr >> nth=0 >> button[aria-label="Acciones"]'
+      - pausa: 500
+      - clic: ':is([role="menu"] button, [role="menu"] a, [role="menuitem"]):has-text("Editar")'
+      - esperar: 'input[type="checkbox"][name="payment_discount_enabled"]'
+      - clic: 'input[type="checkbox"][name="payment_discount_enabled"]:not(:checked)'
+      - clic: 'button:has-text("Actualizar proveedor")'
+      - pausa: 3000
+    resaltar: 'main'
