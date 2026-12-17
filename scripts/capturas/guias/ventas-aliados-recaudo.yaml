@@ -1,5 +1,6 @@
 guia: ventas/aliados-recaudo.md
-# No guarda nada: el formulario se fotografía lleno, nunca se hace clic en Crear.
+# No guarda nada: los formularios se fotografían llenos, nunca se hace clic en Crear,
+# y en el POS no se confirma el cobro.
 # Requiere activo Aliados de recaudo en Configuración › Módulos › Ventas.
 orden: 36
 pasos:
@@ -27,6 +28,9 @@ pasos:
     resaltar: 'VENTANA >> text=Comisión y retenciones del datáfono >> xpath=ancestor::div[2]'
     recortar: 'VENTANA'
   - paso: 5
+    acciones:
+      - elegir: { 'VENTANA >> button:has-text("Buscar proveedor...")': 'DISTRIBUIDORA' }
+      - pausa: 500
     resaltar: 'VENTANA >> text=Proveedor >> xpath=ancestor::div[1]'
     recortar: 'VENTANA'
   - paso: 6
@@ -34,3 +38,36 @@ pasos:
     recortar: 'VENTANA'
     despues:
       - tecla: Escape
+  - paso: 7
+    acciones:
+      - ir: /{tenant}/payment-methods
+      - esperar: 'text=Administra los medios de pago disponibles'
+    resaltar: 'main button:has-text("Nuevo medio de pago")'
+  - paso: 8
+    acciones:
+      - abrir: 'main button:has-text("Nuevo medio de pago")'
+      - esperar: 'text=Nuevo medio de pago >> nth=-1'
+      - llenar: { '#payment_method_name': 'Interrapidísimo' }
+      - elegir: { 'VENTANA >> text=Seleccionar tipo...': 'Aliado de recaudo' }
+      - elegir: { 'VENTANA >> text=Seleccionar aliado...': 'Interrapidísimo' }
+      - pausa: 500
+    resaltar: 'VENTANA >> #payment_method_ally >> xpath=ancestor::div[@data-error-key="payment_ally_id"]'
+    recortar: 'VENTANA'
+  - paso: 9
+    resaltar: 'VENTANA >> button:has-text("Crear")'
+    recortar: 'VENTANA'
+    despues:
+      - tecla: Escape
+  - paso: 10
+    acciones:
+      - ir: /{tenant}/pos
+      - esperar: '[data-testid="pos-catalog"]'
+      - escribir: { 'input[placeholder^="Buscar producto"]': 'aceite' }
+      - pausa: 1200
+      - abrir: '[data-testid="pos-catalog"] >> text=ACEITE 20W50 YAMALUBE 4T 1LT >> nth=0'
+      - pausa: 800
+      - abrir: 'aside [data-testid="pos-submit-order"]'
+      - esperar: '[data-testid="pos-modal-payment"]'
+      - pausa: 800
+    resaltar: 'VENTANA >> button:has-text("Addi")'
+    recortar: 'VENTANA'

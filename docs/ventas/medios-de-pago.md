@@ -35,7 +35,7 @@ tags:
 
 ![Paso 1: lista de medios de pago y botón Nuevo medio de pago](../assets/capturas/ventas/medios-de-pago/paso-1.webp)
 
-**Paso 2.** Escribe el **Nombre** (ej. *Nequi*) y elige el **Tipo**: **Transferencia**, **Tarjeta de crédito** o **Tarjeta débito**. Deja marcado **Activo**.
+**Paso 2.** Escribe el **Nombre** (ej. *Nequi*) y elige el **Tipo**: **Transferencia**, **Tarjeta de crédito** o **Tarjeta débito**. Deja marcado **Activo**. Para Addi, Sistecrédito o una transportadora, el tipo es **Aliado de recaudo**: ver [¿Cómo configuro un aliado de recaudo y lo uso como medio de pago?](aliados-recaudo.md).
 
 ![Paso 2: Nombre, Tipo y Activo](../assets/capturas/ventas/medios-de-pago/paso-2.webp)
 
@@ -79,7 +79,7 @@ Al elegirlo verás el **Cupo disponible** del cliente. Si el saldo a crédito lo
 
 ## Relacionados
 
-- [¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?](aliados-recaudo.md)
+- [¿Cómo configuro un aliado de recaudo y lo uso como medio de pago?](aliados-recaudo.md)
 - [¿Para qué sirve el rol de cliente y cuál elijo?](rol-de-cliente.md)
 - [¿Cómo vendo en el POS?](../pos/vender-en-pos.md)
 - [¿Qué es un anticipo y cómo se maneja en Inventy?](../finanzas/anticipos.md)
