@@ -109,7 +109,7 @@ tags:
 ✅ **Listo:** cada cambio queda guardado al momento (verás *Configuración actualizada.*). Ya puedes registrar compras, anticipos, devoluciones y averías con contabilidad.
 
 !!! info "Ajuste al peso: dos cosas distintas"
-    El **Ajuste al peso** de esta pantalla redondea el **total del documento**. Las diferencias pequeñas al **cobrar o pagar** una factura se manejan con los conceptos **Ajuste al peso (descuento)** y **Ajuste al peso (cargo)** de <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span>.
+    El **Ajuste al peso** de esta pantalla redondea el **total del documento**. Las diferencias pequeñas al **cobrar o pagar** una factura se manejan con los conceptos **Ajuste al peso (descuento)** y **Ajuste al peso (cargo)** de <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span>. Ver [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md).
 
 ## Si algo falla
 
@@ -127,3 +127,4 @@ tags:
 - [¿Cómo funciona la contabilidad en Inventy?](como-funciona.md)
 - [¿Cómo parametrizo la contabilidad de una empresa nueva?](parametrizar-empresa-nueva.md)
 - [¿Cómo registro una factura de compra?](../compras/registrar-factura-compra.md)
+- [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md)

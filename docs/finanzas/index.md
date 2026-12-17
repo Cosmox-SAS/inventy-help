@@ -19,6 +19,7 @@ Todo lo relacionado con el dinero está en el menú **Tesorería**.
 - [¿Cómo aplico un descuento por pronto pago de un proveedor?](descuento-pronto-pago-proveedores.md)
 - [¿Qué es un anticipo y cómo se maneja?](anticipos.md)
 - [¿Cómo hago una compensación de cuentas?](compensacion-cuentas.md)
+- [¿Cómo creo un concepto de ajuste de pagos?](conceptos-ajuste-pagos.md) (Cartera)
 - [¿Cómo abro la caja?](../pos/abrir-caja.md) y [¿Cómo cierro la caja?](../pos/cierre-de-caja.md)
 
 ## ¿Qué hay en Tesorería?
@@ -33,6 +34,7 @@ Todo lo relacionado con el dinero está en el menú **Tesorería**.
 | Caja | **Cajas**, **Sesiones**, **Movimientos de caja**, **Reporte de caja** | Crear cajas y consultar aperturas, cierres y movimientos. |
 | Bancos | **Cuentas bancarias**, **Movimientos bancarios** | Tus cuentas y sus movimientos. |
 | Cartera | **Saldos de clientes**, **Saldos de proveedores** | Cuánto te deben y cuánto debes. Ver [guía de clientes](cartera-clientes.md). |
+| | **Conceptos de ajuste de pagos** | Descuentos y cargos (pronto pago, ajuste al peso) al registrar ingresos y egresos. Ver [guía](conceptos-ajuste-pagos.md). |
 
 ## Próximamente
 

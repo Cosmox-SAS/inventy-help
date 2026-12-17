@@ -1,0 +1,24 @@
+guia: compras/remisiones-de-compra.md
+# Requiere "Habilitar remisiones de compra" activo en Configuración › Módulos › Compras.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Remisiones de compra
+      - esperar: 'h1:has-text("Remisiones de compra")'
+    resaltar: '[data-testid="new-purchase-delivery-note-button"]'
+  - paso: 2
+    acciones:
+      - abrir: '[data-testid="new-purchase-delivery-note-button"]'
+      - esperar: 'text=Datos de la remisión'
+    resaltar: 'text=Datos de la remisión >> xpath=ancestor::section[1]'
+  - paso: 3
+    acciones:
+      - llenar: { '#supplier_delivery_note_number': 'RM-1024' }
+    resaltar: '#supplier_delivery_note_number'
+  - paso: 4
+    resaltar: 'text=Productos recibidos >> xpath=ancestor::section[1]'
+  - paso: 5
+    resaltar: 'text=Flete >> xpath=ancestor::section[1]'
+    detener_si_falla: false
+  - paso: 6
+    resaltar: 'button:has-text("Registrar remisión")'

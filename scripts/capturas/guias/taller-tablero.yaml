@@ -1,0 +1,19 @@
+guia: taller/tablero.md
+# Requiere el módulo Taller activo en la empresa demo. No guarda la capacidad.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/dashboard
+      - esperar: 'text=Tablero del taller'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'text=Todas las sedes >> xpath=ancestor::div[contains(@class,"flex-wrap")][1]'
+  - paso: 3
+    acciones:
+      - clic: 'button:has-text("Capacidad instalada")'
+      - esperar: 'VENTANA'
+    resaltar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button:has-text("Cancelar")'
+  - paso: 4
+    resaltar: 'text=Órdenes abiertas >> nth=0 >> xpath=ancestor::div[contains(@class,"grid")][1]'

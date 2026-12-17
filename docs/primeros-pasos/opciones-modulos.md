@@ -38,6 +38,8 @@ tags:
 | **Precios de venta sin impuestos incluidos** | El precio del producto se toma sin impuestos. | — |
 | **Mostrar el PDF de la factura en el POS** | Abre el PDF en vez de imprimir tirilla. | — |
 | **Habilitar remisiones de venta** | Entregar mercancía con remisión y facturar después. | — |
+| **Habilitar cotizaciones de venta** | Muestra el menú Cotizaciones. Ver [cotizaciones](../ventas/cotizaciones.md). | — |
+| **Aliados de recaudo** | Ventas cobradas por Addi, Sistecrédito o contra entrega. Ver [aliados de recaudo](../ventas/aliados-recaudo.md). | — |
 | **Exigir vendedor en el POS** | Obliga a elegir vendedor al cobrar. | — |
 | **Descuento manual por producto** | Descuento de 0 % a 99 % por producto en el POS. | — |
 | **Orden de pedido** | Registrar número y fecha de la orden del cliente. | — |
@@ -93,7 +95,7 @@ tags:
 | **Cuenta contable del GMF (4x1000)** | Cuenta del gasto GMF. | Módulo de Contabilidad |
 
 !!! info "¿Y el descuento por pronto pago a clientes/proveedores?"
-    Ya no está en <span class="ruta">Configuración › Módulos</span>. Edita los conceptos del sistema **Descuento pronto pago clientes** y **Descuento pronto pago proveedores** en <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> para cambiar su cuenta contable y su tope.
+    Ya no está en <span class="ruta">Configuración › Módulos</span>. Edita los conceptos del sistema **Descuento pronto pago clientes** y **Descuento pronto pago proveedores** en <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> para cambiar su cuenta contable y su tope. Ver [¿Cómo creo un concepto de ajuste de pagos?](../finanzas/conceptos-ajuste-pagos.md).
 
 ## Tienda web
 

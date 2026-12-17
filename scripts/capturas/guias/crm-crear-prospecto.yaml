@@ -1,0 +1,29 @@
+guia: crm/crear-prospecto.md
+# Requiere el módulo CRM activo en la empresa demo.
+orden: 91
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/crm/leads
+      - esperar: 'main'
+    resaltar: 'main a[href$="/crm/leads/create"] >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/crm/leads/create
+      - esperar: '#name'
+      - llenar: { '#name': 'Marta Gómez' }
+      - llenar: { '#company_name': 'Ferretería La Esquina' }
+    resaltar: 'section:has(:is(h2,h3):has-text("Prospecto"))'
+  - paso: 3
+    acciones:
+      - llenar: { '#email': 'compras@ferreterialaesquina.example' }
+      - llenar: { '#mobile': '3001234567' }
+    resaltar: 'section:has(:is(h2,h3):has-text("Contacto"))'
+  - paso: 4
+    resaltar: 'section:has(:is(h2,h3):has-text("Seguimiento"))'
+  - paso: 5
+    guarda_datos: true
+    resaltar: 'button[type="submit"]:has-text("Crear prospecto")'
+    despues:
+      - clic: 'button[type="submit"]:has-text("Crear prospecto")'
+      - esperar: 'text=Prospecto creado exitosamente.'

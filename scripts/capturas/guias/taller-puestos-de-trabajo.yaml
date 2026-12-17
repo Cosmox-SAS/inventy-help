@@ -1,0 +1,24 @@
+guia: taller/puestos-de-trabajo.md
+# Requiere el módulo Taller activo en la empresa demo.
+#   CAPTURAS_PERMITIR_GUARDAR=1 npm run capturas -- taller/puestos-de-trabajo
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/bays
+      - esperar: 'h1:has-text("Puestos de trabajo")'
+    resaltar: 'h1:has-text("Puestos de trabajo")'
+  - paso: 2
+    resaltar: 'button:has-text("Nuevo puesto")'
+  - paso: 3
+    acciones:
+      - abrir: 'button:has-text("Nuevo puesto")'
+      - esperar: 'VENTANA >> text=Nuevo puesto de trabajo'
+      - llenar: { '#bay_name': 'Elevador {sufijo}' }
+    resaltar: 'VENTANA >> #bay_name'
+    recortar: 'VENTANA'
+  - paso: 4
+    guarda_datos: true
+    acciones:
+      - clic: 'VENTANA >> button:has-text("Crear puesto")'
+      - esperar: 'tbody >> text=Elevador {sufijo}'
+    resaltar: 'tbody tr:has-text("Elevador {sufijo}")'

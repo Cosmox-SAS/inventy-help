@@ -1,0 +1,35 @@
+guia: primeros-pasos/monedas.md
+# Solo fotos: NO crea la moneda ni registra la TRM.
+# Pasos 4 y 5 usan la primera moneda que no es la predeterminada (ej. USD).
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/settings/currencies
+      - esperar: 'main button:has-text("Nueva moneda")'
+    resaltar: 'main button:has-text("Nueva moneda")'
+  - paso: 2
+    acciones:
+      - abrir: 'main button:has-text("Nueva moneda")'
+      - esperar: 'VENTANA'
+      - llenar: { '#currency_code': 'EUR', '#currency_symbol': '€', '#currency_name': 'Euro' }
+      - pausa: 500
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+  - paso: 3
+    resaltar: 'VENTANA >> button[type="submit"]'
+    recortar: 'VENTANA'
+  - paso: 4
+    acciones:
+      - ir: /{tenant}/settings/currencies
+      - esperar: 'main table'
+      - abrir: 'tbody tr:not(:has-text("Predeterminada")) >> nth=0 >> td >> nth=-1 >> button'
+      - pausa: 500
+    resaltar: 'text=Ver histórico de TRM'
+  - paso: 5
+    acciones:
+      - abrir: 'text=Ver histórico de TRM'
+      - esperar: 'VENTANA'
+      - llenar: { '#exchange_rate_value': '4150,25' }
+      - pausa: 500
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'

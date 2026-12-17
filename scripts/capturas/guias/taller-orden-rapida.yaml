@@ -1,0 +1,16 @@
+guia: taller/orden-rapida.md
+# Requiere el módulo Taller activo en la empresa demo, con un cliente que tenga vehículo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/workshop/orders/quick/create
+      - esperar: 'text=Registre un servicio realizado mientras el cliente espera'
+    resaltar: 'h1:has-text("Orden rápida")'
+  - paso: 2
+    resaltar: 'text=Cliente y vehículo'
+  - paso: 3
+    resaltar: '#received_at'
+  - paso: 4
+    resaltar: 'text=Servicios y repuestos'
+  - paso: 5
+    resaltar: 'button:has-text("Guardar y facturar")'

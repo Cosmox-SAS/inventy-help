@@ -1,0 +1,14 @@
+guia: ventas/ventas-por-vendedor.md
+orden: 42
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/sales/report/sellers
+      - esperar: 'main'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'main label:has-text("Periodo") >> xpath=../..'
+  - paso: 3
+    resaltar: 'main table'
+  - paso: 4
+    resaltar: 'main a:has-text("Exportar Excel")'

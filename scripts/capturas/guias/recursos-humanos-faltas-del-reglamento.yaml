@@ -1,0 +1,22 @@
+guia: recursos-humanos/faltas-del-reglamento.md
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Faltas del reglamento
+      - esperar: 'h1:has-text("Faltas del reglamento")'
+    resaltar: 'button:has-text("Nueva falta")'
+  - paso: 2
+    acciones:
+      - abrir: 'button:has-text("Nueva falta")'
+      - esperar: 'VENTANA >> #name'
+      - llenar: { '#name': 'Retardo en la hora de entrada sin excusa' }
+    resaltar: 'VENTANA >> #name'
+    recortar: 'VENTANA'
+  - paso: 3
+    acciones:
+      - llenar: { '#regulation_reference': 'Art. 50 RIT' }
+    resaltar: 'VENTANA >> #regulation_reference'
+    recortar: 'VENTANA'
+  - paso: 4
+    resaltar: 'VENTANA >> button:has-text("Crear falta")'
+    recortar: 'VENTANA'

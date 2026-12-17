@@ -1,0 +1,24 @@
+guia: productos-inventario/baja-rotacion.md
+# Solo consulta: no guarda nada.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/inventory/reports/low-turnover
+      - esperar: 'text=Productos de baja rotación'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'main label:has-text("Periodo") >> xpath=ancestor::div[2]'
+  - paso: 3
+    acciones:
+      - abrir: 'main button:has-text("Filtros")'
+      - esperar: 'VENTANA'
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+    despues:
+      - tecla: Escape
+  - paso: 4
+    acciones:
+      - pausa: 500
+    resaltar: 'main'
+  - paso: 5
+    resaltar: 'main a:has-text("Exportar Excel")'

@@ -34,7 +34,7 @@ A la izquierda está el **menú lateral**. Cada ícono abre un grupo de opciones
 | **Contabilidad** | Plan de Cuentas, Asientos Contables e informes contables. |
 | **Nómina** | Empleados, Cargos, Novedades, Períodos, Pagos y Nómina Electrónica. |
 | **Fiscal** | Documentos electrónicos, Resoluciones e Impuestos. |
-| **Configuración** | Módulos, Contactos, Empresa, Suscripción, Sedes, Centros de Costo, Usuarios y Roles y Permisos. |
+| **Configuración** | Módulos, Contactos, Empresa, Suscripción, Sedes, Centros de Costo, Usuarios, Roles y Permisos y Registro de actividad. |
 
 !!! info "¿No ves alguno de estos menús?"
     Es normal. Solo aparecen los módulos que tiene tu plan, que el administrador activó y para los que tu rol tiene permiso. Ver [¿Por qué no veo un menú?](../soluciones-rapidas/usuarios.md#no-veo-un-menu-o-una-opcion).
@@ -56,7 +56,9 @@ En el manual verás rutas como <span class="ruta">Ventas › Ajustes › Tipos d
 
 ## Búsqueda rápida en el menú
 
-¿No sabes dónde está una opción? Presiona <kbd>Ctrl</kbd> + <kbd>K</kbd> (en Mac, <kbd>⌘</kbd> + <kbd>K</kbd>). Se abre el campo **Buscar en el menú, clientes, proveedores o empleados…**: escribe parte del nombre (por ejemplo, *tipos de clientes*, *cierre* o *kardex*, o el nombre de un cliente, proveedor o empleado) y presiona <kbd>Enter</kbd>.
+¿No sabes dónde está una opción? Presiona <kbd>Ctrl</kbd> + <kbd>K</kbd> (en Mac, <kbd>⌘</kbd> + <kbd>K</kbd>). Se abre el campo **Buscar en el menú, clientes, proveedores o empleados…**: escribe parte del nombre (por ejemplo, *tipos de clientes*, *cierre* o *kardex*) y presiona <kbd>Enter</kbd>.
+
+También puedes buscar un cliente, proveedor o empleado por su nombre o documento: aparece debajo de las opciones del menú, en el grupo **Contactos**. Haz clic en él para abrir su ficha.
 
 ![Buscador del menú con Ctrl + K](../assets/capturas/primeros-pasos/pantalla-principal/paso-2.webp)
 

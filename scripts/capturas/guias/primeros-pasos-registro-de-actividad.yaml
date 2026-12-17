@@ -1,0 +1,22 @@
+guia: primeros-pasos/registro-de-actividad.md
+# Solo fotos (no guarda nada): historial de acciones de la empresa demo.
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/activity-log
+      - esperar: '[data-testid="activity-log-search"]'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: '[data-testid="activity-log-search"] >> xpath=following-sibling::*[1]'
+  - paso: 3
+    acciones:
+      - abrir: 'main button:has-text("Filtros")'
+      - esperar: 'VENTANA'
+    resaltar: 'VENTANA'
+    recortar: 'VENTANA'
+    despues:
+      - clic: 'VENTANA >> button:text-is("Cancelar")'
+  - paso: 4
+    resaltar: '[data-testid="activity-log-search"]'
+  - paso: 5
+    resaltar: 'main table'

@@ -1,0 +1,27 @@
+guia: administracion/solicitudes-autorizacion.md
+# Solo consulta. Necesita una solicitud pendiente en la empresa demo.
+# NUNCA confirma Aprobar/Rechazar: cierra la ventana con "Volver".
+orden: 93
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/authorizations
+      - esperar: 'text=Autorizaciones'
+    resaltar: 'main'
+  - paso: 2
+    resaltar: 'main tbody tr:has-text("Le corresponde") >> nth=0'
+  - paso: 3
+    acciones:
+      - abrir: 'main tbody tr:has-text("Le corresponde") >> nth=0'
+      - esperar: 'text=Solicitada por'
+    resaltar: 'section:has(:is(h2,h3):has-text("Solicitud"))'
+  - paso: 4
+    resaltar: '[data-testid="approve-authorization-request"], [data-testid="reject-authorization-request"] >> nth=0'
+  - paso: 5
+    acciones:
+      - abrir: '[data-testid="reject-authorization-request"]'
+      - esperar: 'text=Rechazar solicitud'
+      - pausa: 500
+    resaltar: '[role="dialog"]'
+    despues:
+      - clic: '[role="dialog"] button:has-text("Volver")'

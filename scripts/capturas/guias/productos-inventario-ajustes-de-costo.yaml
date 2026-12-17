@@ -1,0 +1,30 @@
+guia: productos-inventario/ajustes-de-costo.md
+# Solo fotos: NO confirma el ajuste (cambiaría el costo del producto demo).
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/inventory/cost-adjustments
+      - esperar: 'text=Nuevo ajuste de costo'
+    resaltar: 'main a:has-text("Nuevo ajuste de costo"), main button:has-text("Nuevo ajuste de costo") >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/inventory/cost-adjustments/create
+      - esperar: 'text=Datos del ajuste de costo'
+      - llenar: { '#notes': 'Costo de compra mal digitado' }
+    resaltar: 'section:has(:is(h2,h3):has-text("Datos del ajuste de costo"))'
+  - paso: 3
+    acciones:
+      - elegir: { '#cost_adjustment_item': 'CAFÉ' }
+      - pausa: 1500
+    resaltar: 'section:has(:is(h2,h3):has-text("Productos a corregir"))'
+  - paso: 4
+    acciones:
+      - llenar: { 'input[aria-label^="Costo promedio nuevo de"] >> nth=0': '11500' }
+      - pausa: 600
+    resaltar: 'section:has(:is(h2,h3):has-text("Productos a corregir")) >> table'
+  - paso: 5
+    acciones:
+      - abrir: 'button:has-text("Confirmar ajuste de costo")'
+      - esperar: 'VENTANA'
+      - pausa: 500
+    resaltar: 'VENTANA'

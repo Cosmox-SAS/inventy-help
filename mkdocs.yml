@@ -106,24 +106,37 @@ nav:
       - Todas las opciones de Módulos: primeros-pasos/opciones-modulos.md
       - ¿Cómo agrego usuarios a mi empresa?: primeros-pasos/crear-usuarios.md
       - ¿Cómo funcionan los roles y permisos?: primeros-pasos/roles-y-permisos.md
+      - ¿Cómo veo qué hizo cada usuario en Inventy?: primeros-pasos/registro-de-actividad.md
       - ¿Qué es un centro de costo y cómo lo uso?: primeros-pasos/centros-de-costo.md
+      - ¿Cómo creo una moneda y registro su TRM?: primeros-pasos/monedas.md
       - Recomendaciones para comenzar: primeros-pasos/recomendaciones.md
   - Productos e inventario:
       - productos-inventario/index.md
       - ¿Cómo creo un producto?: productos-inventario/crear-producto.md
       - ¿Cuánto inventario tengo?: productos-inventario/consultar-existencias.md
+      - ¿Cómo veo cuánto inventario tenía en una fecha pasada?: productos-inventario/inventario-a-una-fecha.md
+      - ¿Cómo veo los productos que no se venden?: productos-inventario/baja-rotacion.md
       - ¿Cómo hago un ajuste de inventario?: productos-inventario/ajuste-inventario.md
       - ¿Cómo registro un celular con su IMEI?: productos-inventario/registrar-imei.md
+      - ¿Cómo reviso los productos con costo anómalo?: productos-inventario/costos-anomalos.md
+      - ¿Cómo corrijo el costo promedio de un producto?: productos-inventario/ajustes-de-costo.md
       - ¿Cómo hago un traslado entre sedes?: productos-inventario/traslados.md
       - ¿Cómo manejo las presentaciones de compra y de venta?: productos-inventario/presentaciones.md
       - ¿Cuándo debo crear una presentación y cuándo no?: productos-inventario/cuando-crear-presentaciones.md
       - ¿Cómo importo las presentaciones de varios productos a la vez?: productos-inventario/importar-presentaciones.md
       - ¿Cómo creo productos con variantes (talla, color, medida)?: productos-inventario/variantes.md
+      - ¿Cómo creo un tipo de envase retornable?: productos-inventario/tipos-de-envase.md
+      - ¿Cómo registro un movimiento de envases?: productos-inventario/movimientos-de-envases.md
+      - ¿Cuántos envases tengo y quién los tiene?: productos-inventario/saldos-de-envases.md
   - Compras:
       - compras/index.md
       - ¿Cómo creo un proveedor?: compras/crear-proveedor.md
       - ¿Cómo registro una factura de compra?: compras/registrar-factura-compra.md
       - ¿Cómo registro un gasto de un proveedor con asiento manual?: compras/factura-compra-asiento-manual.md
+      - ¿Cómo registro una remisión de compra?: compras/remisiones-de-compra.md
+      - ¿Cómo veo todos los movimientos de un proveedor?: compras/movimientos-de-proveedores.md
+      - ¿Cómo pido mercancía a compras con una requisición?: compras/requisiciones.md
+      - ¿Cómo sé qué pedir a mis proveedores con el sugerido de compras?: compras/sugerido-compras.md
   - Ventas:
       - ventas/index.md
       - ¿Cómo creo un tipo de cliente?: ventas/tipos-de-cliente.md
@@ -135,9 +148,15 @@ nav:
       - ¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?: ventas/aliados-recaudo.md
       - ¿Cómo hago una factura de venta?: ventas/crear-factura-venta.md
       - ¿Cómo anulo una factura de venta?: ventas/anular-factura.md
+      - ¿Cómo hago una cotización y la convierto en factura?: ventas/cotizaciones.md
       - ¿Cómo registro una devolución de venta?: ventas/devolucion-venta.md
       - ¿Cómo regalo un producto al vender otro?: ventas/regalar-producto.md
       - ¿Cómo descargo un reporte de ventas?: ventas/reporte-ventas.md
+      - ¿Cómo creo una oferta de proveedor?: ventas/ofertas-de-proveedor.md
+      - ¿Cómo veo todos los movimientos de un cliente?: ventas/movimientos-de-clientes.md
+      - ¿Cómo hago una nota débito a un cliente?: ventas/nota-debito.md
+      - ¿Cómo veo cuánto vendió cada vendedor?: ventas/ventas-por-vendedor.md
+      - ¿Cómo calculo y pago las comisiones de los vendedores?: recursos-humanos/comisiones-vendedores.md
   - Punto de venta:
       - pos/index.md
       - ¿Cómo creo una caja?: pos/crear-caja.md
@@ -165,6 +184,7 @@ nav:
       - ¿Cómo registro un pago a un proveedor?: finanzas/registrar-egreso.md
       - ¿Cómo aplico un descuento por pronto pago de un proveedor?: finanzas/descuento-pronto-pago-proveedores.md
       - ¿Cómo hago una compensación de cuentas?: finanzas/compensacion-cuentas.md
+      - ¿Cómo creo un concepto de ajuste de pagos?: finanzas/conceptos-ajuste-pagos.md
   - Más módulos:
       - Contabilidad:
           - contabilidad/index.md
@@ -172,26 +192,58 @@ nav:
           - ¿Cómo parametrizo la contabilidad de una empresa nueva?: contabilidad/parametrizar-empresa-nueva.md
           - ¿Cómo cargo y creo cuentas auxiliares?: contabilidad/cuentas-auxiliares.md
           - ¿Cómo hago la configuración contable inicial?: contabilidad/configuracion-contable.md
+          - ¿Cómo cierro un período contable?: contabilidad/cierres-contables.md
       - Producción:
           - produccion/index.md
           - ¿Cómo creo una receta de producción?: produccion/crear-receta.md
           - ¿Cómo registro una producción?: produccion/registrar-produccion.md
-      - Distribución: distribucion/index.md
+      - Distribución:
+          - distribucion/index.md
+          - ¿Cómo veo dónde están mis vendedores hoy?: distribucion/mapa-de-vendedores.md
+          - ¿Cómo creo las razones de no venta?: distribucion/razones-no-venta.md
+          - ¿Cómo veo el recorrido de un vendedor?: distribucion/recorrido-vendedores.md
+          - ¿Cómo veo el consolidado de rutas?: distribucion/consolidado-rutas.md
+      - CRM:
+          - crm/index.md
+          - ¿Cómo registro un prospecto?: crm/crear-prospecto.md
+          - ¿Cómo creo una oportunidad de venta?: crm/crear-oportunidad.md
+          - ¿Cómo registro y sigo mis tareas del CRM?: crm/mis-tareas.md
+          - ¿Cómo creo un embudo de ventas y sus etapas?: crm/configurar-embudos.md
       - Nómina y recursos humanos:
           - recursos-humanos/index.md
           - ¿Cómo registro un empleado?: recursos-humanos/registrar-empleado.md
           - ¿Cómo registro una novedad de nómina?: recursos-humanos/registrar-novedad.md
-          - ¿Cómo calculo y pago las comisiones de los vendedores?: recursos-humanos/comisiones-vendedores.md
           - ¿Cómo registro una incapacidad?: recursos-humanos/registrar-incapacidad.md
           - ¿Cómo registro las vacaciones de un empleado?: recursos-humanos/registrar-vacaciones.md
           - ¿Cómo liquido y pago la nómina?: recursos-humanos/liquidar-nomina.md
           - ¿Cómo envío la nómina electrónica a la DIAN?: recursos-humanos/nomina-electronica.md
+          - ¿Cómo registro las faltas del reglamento interno?: recursos-humanos/faltas-del-reglamento.md
+          - ¿Cómo registro un llamado de atención?: recursos-humanos/llamados-de-atencion.md
+          - ¿Cómo abro un proceso disciplinario?: recursos-humanos/procesos-disciplinarios.md
+          - ¿Cómo consulto las provisiones de cada empleado?: recursos-humanos/provisiones-por-empleado.md
       - Restaurante:
           - restaurante/index.md
           - ¿Cómo manejo los domicilios y pago a los domiciliarios?: restaurante/domicilios.md
           - ¿Cómo activo varias cuentas en una misma mesa?: restaurante/varias-cuentas-mesa.md
           - ¿Cómo creo los meseros?: restaurante/crear-meseros.md
-      - Administración: administracion/index.md
+      - Taller:
+          - taller/index.md
+          - ¿Cómo recibo un vehículo y creo una orden de servicio?: taller/orden-de-servicio.md
+          - ¿Cómo creo un técnico?: taller/crear-tecnicos.md
+          - ¿Cómo uso el tablero del taller?: taller/tablero.md
+          - ¿Cómo veo la rentabilidad de las órdenes?: taller/rentabilidad.md
+          - ¿Cómo liquido la mano de obra de los técnicos?: taller/liquidacion-mano-de-obra.md
+          - ¿Cómo registro una orden rápida en el taller?: taller/orden-rapida.md
+          - ¿Cómo agendo una cita en el taller?: taller/citas.md
+          - ¿Cómo hago seguimiento a las alertas de mantenimiento?: taller/alertas-mantenimiento.md
+          - ¿Cómo creo los puestos de trabajo del taller?: taller/puestos-de-trabajo.md
+          - ¿Cómo veo las calificaciones de los clientes del taller?: taller/calificaciones.md
+          - ¿Cómo veo los tiempos de los técnicos?: taller/tiempos-tecnicos.md
+      - Administración:
+          - administracion/index.md
+          - ¿Cómo exijo autorización para anular o ajustar documentos?: administracion/autorizaciones.md
+          - ¿Cómo apruebo o rechazo una solicitud de autorización?: administracion/solicitudes-autorizacion.md
+          - ¿Cómo reviso mis notificaciones?: administracion/notificaciones.md
   - Ayuda:
       - Glosario (¿qué es…?): glosario.md
       - Soluciones rápidas:

@@ -22,3 +22,6 @@ Si es tu primera vez en Inventy, sigue estas guías en orden.
 | 7 | [¿Cómo agrego usuarios a mi empresa?](crear-usuarios.md) | Administrador |
 | 8 | [¿Cómo funcionan los roles y permisos?](roles-y-permisos.md) | Administrador |
 | 9 | [Recomendaciones para comenzar](recomendaciones.md) | Administrador |
+| 10 | [¿Cómo veo qué hizo cada usuario en Inventy?](registro-de-actividad.md) | Administrador |
+
+**Si vendes o compras en otra moneda:** [¿Cómo creo una moneda y registro su TRM?](monedas.md)

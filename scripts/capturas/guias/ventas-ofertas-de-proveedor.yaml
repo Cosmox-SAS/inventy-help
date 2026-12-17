@@ -1,0 +1,22 @@
+guia: ventas/ofertas-de-proveedor.md
+# Requiere "Ofertas de proveedor" activo en Configuración › Módulos › Ventas y un kit en la demo.
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Ofertas de proveedor
+      - esperar: 'h1:has-text("Ofertas de proveedor")'
+    resaltar: 'a:has-text("Nueva oferta"), button:has-text("Nueva oferta")'
+  - paso: 2
+    acciones:
+      - abrir: 'a:has-text("Nueva oferta"), button:has-text("Nueva oferta")'
+      - esperar: 'text=Información de la oferta'
+    resaltar: 'text=Información de la oferta >> xpath=ancestor::section[1]'
+  - paso: 3
+    resaltar: '#valid_from'
+  - paso: 4
+    resaltar: '#offer_price'
+  - paso: 5
+    resaltar: 'text=Composición y rentabilidad >> xpath=ancestor::section[1]'
+    detener_si_falla: false
+  - paso: 6
+    resaltar: 'button:has-text("Crear oferta")'

@@ -1,0 +1,45 @@
+guia: ventas/cotizaciones.md
+# Requiere "Habilitar cotizaciones de venta" activo en la empresa demo.
+# Cotización para el cliente de ventas/crear-cliente (orden 20); no valida la factura.
+orden: 45
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/sale-invoices
+      - esperar: 'text=Facturas de Venta'
+    resaltar: 'main a:has-text("Nueva Factura"), main button:has-text("Nueva Factura") >> nth=0'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/sale-invoices/create
+      - esperar: 'text=Información General'
+      - elegir: { 'button:has-text("Buscar cliente...")': 'LAURA' }
+      - elegir: { 'section:has(:is(h2,h3):has-text("Ítems de la Factura")) >> button:has-text("Buscar producto...")': 'CAFÉ' }
+      - llenar: { 'input#sale-line-quantity-_tmp_1': '2' }
+      - pausa: 800
+    resaltar: 'section:has(:is(h2,h3):has-text("Ítems de la Factura"))'
+  - paso: 3
+    acciones:
+      - abrir: '[data-testid="sale-invoice-form-save-as"] button >> nth=0'
+      - pausa: 500
+    resaltar: 'button:has-text("Cotización")'
+    guarda_datos: true
+    despues:
+      - clic: 'button:has-text("Cotización")'
+      - esperar: 'text=Detalle de la cotización de venta.'
+  - paso: 4
+    resaltar: '[data-testid="sale-quote-actions"]'
+  - paso: 5
+    acciones:
+      - ir: /{tenant}/sales/quotes
+      - esperar: 'main table'
+    resaltar: 'main table'
+  - paso: 6
+    acciones:
+      - abrir: 'tbody tr:has-text("LAURA") >> nth=0'
+      - esperar: '[data-testid="sale-quote-actions"]'
+    resaltar: '[data-testid="sale-quote-actions"] a:has-text("Facturar")'
+  - paso: 7
+    acciones:
+      - abrir: '[data-testid="sale-quote-actions"] a:has-text("Facturar")'
+      - esperar: '[data-testid="sale-invoice-from-quote"]'
+    resaltar: '[data-testid="sale-invoice-form-submit"]'

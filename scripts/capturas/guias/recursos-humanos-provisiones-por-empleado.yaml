@@ -1,0 +1,12 @@
+guia: recursos-humanos/provisiones-por-empleado.md
+pasos:
+  - paso: 1
+    acciones:
+      - menu: Provisiones por empleado
+      - esperar: 'h1:has-text("Provisiones por empleado")'
+    resaltar: 'h1:has-text("Provisiones por empleado")'
+  - paso: 2
+    resaltar: 'text=Provisiones >> xpath=ancestor::div[2]'
+    detener_si_falla: false
+  - paso: 3
+    resaltar: 'a:has-text("Exportar Excel")'

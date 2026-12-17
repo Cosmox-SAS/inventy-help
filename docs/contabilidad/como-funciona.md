@@ -54,7 +54,7 @@ Ninguna cuenta está fija: cada asiento usa las cuentas que la empresa configur�
 | Cuentas por pagar (compras) | Se elige en cada factura de compra, de la lista de <span class="ruta">Contabilidad › Configuración</span> |
 | Retefuente, ReteIVA y ReteICA del tercero | Ficha del **cliente** o **proveedor** (sección **Retenciones**) |
 | Anticipos, notas crédito y débito, saldos a favor de aliados, averías, ajuste al peso de los totales, créditos a empleados y comisiones | <span class="ruta">Contabilidad › Configuración</span> (ver [la configuración contable](configuracion-contable.md)) |
-| Ajuste al peso y descuentos por pronto pago al cobrar y pagar | <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> |
+| Ajuste al peso y descuentos por pronto pago al cobrar y pagar | <span class="ruta">Tesorería › Cartera › Conceptos de ajuste de pagos</span> (ver [conceptos de ajuste](../finanzas/conceptos-ajuste-pagos.md)) |
 | Domicilios, propinas, GMF (4x1000) | <span class="ruta">Configuración › Módulos</span> (Restaurante, Bancos) |
 
 !!! tip "Cuenta propia por producto"

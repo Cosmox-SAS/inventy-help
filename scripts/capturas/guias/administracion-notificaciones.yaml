@@ -1,0 +1,20 @@
+guia: administracion/notificaciones.md
+# Solo consulta: no marca ni elimina notificaciones de la empresa demo.
+orden: 94
+pasos:
+  - paso: 1
+    acciones:
+      - ir: /{tenant}/notifications
+      - abrir: 'header button[aria-label^="Notificaciones"]'
+      - esperar: 'text=Ver todas las notificaciones'
+      - pausa: 500
+    resaltar: '[aria-label="Notificaciones recientes"]'
+  - paso: 2
+    acciones:
+      - ir: /{tenant}/notifications
+      - esperar: '[data-testid="notifications-search"]'
+    resaltar: 'main div.flex.flex-wrap:has([data-testid="notifications-search"])'
+  - paso: 3
+    resaltar: 'main tbody tr >> nth=0'
+  - paso: 4
+    resaltar: 'main button:has-text("Marcar todas como leídas"), main button:has-text("Eliminar leídas") >> nth=0'
