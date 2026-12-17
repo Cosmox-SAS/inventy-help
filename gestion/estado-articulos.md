@@ -14,7 +14,7 @@
 | compras | [¿Cómo registro una factura de compra?](../docs/compras/registrar-factura-compra.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-19 |
 | contabilidad | [Contabilidad](../docs/contabilidad/index.md) | indice | Pendiente de validación | 0 | 0 | 2026-10-14 |
 | contabilidad | [¿Cómo cargo y creo cuentas auxiliares?](../docs/contabilidad/cuentas-auxiliares.md) | rapida | Pendiente de validación | 0 | 0 | 2026-10-14 |
-| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 3 | 0 | 2026-12-15 |
+| contabilidad | [¿Cómo funciona la contabilidad en Inventy?](../docs/contabilidad/como-funciona.md) | concepto | Pendiente de validación | 0 | 0 | 2026-12-17 |
 | contabilidad | [¿Cómo hago la configuración contable inicial?](../docs/contabilidad/configuracion-contable.md) | rapida | Borrador | 0 | 0 | 2026-12-15 |
 | contabilidad | [¿Cómo parametrizo la contabilidad de una empresa nueva?](../docs/contabilidad/parametrizar-empresa-nueva.md) | concepto | Pendiente de validación | 0 | 0 | 2026-11-12 |
 | distribucion | [Distribución](../docs/distribucion/index.md) | indice | Pendiente de validación | 0 | 1 | 2026-09-29 |
