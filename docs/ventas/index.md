@@ -23,7 +23,7 @@ Usa el menú **Ventas** para facturar a tus clientes desde la oficina (con más 
 - [¿Cómo manejo las listas de precios?](listas-de-precios.md)
 - [¿Cómo corrijo los precios de una lista de precios?](corregir-precios-lista.md)
 - [¿Cómo creo un medio de pago y por qué no me sale Crédito en el POS?](medios-de-pago.md)
-- [¿Cómo configuro un aliado de recaudo (Sistecrédito, Addi, Interrapidísimo, datáfono)?](aliados-recaudo.md)
+- [¿Cómo configuro un aliado de recaudo y lo uso como medio de pago?](aliados-recaudo.md)
 - [¿Cómo hago una factura de venta?](crear-factura-venta.md)
 - [¿Cómo anulo una factura de venta?](anular-factura.md)
 - [¿Cómo hago una cotización y la convierto en factura?](cotizaciones.md)
