@@ -1,6 +1,8 @@
 guia: ventas/medios-de-pago.md
-# No guarda nada: el formulario se fotografía lleno y el cobro del POS no se confirma.
-# Requiere la caja abierta, el café con existencias y LAURA GÓMEZ con cupo de crédito.
+# No guarda nada: los formularios se fotografían llenos y el cobro no se confirma.
+# Requiere en la demo el proveedor PAYLOO S.A.S., el aliado Payloo y su medio de
+# pago (creados con autorización el 2026-12-18), la caja abierta, el aceite con
+# existencias y LAURA GÓMEZ con cupo de crédito.
 pasos:
   - paso: 1
     acciones:
@@ -25,18 +27,65 @@ pasos:
       - tecla: Escape
   - paso: 5
     acciones:
+      - menu: Módulos
+      - esperar: 'text=Configuración de módulos'
+      - clic: 'text=MÓDULOS DEL SISTEMA >> xpath=.. >> text=Ventas'
+      - esperar: 'text=Aliados de recaudo'
+    resaltar: 'text=Aliados de recaudo >> xpath=ancestor::div[2]'
+  - paso: 6
+    acciones:
+      - ir: /{tenant}/payment-allies
+      - esperar: 'text=Terceros que recaudan tus ventas'
+    resaltar: 'main button:has-text("Nuevo aliado")'
+  - paso: 7
+    acciones:
+      - abrir: 'main button:has-text("Nuevo aliado")'
+      - esperar: 'text=Nuevo aliado de recaudo'
+      - llenar: { 'VENTANA >> #payment_ally_name': 'Payloo' }
+      - elegir: { 'VENTANA >> text=Seleccionar tipo...': 'Crédito' }
+      - llenar: { 'VENTANA >> #payment_ally_settlement_days': '8' }
+      - pausa: 500
+    resaltar: 'VENTANA >> #payment_ally_name >> xpath=ancestor::div[2]'
+    recortar: 'VENTANA'
+  - paso: 8
+    acciones:
+      - elegir: { 'VENTANA >> button:has-text("Buscar proveedor...")': 'PAYLOO' }
+      - pausa: 500
+    resaltar: 'VENTANA >> text=Proveedor >> xpath=ancestor::div[1]'
+    recortar: 'VENTANA'
+    despues:
+      - tecla: Escape
+  - paso: 9
+    acciones:
+      - ir: /{tenant}/payment-methods
+      - esperar: 'text=Administra los medios de pago disponibles'
+      - abrir: 'main button:has-text("Nuevo medio de pago")'
+      - esperar: 'text=Nuevo medio de pago >> nth=-1'
+      - llenar: { '#payment_method_name': 'Payloo' }
+      - elegir: { 'VENTANA >> text=Seleccionar tipo...': 'Aliado de recaudo' }
+      - elegir: { 'VENTANA >> text=Seleccionar aliado...': 'Payloo' }
+      - pausa: 500
+    resaltar: 'VENTANA >> #payment_method_name >> xpath=ancestor::div[3]'
+    recortar: 'VENTANA'
+  - paso: 10
+    resaltar: 'VENTANA >> button[type="submit"]'
+    recortar: 'VENTANA'
+    despues:
+      - tecla: Escape
+  - paso: 11
+    acciones:
       - ir: /{tenant}/pos
       - esperar: '[data-testid="pos-catalog"]'
       - abrir: 'text=Consumidor Final'
       - esperar: 'VENTANA'
       - abrir: 'VENTANA >> button:has-text("LAURA GÓMEZ") >> nth=0'
       - pausa: 1000
-      - escribir: { 'input[placeholder^="Buscar producto"]': 'café' }
+      - escribir: { 'input[placeholder^="Buscar producto"]': 'aceite' }
       - pausa: 1500
-      - abrir: '[data-testid="pos-catalog"] >> text=CAFÉ MOLIDO 500 G >> nth=0'
+      - abrir: '[data-testid="pos-catalog"] >> text=ACEITE 20W50 YAMALUBE 4T 1LT >> nth=0'
       - pausa: 1000
       - abrir: 'aside [data-testid="pos-submit-order"]'
       - esperar: '[data-testid="pos-modal-payment"]'
       - pausa: 800
-    resaltar: '[data-testid="pos-modal-payment"] >> text="Crédito" >> xpath=ancestor::*[self::button or @role="button" or @role="radio"][1]'
+    resaltar: 'VENTANA >> button:has-text("Payloo")'
     recortar: 'VENTANA'
