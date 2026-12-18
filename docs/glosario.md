@@ -235,6 +235,9 @@ Clave corta del supervisor para aprobar operaciones especiales (ej. venta a cré
 ### Plan de cuentas (PUC) { #plan-de-cuentas }
 Lista de cuentas contables de la empresa. · <span class="ruta">Contabilidad › Plan de Cuentas</span>
 
+### Plan separe { #plan-separe }
+El cliente **aparta** un producto y lo paga en varios abonos; se lo lleva cuando completa el valor. Cada abono se registra como **anticipo de cliente** y la venta se hace al final. El inventario no queda apartado. · <span class="ruta">Tesorería › Ingresos</span> · [Guía](finanzas/plan-separe.md)
+
 ### Presentación { #presentacion }
 Empaque de un producto con su propio código y precio (caja × 12, blíster). Sirve igual para comprar y vender. Se activa en Módulos › Inventario. · [Guía](productos-inventario/presentaciones.md)
 
