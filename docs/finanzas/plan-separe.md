@@ -9,6 +9,8 @@ permisos:
   - Gestionar ingresos
   - Ver cartera de clientes
 revisado: 2026-12-17
+search:
+  boost: 2
 tags:
   - Anticipos
   - Tesorería
